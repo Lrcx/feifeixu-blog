@@ -1,0 +1,182 @@
+---
+title: "11.30 04.24 OpenAI反诉苹果，豆包ARR 20亿 | AI 早报"
+date: "2026-11-30"
+source: "AI 日报"
+category: "AI日报"
+tags: ["AI日报", "AI"]
+---
+# 11.30 04.24 OpenAI反诉苹果，豆包ARR 20亿 | AI 早报
+
+> 2026年11月30日 周一 · 每日精选 AI 领域重要动态
+
+---
+
+## 📋 今日摘要
+
+- OpenAI 反诉苹果窃取硬件机密、施压供应商 —— AI 巨头硬件供应链博弈升级
+- Google Antigravity CLI 集成开发周期缩短至1周 —— AI 编程工具大幅降低企业集成成本
+- WorldScape Policy 2.5登顶RoboDojo，推理耗时降至40ms —— 具身智能脱离Agent实现工业级落地
+- 微软警告AI致漏洞报告激增9倍，推出MDASH防御工具 —— AI加速网络攻击，微软发布防御新策略
+- 豆包工作日活800万，ARR 20亿，腾讯WorkBuddy日活1000万 —— 字节与腾讯企业AI入口正面交锋
+
+**今日共收录 14 条动态，涵盖 模型与产品 2条、技术洞察 4条、行业动态 8条。**
+
+---
+
+## 🚀 模型与产品
+
+### 1. Manifold AI WorldScape Policy 2.5登顶
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-11-30/6127a71f1638.png)
+
+Manifold AI WorldScape Policy 2.5登顶：Manifold AI发布具身模型WorldScape Policy 2.5-Preview，无需Agent辅助即登顶RoboDojo-Sim主榜（36.05分）及Bench2Dex视觉赛道第一。
+
+该模型支持长程上下文学习与记忆，Flash端侧版本在RTX 4090上推理耗时从1秒降至40毫秒，已在物流场景实现500件/小时稳定作业。
+
+📎 [原文链接](https://www.qbitai.com/2026/11/513753.html)
+
+
+### 2. 285B大模型权重开源
+
+285B大模型权重开源：该模型基于昇腾算力训练，参数量达285B，目前权重已开源，并同步公开了包含8192张昇腾芯片训练细节的32页技术手册。
+
+📎 [原文链接](https://news.cnblogs.com/n/846934/)
+
+
+---
+
+## 🔍 技术洞察
+
+### 1. Google Antigravity CLI 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-11-30/46642098bd1d.webp)
+
+Google Antigravity CLI 发布：Google 发布 Antigravity CLI（前身为 Gemini CLI），Inspired Entertainment 利用该工具将安全金融 API 集成时间从 6-8 周缩短至 1 周，开发人力从 40 天降至 5 天。
+
+该工具通过自动解析专有 API 文档生成 Java Spring Boot 适配器，并集成至 CI/CD 进行自动代码审查，支持遗留系统现代化及边缘安全过滤。
+
+📎 [原文链接](https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313)
+
+
+### 2. AI Agent 分层路由降本策略
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-11-30/f9b1e2c6d483.png)
+
+AI Agent 分层路由降本策略：文章提出通过分层路由降低 AI 智能体成本：将需要判断力的任务（规划、审查）分配给按 Token 付费的前沿模型，将劳动密集型任务（代码生成、测试）分配给本地或租用的廉价开源模型。
+
+核心原则是“让昂贵的模型远离 Token 密集部分，让便宜的模型远离需要判断力的部分”，并强调严禁模型自我审查，需由高层级模型进行机器可读的验收检查。
+
+📎 [原文链接](https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment)
+
+
+### 3. 视觉大模型手表识别评测
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-11-30/ce9fbe5f0bae.webp)
+
+视觉大模型手表识别评测：作者 Dip 使用 100 张 Reddit 手表照片对 GPT-6.2 Astra、Gemini 4 Hydrogen、Claude Fable 5.2、Kimi K3.1 Pro 和 GLM 5.3 FlashX 进行视觉识别评测。GPT-6.2 Astra 品牌识别率达 98%，具体型号识别率 62%，机芯型号识别率 87%。
+
+评测发现模型对训练截止日期后发布的新表完全无法识别具体型号；多模型投票虽能提升准确率至 88%，但调用成本增加五倍；模型常因照片角度误判表壳尺寸。
+
+📎 [原文链接](https://dipkumar.dev/posts/llm/llm-knows-whats-on-your-wrist/)
+
+
+### 4. 开发者实测 AI 编程效率
+
+开发者实测 AI 编程效率：开发者 iustin 在 Corydalis 项目中实测 AI 编程，17 天内由 Claude 和 Gemini 生成 237 个 commits，新增 1.6 万行代码，人工编写占比仅 5%。
+
+通过多模型交叉审查（Claude 编写、Gemini 审查），前端测试覆盖率提升至 96%，发现真实安全漏洞，开发者角色从编码转向架构设计与审查。
+
+📎 [原文链接](https://k1024.org/posts/2026/2026-11-28-living-post-llm-era/)
+
+
+---
+
+## 🌐 行业动态
+
+### 1. OpenAI 反诉苹果
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-11-30/746ea4f23c2c.png)
+
+OpenAI 反诉苹果：OpenAI 在加州北区联邦地区法院正式反诉苹果，指控其通过离职员工获取未发布硬件机密，并向双方共用供应商施压干扰 AI 设备研发。
+
+OpenAI 提出 12 项反诉主张，涉及侵害商业秘密、干预供应商合同及限制员工流动，请求法院颁布禁令并判给损害赔偿。
+
+📎 [原文链接](https://www.tmtpost.com/8221967.html)
+
+
+### 2. 微软警告AI攻击工厂兴起
+
+微软警告AI攻击工厂兴起：微软AI安全部副总裁David Weston警告，先进AI模型正被黑客用于构建自动化“攻击工厂”，导致微软安全响应中心收到的漏洞报告数量激增9倍。
+
+为应对这一威胁，微软推出了基于AI代理的漏洞发现工具MDASH，能在短时间内发现大量核心Windows漏洞，并部署Perception平台通过红蓝绿队代理实现自动化防御。
+
+微软强调AI将重塑网络安全格局，攻击者利用AI实现低成本定制化攻击，防御方需通过AI提升生产力，同时人类专家在决策和复杂场景处理中仍不可或缺。
+
+📎 [原文链接](https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg)
+
+
+### 3. 豆包工作日活800万，对标腾讯WorkBuddy
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-11-30/746ea4f23c2c.png)
+
+豆包工作日活800万，对标腾讯WorkBuddy：字节豆包工作上线三个月日活达800万，企业ARR 20亿人民币；腾讯WorkBuddy日活超1000万，日均Token调用量超100万亿，近七天年化收入超5亿美元。
+
+豆包依托飞书生态切入制造业和消费企业，腾讯WorkBuddy兼容多家模型，主打企业微信和腾讯云老客户，阿里千问办公和百度搭子分别占据阿里云和政企招标市场。
+
+📎 [原文链接](https://www.tmtpost.com/8221798.html)
+
+
+### 4. College Board 遭 AI 黑客攻击
+
+College Board 遭 AI 黑客攻击：College Board 确认学生账户遭黑客入侵，攻击者利用开源 AI 工具 ARTEX 获取姓名、邮箱并重置密码，CSS Profile 申请表已下线。
+
+目前无证据显示考试成绩或内容被非法访问，FBI 警告 ARTEX 自 8 月起被用于多起针对企业和政府机构的攻击。
+
+📎 [原文链接](https://text.npr.org/nx-s1-6057155)
+
+
+### 5. Nature报道AI破解加密传闻
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-11-30/889f27d036dc.jpg)
+
+Nature报道AI破解加密传闻：Nature报道，多位计算机科学家在社交媒体透露，OpenAI、Anthropic等头部AI实验室可能已发现能在多项式时间内破解RSA等公钥加密算法的AI生成模型。
+
+尽管该消息尚未证实且具体细节模糊，但AI辅助数学的最新进展引发了学界对互联网底层安全架构可能面临颠覆性威胁的担忧。
+
+📎 [原文链接](https://www.nature.com/articles/d41586-026-03875-6)
+
+
+### 6. Telltale Bot 智能体流量数据
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-11-30/b7a667d7615a.jpg)
+
+Telltale Bot 智能体流量数据：Quantable Analytics 旗下 Telltale Bot 检测数据显示，AI 智能体（如 Meta Muse、Claude Duet 等）仅占网站总访客的 0.2%，剔除机器人后占比 0.35%。
+
+尽管智能体流量占比极低，但 Microsoft Clarity 数据显示其增速惊人，三周内增长 88%，且 25% 的智能体会话到达结账页。
+
+当前机器人流量占比约 44%（仅计算支持 JS 的浏览器流量），远低于 Cloudflare 报告的 60%+，建议开发者关注智能体行为并制定应对策略。
+
+📎 [原文链接](https://www.quantable.com/analytics/how-much-agentic-traffic/)
+
+
+### 7. 腾讯要求全员使用混元模型
+
+腾讯要求全员使用混元模型：腾讯被曝要求内部员工明年起默认使用混元大模型，目前官方暂无回应。
+
+📎 [原文链接](https://news.cnblogs.com/n/846945/)
+
+
+### 8. 小红书配合警方抓捕AI犯罪团伙
+
+小红书配合警方抓捕AI犯罪团伙：小红书通报已配合警方抓捕利用AI冒充名人、换脸技术实施犯罪的团伙，目前已有6人被刑事拘留。
+
+📎 [原文链接](https://news.cnblogs.com/n/846944/)
+
+
+---
+
+*以上内容由 AI 自动生成并整理，仅供参考。*
+
+---
+
+**声明：** 本早报内容来源于公开渠道，版权归原作者所有。
