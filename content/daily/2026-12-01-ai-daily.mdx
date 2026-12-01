@@ -1,0 +1,498 @@
+---
+title: "12.01 AWS 推出 AI 协同办公 | AI 早报"
+date: "2026-12-01"
+source: "AI 日报"
+category: "AI日报"
+tags: ["AI日报", "AI"]
+---
+# 12.01 AWS 推出 AI 协同办公 | AI 早报
+
+> 2026年12月01日 周二 · 每日精选 AI 领域重要动态
+
+---
+
+## 📋 今日摘要
+
+- AWS Quick 推出 Docs/Sheets/Slides，AI 代理协同办公 —— AWS 正式进军 AI 原生办公赛道
+- 腾讯Chatterfly支持全平台，非流式整理语音并执行指令 —— 腾讯推出全平台AI语音助手，探索非流式交互新范式
+- 字节Seed Audio 1.5生成时长6分钟，支持视频参考翻配 —— 长音频生成与视频翻配能力升级
+- Google 搜索历史与 AI 训练解绑，新增隐私控制选项 —— Google 隐私政策重大调整
+- Nvidia 设立合规高管，要求海外客户使用 Fleet Intelligence 监控 GPU —— Nvidia 应对出口管制合规的新举措
+
+**今日共收录 42 条动态，涵盖 模型与产品 9条、技术洞察 12条、行业动态 21条。**
+
+---
+
+## 🚀 模型与产品
+
+### 1. AWS 推出 AI 原生办公套件
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/e5511a9a015f.webp)
+
+AWS 推出 AI 原生办公套件：AWS 发布 AI 原生办公套件 Quick Docs、Quick Sheets 和 Quick Slides，旨在挑战微软和谷歌的生产力市场。
+
+内置 AI 代理 Quick 可自动更新信息、留下评论并直接修订文件，支持员工与 AI 代理在云端协同工作。
+
+Quick Docs 将于 12 月进入预览，Quick Sheets 和 Slides 于 2027 年 1 月推出，定价 20 美元/月起。
+
+📎 [原文链接](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/)
+
+
+### 2. 腾讯发布AI语音助手Chatterfly
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/f6e3b2dee8cf.png)
+
+腾讯发布AI语音助手Chatterfly：腾讯发布AI原生语音助手Chatterfly，支持macOS、Windows、iOS、Android四大平台，采用非流式输出模式，将口语整理为结构化文稿。
+
+内置联网搜索、文本修改、翻译等AI指令模式，首发工作汇报、Vibe Coding等6个场景化Skills，支持声纹识别与嘈杂环境轻声输入。
+
+📎 [原文链接](https://zhidx.com/p/615370.html)
+
+
+### 3. 字节发布Seed Audio 1.5
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/746ea4f23c2c.png)
+
+字节发布Seed Audio 1.5：字节跳动发布新一代音频创作模型 Seed Audio 1.5，单次生成时长从 2 分钟提升至 6 分钟，新增视频参考能力，可根据画面匹配完整音频并支持 30 个语种视频翻配，目前已接入即梦、剪映，API 即将在火山引擎上线。
+
+模型支持基于文本、参考音频、参考视频等输入，生成包含角色对白、情绪表达、环境音与配乐的完整音频，音频分轨功能可分别输出人声、音乐、音效等轨道，时间戳控制覆盖全部声音要素，面向影视、有声书、播客等专业后期场景。
+
+📎 [原文链接](https://www.tmtpost.com/8223572.html)
+
+
+### 4. GitHub Copilot Code Review 升级
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/12bc97e785a2.png)
+
+GitHub Copilot Code Review 升级：GitHub Copilot Code Review 重构了 Lite、Balanced 和 Max 层级，采用多智能体并行审查与混合模型（如 GPT-6.1 Sol 与 Claude Opus 5.5）互补策略，以消除单一模型的盲区。
+
+通过投票机制和智能体聚合去重误报，在 ReviewBench 测试中，混合方案使严重 Bug 捕获率提升 4.9 个百分点，显著提高了代码审查的精确率与召回率。
+
+📎 [原文链接](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)
+
+
+### 5. 小米开源 Xiaomi-Lens-0 模型
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/31c69a9393d0.jpg)
+
+小米开源 Xiaomi-Lens-0 模型：小米发布并开源 4B 参数多模态模型 Xiaomi-Lens-0，基于 Qwen3.5-4B 基座，支持指代定位、分割及推理分割等六类视觉任务，已落地小米“灵感球”功能。
+
+模型在 RefCOCO+ 等基准测试中 Precision@0.5 达 92.9%，较基座提升 5.6%，在 16 个对比模型中 7 个子集位列第一，权重与代码已全面开放。
+
+📎 [原文链接](https://zhidx.com/p/615566.html)
+
+
+### 6. 蚂蚁百灵医疗模型海外医生实测
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/a6b8ae2e70ff.png)
+
+蚂蚁百灵医疗模型海外医生实测：蚂蚁百灵开源LingSante医疗大模型家族，涵盖LingSante-3.1-flash（推理）、3.1-air-VL（多模态）等。海外医生实测显示，该模型在医学证据引用测试中得分第一，是唯一拒绝编造虚构临床数据的模型，且能识别术后谵妄并质疑医生不合理建议。
+
+在BenchClub综合测试中，LingSante-3.1-flash以91.6分排名第一，超越Kimi和GPT-6.2 Sol；多模态模型在皮肤和X光基准上领先。但模型在患者沟通场景存在过度谨慎和免责声明过多的问题，仍需真人医生兜底。
+
+📎 [原文链接](https://zhidx.com/p/615608.html)
+
+
+### 7. 中国电信 Xing4.1-Preview 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/5a5352f41c6f.png)
+
+中国电信 Xing4.1-Preview 发布：中国电信星辰AGI实验室发布开源模型Xing4.1-Preview，全程基于8192张昇腾芯片和MindSpore框架预训练，2850亿参数激活17B。
+
+SuperCLUE评测中智能体得分96.2、代码73.3分，均位列行业前三；API定价极低，输入0.015元/百万Token，首亿Token免费。
+
+📎 [原文链接](https://zhidx.com/p/615281.html)
+
+
+### 8. Canva 发布 Craft 和 Brush 模型
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/12bbe2b711a1.webp)
+
+Canva 发布 Craft 和 Brush 模型：Canva 发布两款 AI 模型：Craft 是图像生成与编辑模型，单张成本 3 美分，采用场景图规划布局；Brush 是视觉语言模型，用于编辑设计元素。
+
+Canva 通过 MCP 协议开放 API，将 AI 能力接入外部助手，并集成字节跳动 Seedance 2.5 提供视频生成服务。
+
+📎 [原文链接](https://latent.space/p/canva/)
+
+
+### 9. Hanare 发布无 LLM 记忆服务
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/283d0e8a8ef1.png)
+
+Hanare 发布无 LLM 记忆服务：Hanare 是一款不运行大语言模型的 AI 记忆存储服务，通过 MCP 协议连接 Claude、ChatGPT 等模型，实现跨应用记忆共享。
+
+该服务在 LoCoMo 基准测试中 Top 50 精度达 90.8%，采用固定月费（$20 起），支持加密存储与审计日志。
+
+📎 [原文链接](https://hanare.ai/)
+
+
+---
+
+## 🔍 技术洞察
+
+### 1. AI 模型泄露 Bitfinex 9.75 亿美元钱包
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/01cf3dc67a2f.png)
+
+AI 模型泄露 Bitfinex 9.75 亿美元钱包：安全研究发现，Claude 4.5、GPT-OSS 20B 等 AI 模型在生成代码示例时，频繁泄露 Bitfinex 冷钱包地址（0x742d...f44e），该地址持有 53.5 万枚 ETH（约 9.75 亿美元）。
+
+模型常生成校验和错误的“破损副本”（如 39 位字符），导致代码无法运行；但真实地址因校验通过，曾被用于测试脚本，存在误转资金风险。
+
+该地址在 GitHub 文件中的出现频率从 2023 年的 5 次激增至 2026 年的 100 次，主要源于 AI 代码补全工具（如 Copilot、Claude Code）的自动分发。
+
+📎 [原文链接](https://blog.peng.ly/example-wallet-is-bitfinex/)
+
+
+### 2. Molecule.one 与 Google 联合发布 AI 自主化学发现
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/525f088e4351.webp)
+
+Molecule.one 与 Google 联合发布 AI 自主化学发现：Molecule.one 与 Google 联合发布预印本论文，展示 AI 自主化学发现全流程。
+
+Gemini 4 Argon 与 Maria 平台结合，AI 独立提出骨架编辑假设、规划 384 项实验并驱动机器人执行。
+
+最终在 96 次尝试中成功 37 次，验证了 AI 在有机化学合成中的商业可行性与自主迭代能力。
+
+📎 [原文链接](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/)
+
+
+### 3. Claude Opus 5.6 代码生成 PPT
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/ad91a0452c2c.jpg)
+
+Claude Opus 5.6 代码生成 PPT：Anthropic 的 Claude Opus 5.6 通过生成 HTML/Three.js 代码，制作出具备电影级运镜和三维场景的交互式 PPT，无需依赖专业图像生成模型。
+
+该模式利用程序化生成技术，实现内容可编辑、数据自动绑定及按需渲染，a16z 认为这标志着视觉 AI 从直接生成像素向代码生成视觉的范式转移。
+
+📎 [原文链接](https://www.ifanr.com/1696529?utm_source=rss&utm_medium=rss&utm_campaign)
+
+
+### 4. DoorDash LLM 搜索成本降98%
+
+DoorDash LLM 搜索成本降98%：DoorDash 通过优化 LLM 搜索流程，在保持准确率不变的前提下，将搜索成本降低了 98%。
+
+📎 [原文链接](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)
+
+
+### 5. Fronset 自动选模型 API 发布
+
+Fronset 自动选模型 API 发布：Fronset 是一个由独立开发者运营的 LLM 管道基准测试平台，提供兼容 OpenAI 接口的 API，能根据任务自动选择成本最低且质量达标的模型。
+
+系统通过内部评委打分机制评估模型，默认“Balanced”步骤接纳得分达最佳 90% 的模型，目前 Kimi K3、Meta Muse Spark 1.3 等表现优异。
+
+平台对模型使用不加价，每月前 10,000 次调用免费，旨在解决前沿模型性价比低及公开标价误导问题，适合需要控制推理成本的开发者。
+
+📎 [原文链接](https://news.ycombinator.com/item?id=50701847)
+
+
+### 6. ClimbMix-Ja 开源日语预训练数据集
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/32fad9fd3908.webp)
+
+ClimbMix-Ja 开源日语预训练数据集：Kanta Hayashi 开源 ClimbLab-Ja 和 ClimbMix-Ja 两个日语 LLM 预训练数据集，基于 NVIDIA Nemotron-CLIMB 方法通过聚类与混合优化构建。
+
+ClimbMix-Ja 仅用约 30.7B tokens 即在 Gemma-3-270m 上达到源 LLM-jp 100B tokens 的 BPB 水平，Token 效率提升约 3.3 倍，且多项选择与翻译基准全面超越源数据。
+
+ClimbLab-Ja 包含约 361B tokens 并保留 20 个聚类及六轴评分，适合需要自定义领域重加权或更大规模数据的场景；ClimbMix-Ja 约 115B tokens 为即插即用优化版。
+
+📎 [原文链接](https://kantahayashiai.github.io/posts/climblab-ja-and-climbmix-ja/)
+
+
+### 7. Belfort Bel-0 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/a9d795b9e3f3.webp)
+
+Belfort Bel-0 发布：Belfort 发布 Bel-0，全球首款基于全同态加密（FHE）的大语言模型，支持在数据全程加密状态下运行 Llama 3.1 8B 模型。
+
+该模型在 8 张 NVIDIA B200 GPU 上运行，首 token 延迟 5 秒，生成速度约 2 token/秒，比学术原型快 20 倍，目前作为研究预览版开放测试。
+
+📎 [原文链接](https://belfortlabs.com/blog/bel-0)
+
+
+### 8. RJ Corwin AI 编程一年回顾
+
+RJ Corwin AI 编程一年回顾：开发者 RJ Corwin 回顾使用 AI 编程代理（Claude Code、Cursor 等）开发游戏《SeaCat》的一年历程，展示了从单人手动编码到多代理协同工作的演进。
+
+作者通过自研工具 Cook、Catbox 及 Slack 集成，实现了代理的自动审查、多机并行调度及移动端交互，每晚可自动完成 7-8 个功能更新。
+
+文章揭示了 AI 编程在复杂逻辑构建上的突破，但也指出游戏性调优仍需人类介入，为开发者提供了 AI 辅助全栈开发的真实参考。
+
+📎 [原文链接](https://rjcorwin.github.io/blog/a-year-of-coding-with-ai.html)
+
+
+### 9. P95 Bench 性能测试基准发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/dab236ba124f.png)
+
+P95 Bench 性能测试基准发布：P95 Bench 是开源性能测试基准，评估大模型在 JMeter、k6、Locust 和 Gatling 中编写、修复和迁移测试脚本的能力。
+
+GPT-6.1 Terra 以 84.9 分、4.21 美元成本夺冠，比第二名 Claude Sonnet 5.5 便宜 4.7 倍，DeepSeek Flash 得分 64.4。
+
+基准包含 104 项可执行任务，评分权重为 95% 质量加 5% 效率，源码与数据已在 GitHub 开源。
+
+📎 [原文链接](https://p95.qainsights.com/)
+
+
+### 10. Shine 4.0 发布
+
+Shine 4.0 发布：定点 MP3 编码器 Shine 发布 4.0.0 版本，首次引入基于 LLM 提取的心理声学模型，支持掩蔽阈值、短块及中/侧立体声模式，且全程无浮点运算。
+
+在 64-128 kbps 立体声下，Shine 的 PEAQ 音质评分优于或持平 LAME，编码速度达到 LAME 的 3 倍（128kbps 下可达 425 倍实时速度），并提供快速模式（1630 倍实时速度）。
+
+修复了 API/ABI 破坏性变更，需重新编译；新增 NEON/AVX2 自动选择及无缝播放支持，提供 WebAssembly 包及盲听测试对比。
+
+📎 [原文链接](https://toots.github.io/shine/)
+
+
+### 11. rk-bench 开源边缘芯片 LLM 测试工具
+
+rk-bench 开源边缘芯片 LLM 测试工具：开发者 anguoyang 开源 rk-bench 工具，实测 Rockchip 边缘芯片上 5 款大模型的推理速度，解决厂商不公开性能数据的痛点。
+
+项目地址：https://github.com/anguoyang/rk-bench，适合关注端侧部署和边缘算力的开发者参考。
+
+📎 [原文链接](https://github.com/anguoyang/rk-bench)
+
+
+### 12. Mesmer AI 图像检测器开源
+
+Mesmer AI 图像检测器开源：Mesmer 团队在 Hugging Face 开源了 AI 图像检测模型，自称达到 SOTA 水平，但当前社区讨论仅 1 条且积分极低，缺乏第三方验证。
+
+📎 [原文链接](https://huggingface.co/mesmertech/mesmer-ai-image-detector)
+
+
+---
+
+## 🌐 行业动态
+
+### 1. Google 撤回 AI 训练政策
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/dc50b7a0d117.webp)
+
+Google 撤回 AI 训练政策：Google 宣布撤回此前将搜索历史与 AI 训练绑定的政策，新增独立设置允许用户选择不让搜索活动用于生成式 AI 模型训练，该功能将在未来几个月全球逐步推出。
+
+此举回应了 EFF 等组织对数据保护负担的批评及消费者保护律所的调查，用户现可在保留历史记录的同时拒绝数据用于 AI 训练。
+
+📎 [原文链接](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/)
+
+
+### 2. Nvidia 收紧芯片出口管控
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/712152c9de3a.jpg)
+
+Nvidia 收紧芯片出口管控：Nvidia 宣布设立首席合规官和首席安全官职位，并强制要求所有非美国 neocloud 客户使用 Fleet Intelligence 软件。该工具通过提供实时完整性和取证数据，协助监管机构验证 GPU 物理位置，以打击芯片走私和非法转移。
+
+此举旨在配合美国出口管制政策，为黄仁勋即将进行的国会作证做准备，回应近期关于 Blackwell GPU 流入中国数据中心的合规争议。
+
+📎 [原文链接](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/)
+
+
+### 3. Apple Siri AI 签约新闻商
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/7ffc546833aa.webp)
+
+Apple Siri AI 签约新闻商：Apple 宣布与美联社、BBC、《卫报》等20多家全球主流及地方新闻机构达成合作，将报道内容整合进 Siri AI 的“广泛世界知识”中，使 Siri 能回答更及时的问题并提供来源链接。
+
+此举旨在通过付费授权模式解决版权争议，同时利用 Apple Intelligence 升级后的上下文理解能力，重塑 Siri 在 AI 助手市场的竞争力，与 OpenAI、Google 等形成差异化布局。
+
+📎 [原文链接](https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/)
+
+
+### 4. 百度百舸具身智能云优化
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/8f37997ac85a.png)
+
+百度百舸具身智能云优化：百度智能云百舸平台发布具身智能全栈AI基础设施，针对Ego视频位姿恢复优化，将GPU耗时降低43%，并实现OpenPI模型训练吞吐提升2.37倍。
+
+该平台已服务70多家具身智能企业，占据中国具身智能云市场29.6%份额，通过数据版本管理和算力调度，显著减少重复加工与训练等待。
+
+📎 [原文链接](https://www.qbitai.com/2026/11/513919.html)
+
+
+### 5. 优艾智合通过港交所聆讯
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/0d9be0f433fa.jpg)
+
+优艾智合通过港交所聆讯：优艾智合机器人通过港交所主板上市聆讯，有望成为港股“移动操作机器人第一股”。按2025年收入计算，公司位居全球工业移动操作机器人市场第1（份额6.4%），中国半导体行业第1（份额15.4%）。
+
+2023至2025年营收从1.08亿元增至3.40亿元，毛利率提升至39.6%。公司发布工业具身智能大模型FabriX及轮式人形机器人“隙锋”（定价29.9万起），服务超400家企业，但累计亏损超10亿元，账上现金1.85亿元。
+
+📎 [原文链接](https://www.tmtpost.com/8222972.html)
+
+
+### 6. AI 破解加密技术传言
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/543b96c24ee6.jpg)
+
+AI 破解加密技术传言：据 MIT 科技评论报道，前沿实验室 Anthropic 和 OpenAI 被传掌握大数分解数学突破，可能威胁 RSA 加密安全。
+
+该传言引发 Elon Musk 等关注，但尚无官方证实，专家提醒无需恐慌，因后量子加密已逐步部署。
+
+📎 [原文链接](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)
+
+
+### 7. Anthropic 下一代模型推迟6周
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/8ba80691b2e6.png)
+
+Anthropic 下一代模型推迟6周：Anthropic CEO Dario Amodei 宣布，原计划11月启动的下一代前沿 AI 模型预训练将推迟至 2027 年 1 月，以争取至少 6 周时间完善模型权重安全及系统可靠性。
+
+公司同步实施多项安全举措：训练完成后设置 14 天内部检查期，引入 METR 独立研究人员，并将 100 多名技术人员调入安全团队，Amodei 建议立法者设立 60-90 天的强制等待期。
+
+📎 [原文链接](https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers)
+
+
+### 8. 三星首款人形机器人曝光
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/746ea4f23c2c.png)
+
+三星首款人形机器人曝光：三星首款自研人形机器人原型在内部演示中亮相，计划于2027年1月CES公开。
+
+该机器人灵巧手复用Galaxy折叠屏铰链精密工艺，具备手内旋转物体等精细操作能力。
+
+三星依托龟尾手机基地建立试产线，并控股Rainbow Robotics，首站目标为自家工厂产线自动化。
+
+📎 [原文链接](https://www.tmtpost.com/8222781.html)
+
+
+### 9. Google 搜索新增 AI 训练控制
+
+Google 搜索新增 AI 训练控制：Google 推出新设置，允许用户在保留搜索历史记录的同时，禁止将搜索、地图和购物活动用于生成式 AI 模型训练。该功能将在未来几个月全球逐步上线，用户可在搜索服务历史记录页面管理。
+
+📎 [原文链接](https://blog.google/products-and-platforms/products/search/search-services-history-controls/)
+
+
+### 10. OpenAI ChatGPT 6.2 Astra 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/2081b7400177.jpg)
+
+OpenAI ChatGPT 6.2 Astra 发布：OpenAI 发布 ChatGPT 6.2 Astra 模型，滑铁卢大学教授 Mark Humphries 利用其在 20 分钟内通过跨档案检索，成功识别出 1808 年加拿大素描本的匿名作者为德·夏博子爵。该案例展示了模型在非确定性领域（如历史研究）中处理手写体、关联分散文献线索的能力，虽未完全替代人
+
+学者指出，模型通过三角定位法在无关论文注释中找到关键日记线索，验证了 AI 在复杂非结构化数据搜索上的突破，但也引发了关于 AI 替代人类深度解读工作的担忧。
+
+📎 [原文链接](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/)
+
+
+### 11. 百川 Baichuan-M4 接入山东医疗平台
+
+百川 Baichuan-M4 接入山东医疗平台：百川智能医疗增强大模型 Baichuan-M4 正式接入山东省医疗健康人工智能服务平台，作为核心循证底座模型，依托国家超算济南中心算力进行私有化部署。
+
+该模型具备医学理解、临床推理与循证溯源能力，将同步接入“百小医”医疗智能体及医生端工作站，覆盖临床辅助诊疗、病历质控及基层分级诊疗等场景。
+
+此前 Baichuan-M4 在济南超算联合山东大学研发的 MedEvidence Bench 评测中医学证据追溯总分位居榜首，此次合作旨在打通医疗大模型规模化临床应用的最后一公里。
+
+📎 [原文链接](https://www.qbitai.com/2026/11/513915.html)
+
+
+### 12. 豆包上线找店功能
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/746ea4f23c2c.png)
+
+豆包上线找店功能：字节豆包上线“找店”功能，用户通过自然语言描述需求，AI即可在地图上批量标注附近商家并支持直接购买团购套餐。该功能打通了抖音生活服务交易闭环，采用按成交付费（CPS）模式，不售卖搜索排名，直接冲击美团大众点评的搜索广告高毛利模式。
+
+目前豆包日活约1.68亿，酒店订单收取约12%综合费率。美团正通过自建AI助手“小团”及接入微信“小微”应对，但豆包凭借字节内部供给闭环，正在重塑本地生活“搜索-决策-交易”的交互链路。
+
+📎 [原文链接](https://www.tmtpost.com/8222323.html)
+
+
+### 13. 技嘉回应英伟达服务器流向争议
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/f7c396e797ba.webp)
+
+技嘉回应英伟达服务器流向争议：技嘉回应彭博社报道，称其交付给马来西亚客户的 GB300 服务器已获出口许可，设备原发往马来西亚，后出现在上海数据中心。
+
+技嘉表示自视为受害者，若确认客户违约将停止供货；美国已暂停向东南亚四国交付服务器，技嘉将协助客户应对出口许可流程。
+
+📎 [原文链接](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/)
+
+
+### 14. 知乎开放数据API对接DeepSeek
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/bb3da2460d08.jpg)
+
+知乎开放数据API对接DeepSeek：知乎宣布向 DeepSeek 开放数据平台 API 接口，支持后者按需检索社区内的问答、文章、热榜与话题讨论。DeepSeek 生成答案时将展示知乎来源标识、标题、摘要及创作者信息，并附带原文跳转链接。
+
+此举是知乎在投入 15 亿元间接持有 DeepSeek 股权后的业务跟进，旨在通过 RAG 技术将 10 亿条存量内容转化为数据资产，探索 AI 内容授权的商业变现路径。
+
+📎 [原文链接](https://www.tmtpost.com/8222638.html)
+
+
+### 15. OpenAI 呼吁放缓 AI 发展节奏
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/214045f10861.webp)
+
+OpenAI 呼吁放缓 AI 发展节奏：OpenAI CEO 阿尔特曼和总裁布罗克曼发文呼应 Anthropic 关于“放缓 AI 发展节奏”的呼吁，提出超级智能发展应逐步演变出限制，并建议企业需证明具备足够的安全保障措施。
+
+文章未提及政府参与或具体执行机制，仅以 9 月份因安全事件暂停最强大模型训练作为承诺佐证，并建议以“困惑度”作为安全阈值基础，但该指标存在跨实验室不可比及无法验证的问题。
+
+📎 [原文链接](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/)
+
+
+### 16. AWS SageMaker AI 推出合规工具
+
+AWS SageMaker AI 推出合规工具：AWS 在 Amazon SageMaker AI 上开源 Fine-Tuning FLOPs Meter 工具包，集成于 Hugging Face 训练工作流，自动计算微调算力并对比欧盟 AI Act 阈值。
+
+该工具支持 LoRA 等参数高效微调方法，通过单行配置即可生成 JSON 审计轨迹并存储至 S3，帮助开发者判断微调是否触发 GPAI 模型提供者合规义务。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/)
+
+
+### 17. GitHub 私有漏洞报告数据发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/12bc97e785a2.png)
+
+GitHub 私有漏洞报告数据发布：GitHub 发布 2026 年私有漏洞报告 (PVR) 数据分析，显示 1-8 月报告量达 8.5 万份，是 2025 年全年的 8.4 倍，超 190 万个仓库启用该功能。
+
+尽管维护者分类决策覆盖率达 59.9%，但积压报告数量增至 4 万份，占比升至 37.6%，同时 PVR 来源公告的 CVSS 评分覆盖率达 78.1%。
+
+📎 [原文链接](https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/)
+
+
+### 18. Michael Nielsen 撤下 AI 教科书
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/7ea36902bd17.jpg)
+
+Michael Nielsen 撤下 AI 教科书：物理学家 Michael Nielsen 于 2026 年 11 月 27 日撤下其开源教科书《神经网络与深度学习》及 GitHub 代码，留下便条批评 Anthropic 和 OpenAI 等前沿 AI 实验室鲁莽推进技术，危及人类生存。
+
+该书曾帮助 Anthropic 联合创始人 Chris Olah 和 OpenAI 联合创始人 Greg Brockman 入门，Nielsen 认为实验室违背安全承诺，呼吁从业者致力于减缓 AI 发展。
+
+📎 [原文链接](https://maccus.fr/en/michael-nielsen-deep-learning-book/)
+
+
+### 19. 慧博云通并购宝德计算
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/746ea4f23c2c.png)
+
+慧博云通并购宝德计算：慧博云通拟以29.46亿元发行股份收购宝德计算65.47%股权，借此切入华为鲲鹏/昇腾算力硬件领域。
+
+宝德计算为华为优选级伙伴，2025年营收108.67亿元，中标中国移动32亿元昇腾液冷项目，但净利率不足2%。
+
+深交所重点问询整机收入确认依据及境外核心部件采购风险，交易构成重大资产重组但非重组上市。
+
+📎 [原文链接](https://www.tmtpost.com/8223389.html)
+
+
+### 20. Caelus Space 融资300万美元
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-01/184ba48ae075.webp)
+
+Caelus Space 融资300万美元：以色列初创企业 Caelus Space 完成 300 万美元种子前融资，其 AI 模型通过卫星图像分析建筑物和桥梁的微小位移（精度达 2 毫米），预测结构坍塌风险。
+
+该技术无需现场检查，仅需用户提供地址即可远程监测，已获三家付费客户（含大型保险公司），计划发射自有卫星实现高频监控。
+
+📎 [原文链接](https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/)
+
+
+### 21. Nvidia 宣布以色列 GPU 部署计划
+
+Nvidia 宣布以色列 GPU 部署计划：Nvidia 宣布计划到 2030 年在以色列部署超过 20 万块 GPU，以支持当地 AI 基础设施的建设。
+
+📎 [原文链接](https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/)
+
+
+---
+
+*以上内容由 AI 自动生成并整理，仅供参考。*
+
+---
+
+**声明：** 本早报内容来源于公开渠道，版权归原作者所有。
