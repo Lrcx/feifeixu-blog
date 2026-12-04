@@ -1,0 +1,460 @@
+---
+title: "12.04 04.24 MiniMax M4 开源 | AI 早报"
+date: "2026-12-04"
+source: "AI 日报"
+category: "AI日报"
+tags: ["AI日报", "AI"]
+---
+# 12.04 04.24 MiniMax M4 开源 | AI 早报
+
+> 2026年12月04日 周五 · 每日精选 AI 领域重要动态
+
+---
+
+## 📋 今日摘要
+
+- MiniMax M4 3T参数开源，智力对标GPT6.2 —— 国产 3T 开源模型智力与效率双突破
+- OpenAI向Grok Build提供GPT-6系列模型 —— OpenAI与马斯克和解，GPT-6回归编程工具
+- Gemini API 支持中途更新指令与工具，保留缓存降成本 —— 解决长对话 Agent 动态调整指令导致缓存失效痛点
+- Nvidia 强制新云客户使用 Fleet 开源工具追踪 GPU 流向 —— Nvidia 应对出口管制合规的新举措
+- 英伟达因Megaspeed拒绝设备检查，禁止向其供应AI芯片 —— 英伟达供应链合规与出口管制关键案例
+
+**今日共收录 40 条动态，涵盖 模型与产品 9条、技术洞察 10条、行业动态 21条。**
+
+---
+
+## 🚀 模型与产品
+
+### 1. MiniMax M4 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/a299dcc4f56f.jpg)
+
+MiniMax M4 发布：MiniMax 发布新一代旗舰模型 MiniMax M4，参数规模达 3T，将于几周后正式开源。实测显示其智力水平超越此前国产 SOTA，代码能力正面看齐 GPT 6.2 和 Opus 5.5，且推理效率与千亿级模型持平，价格降至 Flash 档位。
+
+M4 在复杂前端 3D 场景、长文本研报及 Computer Use 自动化工作流中表现稳健，通过自研 MSA2 和 MFlashKV 技术突破算力与存储限制，支持企业基于私有数据进行深度 RL 后训练。
+
+📎 [原文链接](https://www.ifanr.com/1698206?utm_source=rss&utm_medium=rss&utm_campaign)
+
+
+### 2. Gemini API 支持会话中途指令
+
+Gemini API 支持会话中途指令：Google 在 Gemini API 的 Interactions API 中推出公开预览功能，允许开发者在长对话中途动态更新系统指令或工具，同时保持提示词缓存完整。
+
+该功能通过新增 `system_input` 步骤实现，支持在会话中追加规则或增减函数工具，避免重写指令导致的缓存失效和额外成本，适用于权限切换和动态约束场景。
+
+📎 [原文链接](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)
+
+
+### 3. 京东 JoyAI 升级
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/09d0ac654f7c.png)
+
+京东 JoyAI 升级：京东升级个人智能体 JoyAI，具备主动电话外呼、分身互联、长期记忆及跨端提醒功能，实测可独立完成约人、预约保洁、按体检报告定制食谱并下单等复杂长流程任务。
+
+依托京东供应链与滴滴、麦当劳等外部合作，JoyAI 打通线上指令与线下服务交付，解决通用智能体跨平台接口受限痛点，实现端到端现实办事闭环。
+
+📎 [原文链接](https://zhidx.com/p/616505.html)
+
+
+### 4. Claude 破解希尔伯特空间难题
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/797a3898c945.jpg)
+
+Claude 破解希尔伯特空间难题：Anthropic 宣布内部 Claude 研究模型攻克困扰数学界数十年的希尔伯特空间不变子空间问题（ISP），在 ℓ² 空间中构造出首个无平凡闭不变子空间的有界线性算子，给出否定答案。
+
+该成果仅 5 页，已通过 Lean 4 形式化验证，无未证步骤且通过外部内核检查，直接推翻此前预印本结论，标志着 AI 在高等数学证明领域的重大突破。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/514860.html)
+
+
+### 5. 小鹏 X-World 1.6 发布
+
+小鹏 X-World 1.6 发布：小鹏发布 X-World 1.6 世界模型，通过静态场景重建与动态生成解耦，构建具备时空记忆的虚拟城市仿真环境，解决长序列生成细节失真问题。
+
+模型引入 X-Cache 推理加速技术，在四张 GPU 上实现 12 帧/秒实时输出，总吞吐达基线 2.05 倍，轨迹预测误差降低 20.9%，支持辅助驾驶闭环评测。
+
+同期发布 WorldGPT 跨本体模型，在驾驶及机器人操作评测中斩获 12 个第一，实现汽车、机械臂等多场景物理智能复用。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/514773.html)
+
+
+### 6. 即梦 SeedAudio 1.5 发布
+
+即梦 SeedAudio 1.5 发布：即梦发布音频生成模型 SeedAudio 1.5，单次生成时长提升至 6 分钟，支持视频参考生成影视级声景。
+
+模型具备多音轨拆分（最多 6 轨）及 30 种语言视频翻配功能，可保留原片口型与情绪，实现全流程音频创作。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/514731.html)
+
+
+### 7. 豆包购物灰度测试
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/4d464028b04d.jpg)
+
+豆包购物灰度测试：字节跳动豆包App灰度测试内置商城“豆包购物”，将商品流、优惠券和直播间直接嵌入，日均GMV突破1000万元。
+
+实测显示，AI在精准推荐和比价上表现合格，但多轮交互中易因屏幕滑动产生“失忆”，导致上下文连贯性差，目前仅占抖音电商极小份额。
+
+📎 [原文链接](https://www.tmtpost.com/8227217.html)
+
+
+### 8. Dew 浏览器发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/bf5ba8faa3cb.webp)
+
+Dew 浏览器发布：Dew 是前 SigmaOS 创始人推出的 AI 浏览器，具备侧边栏、工作区和 AI 代理功能，可自动整理标签页并执行任务。
+
+支持 MCP 协议和自带模型，Mac 端免费试用（500 积分/月），Windows/Linux 版在计划中。
+
+📎 [原文链接](https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/)
+
+
+### 9. AI Map Harness 发布
+
+AI Map Harness 发布：easytomato 发布 AI Map Harness，一种 AI 原生地图引擎，可根据用户提示词实时生成定制化的简化或详细地图视图。
+
+该工具结合 OpenStreetMap 数据与 LLM 流式渲染，通过高密度标注和事实锚定技术，解决传统地图信息过载问题，目前提供在线演示。
+
+📎 [原文链接](https://www.easytomato.com/ai-map)
+
+
+---
+
+## 🔍 技术洞察
+
+### 1. NVIDIA 开源 Kumo Engine 1.2.0
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/65ba185598a1.webp)
+
+NVIDIA 开源 Kumo Engine 1.2.0，用于在关系型数据库上直接训练图神经网络 (GNNs)。
+
+该引擎基于 Rust 编写，通过 NVMe SSD 内存映射技术处理超大规模图数据，2 跳邻域检索仅需 5.3 秒，比 DuckDB 快 8.9 倍，训练时间比 PyG 缩短 36%。
+
+支持 Python 3.11+，兼容 S3、Snowflake 等主流数据源，提供 Apache 2.0 许可，适合电商、风控等需要处理大规模关联数据的场景。
+
+📎 [原文链接](https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/)
+
+
+### 2. Fin 发布 AI 自动批准 PR 实践
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/4a7dce9a5661.png)
+
+Fin 发布 AI 自动批准 PR 实践：Fin 发布基于 LLM 的代码审查与批准代理 Shrek，目前自动批准核心仓库 78% 以上的 PR，月度 PR 吞吐量翻倍，生产环境有害变更发生率下降 3.5 倍。
+
+该代理通过并行运行逻辑正确性、专家技能及安全审查，仅批准 150 行以内的小规模变更，并引入回溯测试与 A/B 测试机制优化精确率，解决 AI 误报导致的工程师摩擦。
+
+📎 [原文链接](https://ideas.fin.ai/p/from-ai-code-review-to-pr-approval)
+
+
+### 3. Mozilla AI 开源 Otari 网关
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/e1d45f7cbbec.webp)
+
+Mozilla AI 开源 Otari 网关：Mozilla AI 发布开源 AI 网关 Otari，提供兼容 OpenAI 和 Anthropic 的统一接口，支持任意模型接入。
+
+内置访问控制、安全护栏、故障转移及按用户/团队维度的 Token 成本统计，支持自托管或托管部署。
+
+📎 [原文链接](https://otari.ai/)
+
+
+### 4. NeuroGit-GFN 开源
+
+NeuroGit-GFN 开源：NeuroGit-GFN 是独立研究者开源的 LLM 编辑工具，支持像 Git 一样追踪和撤销模型知识与行为变更，无需重新训练。
+
+通过闭式 SVD + KKT 编译为标准 PEFT 权重，支持 1B-14B 模型，规则撤销仅需 0.92-22.2 毫秒，兼容 vLLM 推理。
+
+📎 [原文链接](https://pallakatos.github.io/neurogit-gfn/)
+
+
+### 5. PED-Bench AI 物理工程设计基准发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/880c98f83037.png)
+
+PED-Bench AI 物理工程设计基准发布：Steadyworks 发布 PED-Bench 物理工程设计基准测试，涵盖机械 CAD、CAE、EDA 等 6 类 42 个真实工程任务，评估 AI 的 3D 空间推理与工程落地能力。
+
+榜单显示 Claude Fable 5.2 以 39% 平均分领先，GPT-6.2 为 33.8%，DeepSeek V4.1 Flash 仅获 6.0%，暴露当前模型在复杂工程规范符合度上的差距。
+
+📎 [原文链接](https://www.pedbench.com)
+
+
+### 6. LLM-Sonify 开源：聆听 Qwen3 思考
+
+LLM-Sonify 开源：聆听 Qwen3 思考：开源项目 LLM-Sonify 将 Qwen3-0.6B 模型部署在浏览器中，把模型生成 token 时的熵值、层激活、注意力回溯等内部机制数据实时转化为声音。
+
+项目支持 MIDI 输出连接 DAW，提供乐谱视图和多种音效映射，帮助开发者直观理解小模型推理过程。
+
+📎 [原文链接](https://sonify.mattdeeds.com/)
+
+
+### 7. LUMEN 开源白盒推理引擎
+
+LUMEN 开源白盒推理引擎：开源项目 LUMEN 提出白盒概念瓶颈推理架构，将 Gemma 4 26B 模型与 1,000 个可验证规则检查器（PoUs）及 5 步元胞自动机结合，实现毫秒级事实核查与硬性安全否决。
+
+该引擎支持通过 24MB 的 Cartridge 模块热插拔新技能，无需重新训练模型；在象棋盲点测试中击败 Stockfish 3000 Elo，JevBench 准确率达 90.83%。
+
+代码与权重已托管于 Hugging Face (solvingSteve/LUMEN)，提供 10 个领域模块，适用于需要高可解释性和确定性逻辑约束的 AI 应用开发。
+
+📎 [原文链接](https://solvingsteve.github.io/LUMEN/about.html)
+
+
+### 8. Ziang Chen 开源 Mac 端 LLM 图像编辑工具
+
+Ziang Chen 开源 Mac 端 LLM 图像编辑工具：开发者 Ziang Chen 开源了基于 Metal 的本地图像编辑项目，在 Mac 上运行 0.5B 参数的小语言模型，实现约 150 token/s 的生成速度。
+
+该项目利用 Apple Silicon 的 Metal 加速，无需云端 API 即可在本地完成图像生成与编辑任务，适合关注端侧 AI 和隐私保护的开发者参考。
+
+📎 [原文链接](https://github.com/Ziang-Chen/ultimate-svg-metal)
+
+
+### 9. Show HN: 单卡 4090 跑 27B 模型
+
+Show HN: 单卡 4090 跑 27B 模型：GitHub 项目 ninfer-all-rtx4090 展示了在单张 RTX 4090 上运行 27B 参数大模型并支持 176K 长上下文的技术方案，为本地部署提供了低成本参考。
+
+📎 [原文链接](https://github.com/spk-c/ninfer-all-rtx4090)
+
+
+### 10. RTK 1.3 发布
+
+RTK 1.3 发布：RTK 1.3 是面向 Rust 开发者的 CLI 代理工具，通过优化请求机制显著减少 LLM Token 消耗，适合需要控制 API 成本的开发者。
+
+📎 [原文链接](https://github.com/rtk-ai/rtk/releases/tag/v1.3.0)
+
+
+---
+
+## 🌐 行业动态
+
+### 1. OpenAI与Grok Build恢复合作
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/f958e810f1fd.png)
+
+OpenAI与Grok Build恢复合作：OpenAI宣布与马斯克旗下SpaceX达成新协议，恢复向AI编程工具Grok Build提供模型支持，涵盖GPT-6系列（含Astra和Sol 6.2）。
+
+此前因xAI蒸馏模型争议，OpenAI曾于8月宣布终止合作，此次和解旨在保障开发者多模型选择权，缓解OpenAI算力与营收压力。
+
+📎 [原文链接](https://zhidx.com/p/616896.html)
+
+
+### 2. Nvidia 强制开源 Fleet 监控工具
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/f133ee2178b8.webp)
+
+Nvidia 强制开源 Fleet 监控工具：Nvidia 在参议院听证会后宣布，强制要求所有非美国“新云”客户使用其 Fleet Intelligence 开源监控程序，以解决芯片走私和供应链追踪难题。
+
+该工具旨在监控部署后的 GPU 活动，黄仁勋承认复杂供应链存在“渗漏”，需行业与政府合作防止受限芯片违规流入中国。
+
+📎 [原文链接](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/)
+
+
+### 3. 英伟达禁止向Megaspeed供货
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/696a122f73a1.png)
+
+英伟达禁止向Megaspeed供货：英伟达CEO黄仁勋在参议院听证会上表示，自2025年6月起，英伟达停止向马来西亚数据中心运营商Megaspeed供应AI芯片，原因是该公司抵制英伟达对其设备进行检查，英伟达担忧芯片可能被走私至中国。
+
+黄仁勋称禁运决定由英伟达总法律顾问蒂姆·特特做出，目前Megaspeed正卷入芯片转售调查，黄仁勋承认与前高管存在婚外情，后者被美方视为中国间谍。
+
+📎 [原文链接](https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/)
+
+
+### 4. PICO Space Pro 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/746ea4f23c2c.png)
+
+PICO Space Pro 发布：字节跳动旗下XR品牌PICO发布空间计算设备Space Pro，售价15999元，直接对标苹果Vision Pro。
+
+该设备搭载豆包大模型，支持300+快捷操作及视觉实时问答，并推出Seedance Space实现180度3D视频低成本AI生成。
+
+PICO同步推出手机端应用PICO World，构建跨终端空间内容分发平台，B端已积累1.3万客户及具身智能数据。
+
+📎 [原文链接](https://www.tmtpost.com/8227466.html)
+
+
+### 5. Intuit 开源 NightFalcon 安全审查系统
+
+Intuit 开源 NightFalcon 安全审查系统：Intuit 与 OpenAI 联合构建并开源 NightFalcon，这是一个基于 AI 的复杂工作流安全审查系统，利用 Daybreak 模型组合自动追踪跨服务漏洞。
+
+该系统通过代码图映射业务规则与权限，提供受影响代码、证据及复现步骤，Intuit 实测发现中 87% 确认为需修复的漏洞，其余为良性。
+
+NightFalcon 主要解决授权缺口、权限过大及缺少身份验证等问题，帮助安全团队将漏洞与业务影响关联，提升复杂系统下的安全审查效率。
+
+📎 [原文链接](https://openai.com/business/customer-stories/intuit)
+
+
+### 6. AWS 发布物理AI工具链
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/3da945e9404f.png)
+
+AWS 发布物理AI工具链：AWS 在 re:Invent 大会发布开源物理AI工具链，整合模型构建、仿真、蒸馏及部署全流程能力，将亚马逊超百万台机器人运营经验转化为云服务。
+
+AWS 自研 Trainium 芯片获世界模型开发商采用，性能提升 30%-50%；联合英伟达启动物理AI扶持计划，已助力 17 家初创公司。
+
+明确云端与端侧分工：训练、仿真、数据存储上云，实时运动控制与安全响应本地执行，形成从云端训练到端侧执行的学习闭环。
+
+📎 [原文链接](https://zhidx.com/p/617206.html)
+
+
+### 7. Robotruck 商业模式转向 DaaS
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/746ea4f23c2c.png)
+
+Robotruck 商业模式转向 DaaS：自动驾驶重卡赛道正从“买车拉货”的重资产模式转向“司机即服务（DaaS）”轻资产模式，Aurora 宣布 2027 年全面铺开该模式，仅收取软件订阅费。
+
+该模式剥离车辆折旧与维修成本，预计 500 台车即可实现盈亏平衡；单车每英里运营成本降至 0.3 美元以下，仅为传统人工驾驶的三分之一。
+
+国内希迪智驾通过 VEGA 全场景重卡打通封闭与开放场景，使项目全生命周期 TCO 下降 40%-80%，投资回收周期缩短至 1.5-2 年。
+
+📎 [原文链接](https://www.tmtpost.com/8227228.html)
+
+
+### 8. 三一重工发布光启具身智能平台
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/746ea4f23c2c.png)
+
+三一重工发布光启具身智能平台：三一重工在2026上海宝马展发布“光启”具身重载机器人数据底座平台，实现视觉、点云等多源数据统一采集，数据回流从天级缩短至小时级，采集效率提升10倍。
+
+基于该平台，三一无人装载机已支持语音指令与远程操作，累计运行超3000小时；新疆哈密120台无人矿卡累计行驶535万公里，出勤率超92%，验证了商业闭环。
+
+三一集团宣布向“AI原生机器人公司”转型，设立耘AI总院，内部AI平台日均Token调用量达百亿级，上千数字员工落地，推动工程机械从规则驱动向数据驱动演进。
+
+📎 [原文链接](https://www.tmtpost.com/8227288.html)
+
+
+### 9. geohot 发文：AI 编程超越人类
+
+geohot 发文：AI 编程超越人类：顶级黑客 George Hotz 发文称，Astra 6.2、Gemini Neon 等模型在微操作编程、GPU 内核编写及服务器架构等硬核领域全面击败人类，承认技术奇点已至。
+
+实测显示 Astra 6.2 在编译器作业中零失败且代码量仅为竞品三分之一，Gemini Neon 成为首个击败人类编写 GPU 内核的模型，引发开发者对职业价值的深度焦虑。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/514845.html)
+
+
+### 10. 八大巨头呼吁升级后量子密码体系
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/dd89aab48b6e.jpg)
+
+八大巨头呼吁升级后量子密码体系：OpenAI、Anthropic、苹果、谷歌等八大科技巨头联合声明，呼吁组织加速迁移至NIST后量子密码学（PQC）标准，以应对AI加速密码破解及量子计算威胁。
+
+美国NSA等机构确认前沿AI已具备解决复杂数学问题的能力，虽暂无迫在眉睫的威胁，但为防范“现在收集，未来解密”攻击，需提前升级互联网基础设施。
+
+目前Cloudflare 73%流量已采用PQC加密，苹果iOS 17.4引入PQ3协议，但银行、工控等长生命周期系统的硬件级升级仍面临巨大挑战。
+
+📎 [原文链接](https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign)
+
+
+### 11. OpenAI 付费用户破亿
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/746ea4f23c2c.png)
+
+OpenAI 付费用户破亿：OpenAI 宣布 ChatGPT 付费用户规模突破 1 亿，周活跃用户超过 12 亿，其中包含消费者订阅与企业付费席位。同时，OpenAI 将个人 AI 智能体 Dots 的访问权限扩大至 Plus 订阅用户及所有企业客户，Dots 支持超 1 万款插件。
+
+📎 [原文链接](https://www.tmtpost.com/8227960.html)
+
+
+### 12. AWS re:Invent 2026 发布 Ergo 模型
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/746ea4f23c2c.png)
+
+AWS re:Invent 2026 发布 Ergo 模型：亚马逊云科技在 re:Invent 2026 发布自研推理模型 Ergo，专为 Agent 场景优化，在 Trainium3 上运行速度比 Kimi K3.1 Pro 快 50%，成本降低 10%，单价为 1 美元/百万 Token。
+
+同时推出 Trainium4 芯片、DuckDB 2.0 及 Context 图谱服务，构建面向 Agent 的五层架构，并宣布 GPT-6 Cyber 在 Bedrock 上线。
+
+📎 [原文链接](https://www.tmtpost.com/8227506.html)
+
+
+### 13. OceanBase A1轮融资超40亿
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/746ea4f23c2c.png)
+
+OceanBase A1轮融资超40亿：OceanBase 完成 A1 轮融资，总额超 40 亿元，由恒生电子等 20 多家机构参与，投后估值超 240 亿元，创下中国数据库行业单轮融资规模新纪录。
+
+CTO 杨传辉指出，AI Agent 时代数据库需向“Agent 友好”转型，核心变化包括支持毫秒级数据分支并行试错、湖库一体存算分离架构及多模态数据原生支持。
+
+📎 [原文链接](https://www.tmtpost.com/8227256.html)
+
+
+### 14. Emergent 推出 AI 广告智能体
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/59d9ca5bab81.jpg)
+
+Emergent 推出 AI 广告智能体：Emergent 发布 AI 智能体，支持在平台内创建、运行并优化 Google Ads 广告活动，旨在成为小企业的运营操作系统。
+
+该功能通过消耗 AI 代币获利，计划 2027 年 Q1 开放给平台外企业，但面临低质量网站泛滥及广告欺诈风险。
+
+📎 [原文链接](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/)
+
+
+### 15. 大厂AI使用政策收紧
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/746ea4f23c2c.png)
+
+大厂AI使用政策收紧：腾讯、阿里、字节近期收紧外部大模型使用权限，腾讯传闻压缩非技术岗位外部额度至10%，阿里禁用Anthropic全系产品，字节限制代码仓库对外部AI开放。
+
+大厂此举旨在通过组织权限管控换取真实业务场景下的高质量反馈数据，将AI从个人工具升级为企业级基础设施，竞争焦点转向内部工作流渗透率。
+
+📎 [原文链接](https://www.tmtpost.com/8225051.html)
+
+
+### 16. Aikido 估值达 40 亿美元
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/f6861f8c3fa5.jpg)
+
+Aikido 估值达 40 亿美元：比利时 AI 安全公司 Aikido 完成 3.7 亿美元 C 轮融资，估值达 40 亿美元，超越 Snyk 成为欧洲估值最高的网络安全初创公司。
+
+其统一应用安全平台通过 AI 自动化漏洞修复，全球用户团队超 20 万，客户包括丰田和 Revolut，近期收入激增 400% 接近 1 亿美元。
+
+📎 [原文链接](https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/)
+
+
+### 17. Automattic 收购 AI 设计工具 Miles
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/c928adfc16bc.jpg)
+
+Automattic 收购 AI 设计工具 Miles：WordPress 母公司 Automattic 收购了 AI 设计工具 Miles，该工具支持通过文本提示或现有文档生成设计简报，自动推荐主题、布局和图像，并直接导出为基于块的 WordPress 主题。
+
+Miles 创始人 Andy Peatling 曾于 2008 年随 BuddyPress 被 Automattic 收购，此次回归将负责继续开发 Miles 并参与其他产品贡献。
+
+此次收购正值 Automattic 经历高管离职和裁员重组期间，旨在加强其在 AI 代理和“氛围编码”领域的布局，此前公司已发布 Spacefast 工具。
+
+📎 [原文链接](https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/)
+
+
+### 18. 苹果 2026 App Store 年度大奖揭晓
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-04/9a98a00948a4.jpg)
+
+苹果 2026 App Store 年度大奖揭晓：苹果公布 2026 年 App Store Awards 获奖名单，(Not Boring) Camera 获年度 iPhone 应用，Mockup 获年度 iPad 应用，Things 3 获年度 Mac 应用，国产游戏《明日方舟：终末地》获年度 iPad 游戏。
+
+今年评选趋势明显转向交互设计与人文关怀，获奖作品强调物理手感还原、手绘原型设计及无障碍辅助，AI 不再作为唯一核心卖点。
+
+📎 [原文链接](https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign)
+
+
+### 19. Salesforce 停止披露 AI 收入
+
+Salesforce 停止披露 AI 收入：Salesforce 在最新财报中不再单独披露 AI 相关收入，将其并入整体 CRM 业务统计。
+
+📎 [原文链接](https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue)
+
+
+### 20. DoorDash 数据泄露
+
+DoorDash 数据泄露：DoorDash 宣布遭遇利用 AI 辅助的网络攻击，导致部分客户数据被非法访问。
+
+📎 [原文链接](https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175)
+
+
+### 21. Mistral 发布车祸预测模型
+
+Mistral 发布车祸预测模型：法国 AI 公司 Mistral 宣布将发布一款针对汽车行业的车祸预测 AI 模型，旨在通过技术手段提升道路安全。
+
+📎 [原文链接](https://www.wsj.com/tech/ai/mistral-targets-automotive-sector-with-new-ai-crash-prediction-model-aebf3d84)
+
+
+---
+
+*以上内容由 AI 自动生成并整理，仅供参考。*
+
+---
+
+**声明：** 本早报内容来源于公开渠道，版权归原作者所有。
