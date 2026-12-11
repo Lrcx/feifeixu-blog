@@ -1,0 +1,517 @@
+---
+title: "12.11 DeepSeek冲刺IPO，阿里HappyWan降价 | AI 早报"
+date: "2026-12-11"
+source: "AI 日报"
+category: "AI日报"
+tags: ["AI日报", "AI"]
+---
+# 12.11 DeepSeek冲刺IPO，阿里HappyWan降价 | AI 早报
+
+> 2026年12月11日 周五 · 每日精选 AI 领域重要动态
+
+---
+
+## 📋 今日摘要
+
+- Anthropic CEO 承认批准盗版，出版商索赔一亿美金 —— AI 巨头数据合规重大风险
+- DeepSeek 拟估值2500亿美元冲刺科创板IPO —— DeepSeek估值超阿里，AI行业里程碑事件
+- Gemini Transcribe 1 流式WER降至2.6%，支持8小时长音频 —— Google 语音转录能力大幅升级，抗噪与长音频处理更强
+- 阿里 HappyWan 单次生成45秒视频，API价格低至0.3元/秒 —— 阿里视频模型降价砸穿地板，MaaS 价格战升级
+- 英伟达实施端到端合规模式，保留硬件所有权 —— 英伟达重构供应链以应对出口管制
+
+**今日共收录 45 条动态，涵盖 模型与产品 13条、技术洞察 6条、行业动态 26条。**
+
+---
+
+## 🚀 模型与产品
+
+### 1. Google Gemini Transcribe 1 发布
+
+Google Gemini Transcribe 1 发布：Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转文字模型，通过 Gemini API 和 Google AI Studio 面向开发者和企业开放。
+
+Live 1 支持 88 种语言实时流式转录，流式词错误率 (WER) 降至 2.6%，抗噪能力强；Transcribe 1 支持 93 种语言，可处理长达 8 小时音频，支持 8 人说话人分离及 1000 个自定义术语。
+
+📎 [原文链接](https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/)
+
+
+### 2. 阿里 HappyWan 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/fb1ca093a7ea.jpg)
+
+阿里 HappyWan 发布：阿里发布视频生成大模型 HappyWan，单次可直出 45 秒视频，支持 70 个参考素材输入，涵盖人物、场景及运镜控制。
+
+该模型 API 定价极具竞争力，480P/720P/1080P 价格分别为 0.3/0.6/1.2 元/秒，旨在通过低价策略抢占 MaaS 市场并推动 AI 短剧业务。
+
+📎 [原文链接](https://www.tmtpost.com/8234614.html)
+
+
+### 3. Meta Muse 集成 Adobe 等商业工具
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/13a1f7c81cba.jpg)
+
+Meta Muse 集成 Adobe 等商业工具：Meta 宣布 AI 助手 Muse 新增 Adobe、HubSpot、Shopify、Slack 等 7 款商业平台集成，可跨工具提取数据并执行完整工作流。
+
+Muse 起步免费，Meta One 专业版（$14.99/月起）提供更高限额、专属商业工作空间及最多 20 人团队支持。
+
+📎 [原文链接](https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/)
+
+
+### 4. TouchWAM 全栈开源
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/94460e443ac8.webp)
+
+TouchWAM 全栈开源：破晓智能与哈工大联合全栈开源触觉灵巧操作模型 TouchWAM，基于 8,048 小时跨本体数据预训练，在 HandsOn、Bench2Dex 等四大仿真基准及十项真机任务中均位列第一。
+
+模型大幅超越 GPT-6 Astra 与 Claude Fable 5.2，通过统一触觉编码器和 System 1 反射架构，将触觉数据利用率提升近 10 倍，支持开发者在自有硬件上直接复现部署。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/516393.html)
+
+
+### 5. Amazon Bedrock AgentCore 持续洞察发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/8f117a48da0c.png)
+
+Amazon Bedrock AgentCore 持续洞察发布：Amazon Bedrock AgentCore 推出持续洞察（Continuous Insights）功能，解决批量分析导致失败模式 ID 不一致、难以跨时间追踪的问题。
+
+该功能通过内置评估器自动对会话进行失败分析，为同一类失败分配永久 ID 和名称，支持追踪故障频率变化、发现新失败模式并查看根本原因。
+
+启用需添加失败分析评估器并调用 UpdateAgentInsightStore API，洞察功能目前不收取额外费用，适用于需要治理和追踪代理稳定性的企业用户。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/)
+
+
+### 6. Amazon SageMaker AI 优化器发布
+
+Amazon SageMaker AI 优化器发布：Amazon SageMaker AI 发布优化器，通过 AI 智能体自动化数据准备、评估、模型定制和部署全流程。
+
+支持自然语言描述任务，智能体自动生成高质量训练集、执行质量检查并微调模型，显著减少 ML 工程师在数据构建上的耗时。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/)
+
+
+### 7. Amazon Nova 2.5 Sonic 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/36f11800a6f0.png)
+
+Amazon Nova 2.5 Sonic 发布：AWS 发布 Amazon Nova 2.5 Sonic 语音模型，结合 Amazon IVS 实时流媒体服务，实现端到端延迟低至 80 毫秒的对话式语音智能体。
+
+该方案通过双向流式传输处理用户打断（Barge-in），支持全球低延迟连接，适用于客服、航空等实时语音交互场景。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/)
+
+
+### 8. Chrome Gemini 技能自动应用
+
+Chrome Gemini 技能自动应用：Google 宣布 Chrome 中的 Gemini 现在可自动应用已保存的 AI 技能，当技能与当前网页及任务相关时自动触发，无需用户手动提示。
+
+用户可在创建技能时添加参考文件，Gemini 将基于背景信息生成结果，支持开启或关闭自动使用功能，目前已在 Chrome 桌面版所有支持地区推出。
+
+📎 [原文链接](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/)
+
+
+### 9. Jamf 发布 AI 助手
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/269dcd3e1028.png)
+
+Jamf 发布 AI 助手：Jamf 发布基于 Amazon Bedrock AgentCore 的 AI 助手，支持自然语言查询设备合规性与配置数据。
+
+采用 Strands Agents SDK 编排，通过 RAG 检索文档，每周使用量增长 3 倍。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/)
+
+
+### 10. SageMaker AI 集成 Glue Data Catalog
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/6bbb8d213650.png)
+
+SageMaker AI 集成 Glue Data Catalog：Amazon SageMaker AI 宣布与 AWS Glue Data Catalog 及 AWS Context 集成，自动将模型、特征组、数据集等资产编目至 Glue 目录，并提供端到端血缘追踪。
+
+支持通过 AWS Context 的知识图谱进行自然语言搜索，并兼容 OpenLineage 标准，允许连接 Databricks Unity Catalog 等第三方目录，统一治理权限。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/)
+
+
+### 11. Alesia 开源端侧 AI 防火墙
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/212e81cd5924.webp)
+
+Alesia 开源端侧 AI 防火墙：Alesia 是一款基于 Rust 开发的端侧 AI 防火墙，专为解决影子 AI 和数据泄露问题设计。它在本地检测并擦除敏感数据（如邮箱、信用卡号），拦截 AI 代理的危险命令（如 rm -rf），并支持 100+ 主流模型。
+
+该工具在设备端运行，原始提示词不上传云端，提供浏览器、IDE 和终端的全覆盖防护，并配备集中控制台用于团队策略管理和用量分析。
+
+📎 [原文链接](https://getalesia.com/en)
+
+
+### 12. LLMtrack 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/59c9be373267.png)
+
+LLMtrack 发布：LLMtrack 是一款用于监控大语言模型使用成本的工具，旨在帮助开发者识别哪些客户的 LLM 使用成本超过了其付费金额。
+
+目前提供预置工作区进行实时演示，包含合成数据而非真实场景，并支持每月免费使用 3,000 次请求，无需绑定信用卡。
+
+📎 [原文链接](https://llm-track.com/demo)
+
+
+### 13. BULX 行为AI模拟网络上线
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/6c73d4f91e1a.jpg)
+
+BULX 行为AI模拟网络上线：BULX 是一个行为AI模拟平台，允许用户创建最多1024个具有不同性格和背景的AI智能体，模拟群体对特定事件（如政策、产品发布）的反应及市场预测。
+
+平台提供智能体铸造厂功能，支持自定义智能体的行业领域和推理风格，并内置投资委员会机制进行多轮质询投票，目前面向全球用户开放注册。
+
+📎 [原文链接](https://bulx.ai)
+
+
+---
+
+## 🔍 技术洞察
+
+### 1. Gemini/Jev/Clef 安全决策模型评测
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/12bbe2b711a1.webp)
+
+Gemini/Jev/Clef 安全决策模型评测：Latent Space 评测 Gemini、Jev 和 Clef 三款安全决策模型，Gemini 在 JevBench 排名第一且高难度攻击拦截率仅 13.8%，但存在 6.1% 的误拦率。
+
+Jev 延迟仅 199ms 且成本最低（$23/百万次），但默认阈值下漏防近 43% 的攻击且概率不稳定；Clef 拦截率与 Gemini 相当，但成本高达 $91/百万次。
+
+建议对安全性要求高的场景使用 Gemini，追求性价比且能接受微调阈值的场景使用 Jev，Clef 因性价比低暂不推荐。
+
+📎 [原文链接](https://latent.space/p/decision-models-security/)
+
+
+### 2. AI Agent 支付守卫评测
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/893a1c8c0177.png)
+
+AI Agent 支付守卫评测：Max Taylor 在 ETHGlobal 测试 33 个 AI 守卫拦截 3,465 种骗局，发现由 DeepSeek V4 Flash 等廉价模型组成的委员会以约 0.001 美元/次的成本达到 95% 准确率，成本仅为 GPT-4o 等前沿模型的八分之一。
+
+该方案通过分离请求与审批，利用多模型投票机制有效防止智能体资金被盗，代码已开源，为 Agent 安全监控提供了高性价比的落地参考。
+
+📎 [原文链接](https://www.maxtaylor.me/articles/i-ran-3-465-scams-past-33-ai-guards-here-s-who-caught-them-ethglobal)
+
+
+### 3. Databox Genie 上线 AgentCore Memory
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/a806cb6deccc.png)
+
+Databox Genie 上线 AgentCore Memory：Databox 为 AI 分析师 Genie 集成 Amazon Bedrock AgentCore Memory，实现跨会话长期记忆，自动学习用户偏好与业务上下文，解决每次对话需重复解释指标的问题。
+
+架构基于 LangGraph 与 EKS，记忆加载中位数 0.39 秒，支持用户独立命名空间隔离与一键清除，98% 活跃用户保存偏好，由小型团队在 3 个月内完成上线。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/)
+
+
+### 4. Lovable 估值 130 亿美元
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/12bbe2b711a1.webp)
+
+Lovable 估值 130 亿美元：AI 编程工具 Lovable 估值达 130 亿美元，其 CTO Fabian Hedin 在播客中分享了多代理系统的工程实践，包括通过并行生成并筛选代码优胜者、使用 Rust 重写 Vite 优化内存占用，以及通过 Drafts 功能支持多方向尝试。
+
+团队发现早期多代理系统反而降低体验，且按消息计费导致亏损，目前正探索代理整合企业的条件，核心挑战在于客户付费意愿及代码编译通过率。
+
+📎 [原文链接](https://latent.space/p/lovable/)
+
+
+### 5. Kage Gate 开源 LLM 审计工具
+
+Kage Gate 开源 LLM 审计工具：Kage Gate 是开源的 LLM 审计工具，通过 AST 清洗和静态分析门禁防止安全规则被绕过，适用于大模型应用的安全合规检查。
+
+📎 [原文链接](https://github.com/phobetor-ops/kage-gate)
+
+
+### 6. TokenPath 开源 LLM 互动教程
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/a379ed184a80.png)
+
+TokenPath 开源 LLM 互动教程：TokenPath 是面向软件工程师的 LLM 互动教程，包含 7 大轨道、48 个站点，涵盖基础、推理工程、后训练、强化学习及生产智能体等全链路知识。
+
+每个站点支持“动手实践”与“深入探索”双模式，提供 PyTorch 源码级解析及 GPT-2 在线可视化交互，帮助开发者从原理到部署系统掌握 AI 工程。
+
+📎 [原文链接](https://tokenpath.dev/)
+
+
+---
+
+## 🌐 行业动态
+
+### 1. Anthropic CEO 承认批准盗版
+
+Anthropic CEO 承认批准盗版：Anthropic CEO 承认曾亲手批准使用盗版内容，引发出版商一亿美金索赔，涉及 AI 训练数据合规性争议。
+
+📎 [原文链接](https://www.jiqizhixin.com/articles/2026-12-10-10?source=rss)
+
+
+### 2. DeepSeek 冲刺科创板IPO
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/ac4433f8144a.jpg)
+
+DeepSeek 冲刺科创板IPO：据路透社援引知情人士消息，DeepSeek计划于明年2月6日农历春节前向科创板提交IPO申请，目标估值约2500亿美元（约合人民币1.67万亿元），这一估值已超过阿里巴巴最新市值。
+
+DeepSeek有望于2027年年中在科创板上市，其估值目标较今年10月完成1000亿元人民币融资后的超6000亿元估值跃升近3倍，腾讯、宁德时代、中芯国际等均为投资方。
+
+📎 [原文链接](https://zhidx.com/p/619262.html)
+
+
+### 3. 英伟达调整芯片销售模式
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/bde440110135.webp)
+
+英伟达调整芯片销售模式：英伟达宣布采用“端到端合规商业模式”，向云服务商提供完整计算机系统而非零部件，并保留硬件所有权以追踪最终用户。
+
+该举措要求云服务商披露用户信息并配合实地检查，旨在防止 Blackwell 芯片违规转售中国，规避出口管制风险。
+
+📎 [原文链接](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/)
+
+
+### 4. 2026年LLM API价格排名
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/5519adc60ab6.png)
+
+2026年LLM API价格排名：Contextwaise 发布 2026 年 LLM API 价格排名，OpenAI GPT-5 Nano 以输入 $0.05/百万 token 成为最便宜模型。
+
+按客服、RAG 等四种工作负载实测，GPT-5 Nano 开启缓存后成本最低，最贵模型与最便宜模型成本相差 293 倍。
+
+Google Gemini 系列提供 7 款免费层级模型，DeepSeek V4.1 Flash 非高峰时段享 50% 折扣，Gemini 3.8/3.6 将于 2027 年涨价。
+
+📎 [原文链接](https://contextwaise.com/cheapest-llm-api)
+
+
+### 5. Nscale Anthropic 数据中心项目搁置
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/52bf456f33b7.jpg)
+
+Nscale Anthropic 数据中心项目搁置：Nscale 暂缓西弗吉尼亚州 80GW Monarch 数据中心建设，Anthropic 原计划托管的 13.8GW 产能及 450 亿美元投入受阻。
+
+英伟达收紧融资策略，其“最后贷款人”角色减弱，导致项目 IPO 推迟至 2027 年，反映 AI 基建资本募集面临挑战。
+
+📎 [原文链接](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)
+
+
+### 6. 三星145亿美元收购Modexus
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/746ea4f23c2c.png)
+
+三星145亿美元收购Modexus：三星电子以145亿美元全现金收购美国热管理企业Modexus Solutions，创下韩国企业海外并购纪录。
+
+此举旨在补齐数据中心液冷温控短板，应对单机柜功率密度超100kW带来的散热瓶颈，确立从芯片到冷源的纵向协同壁垒。
+
+📎 [原文链接](https://www.tmtpost.com/8235706.html)
+
+
+### 7. Meta Velox 移交 Linux Foundation
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/5decfe034449.webp)
+
+Meta Velox 移交 Linux Foundation：Meta 将 C++ 执行引擎 Velox 贡献给 Linux Foundation，计划成立供应商中立的 Velox Foundation。
+
+Velox 拥有 4.2k GitHub 星标，Google、IBM、Microsoft 等 8 家大厂赞助，通过 Apache Gluten 加速 Spark 性能提升 3.34 倍。
+
+📎 [原文链接](https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/)
+
+
+### 8. 英伟达黄仁勋薪酬调整
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/d1708ec1428b.webp)
+
+英伟达黄仁勋薪酬调整：英伟达向SEC提交文件，宣布CEO黄仁勋年度基本工资降至1美元，并暂停现金奖金及新股票奖励至2028财年，同时放弃约1.89亿美元未归属股权。
+
+同日英伟达向CFO等四位核心高管发放总计8000万美元留任股票奖励，凸显创始人降薪与高管激励并行的薪酬结构调整。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/516403.html)
+
+
+### 9. 小米18标准版发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/1c1a2b883d23.png)
+
+小米18标准版发布：小米发布小米18标准版，搭载骁龙8 Elite芯片、2亿像素主摄及潜望长焦，电池7250mAh，补贴后售价3199元。
+
+同期发布小米AI眼镜Pro，支持眼动追踪与低功耗相机，实现实时视觉问答、会议PPT识别及16小时续航。
+
+📎 [原文链接](https://zhidx.com/p/619213.html)
+
+
+### 10. 华为 CANN 开源社区一年
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/08cc76d929e6.png)
+
+华为 CANN 开源社区一年：华为昇腾AI计算架构CANN开源一年，截至12月1日有效代码行数近5000万行，其中超一半来自非华为开发者，社区规模首次实现外部贡献者超越内部。
+
+CANN已建立40多个行业SIG，覆盖电力、交通等15个领域，并联合高校推出“学练赛证聘”体系，通过CANN-Learning-Hub和挑战赛培养底层AI Infra人才。
+
+📎 [原文链接](https://zhidx.com/p/619011.html)
+
+
+### 11. 腾讯元宝搜索网页版发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/746ea4f23c2c.png)
+
+腾讯元宝搜索网页版发布：腾讯元宝搜索网页版正式发布，依托混元大模型重构搜索链路，建立千亿级索引并接入微信生态内容，旨在解决传统搜索广告干扰及信息失真问题。
+
+该产品采用双链路召回机制，严格区分自然结果与广告区域，并部署大模型识别低质软文，将信源权威性作为核心权重，标志着AI搜索从粗放“喂料”转向结构化与权威化。
+
+📎 [原文链接](https://www.tmtpost.com/8234398.html)
+
+
+### 12. 钛媒体2026具身智能十强揭榜
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/746ea4f23c2c.png)
+
+钛媒体2026具身智能十强揭榜：钛媒体发布2026 EDGE AWARDS「最佳具身智能企业」榜单，宇树科技、智元、千寻智能等十家企业入选。
+
+宇树科技成为A股人形第一股，2025年营收16.99亿元、净利5.91亿元，实现规模化盈利；智元累计下线超2万台机器人。
+
+千寻智能融资超40亿元，开源Spirit v1.8模型；智平方发布全球首个类脑架构大模型AlphaBrain并获惠科千台订单。
+
+📎 [原文链接](https://www.tmtpost.com/8235984.html)
+
+
+### 13. 博通单季营收逼近翻倍
+
+博通单季营收逼近翻倍，AI半导体业务暴涨245%，全年营收有望冲破千亿美元大关。
+
+📎 [原文链接](https://news.cnblogs.com/n/847657/)
+
+
+### 14. AWS AgentCore 发布 AI 代理治理方案
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/0cc1ae79820f.png)
+
+AWS AgentCore 发布 AI 代理治理方案：AWS 发布 Amazon Bedrock AgentCore 治理原型，通过 AgentCore Gateway 设置启动前和工具调用前两个检查点，拦截未获批准的代理请求。
+
+方案引入基于 W3C 标准的数字护照机制，由 AWS KMS 签名并由 Policy in AgentCore 执行 Cedar 策略，实现审批、暂停、撤销的全流程自动化管控。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/)
+
+
+### 15. Instinct AI 智能体接入 Google Messages
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/3438db9c3dfc.jpg)
+
+Instinct AI 智能体接入 Google Messages：估值 100 亿美元的 AI 初创公司 Instinct 宣布将其 AI 智能体接入 Google Messages，支持 RCS 富通信服务，实现 iPhone 与 Android 默认短信应用互通。
+
+该功能首先在美国上线，利用 RCS 特性支持高分辨率图片、输入指示和已读回执，用户可在不同平台保持账户、任务和记忆同步，无需切换应用。
+
+📎 [原文链接](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/)
+
+
+### 16. GUESS 基于 Bedrock 打造穿搭助手
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/b500f6414295.png)
+
+GUESS 基于 Bedrock 打造穿搭助手：GUESS 基于 Amazon Bedrock 构建了虚拟造型助手，支持自然语言搜索实时目录并生成多套搭配建议。
+
+系统采用意图解析、OpenSearch 语义检索与模型策展分离架构，结合 Titan 多模态嵌入实现精准推荐。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/)
+
+
+### 17. Google SynthID Detector 更新
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/f8e5730c7f8c.webp)
+
+Google SynthID Detector 更新：Google 更新 SynthID Detector 以检查 C2PA 内容凭证，并推出 Verify AI API，用于验证 AI 生成内容的来源和真实性。
+
+📎 [原文链接](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/)
+
+
+### 18. Google Playground 全球扩展
+
+Google Playground 全球扩展：Google Playground 宣布扩展至全球 30 多个新国家/地区，并新增支持 40 多种语言，用户无需编写代码即可在浏览器中构建和分享游戏。
+
+📎 [原文链接](https://blog.google/innovation-and-ai/technology/ai/playground-expansion/)
+
+
+### 19. Conduct 估值达13.5亿美元
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/feca286c6767.jpg)
+
+Conduct 估值达13.5亿美元：Palantir 前高管创立的 Conduct 完成 1 亿美元融资，估值达 13.5 亿美元，由 Iconiq 领投。
+
+Conduct 专注企业遗留系统（SAP/Oracle）的 AI 分析与重构，解决代码修改前的理解瓶颈，客户包括力拓、DHL。
+
+📎 [原文链接](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/)
+
+
+### 20. Mend 2026 AI AppSec 报告
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/5decfe034449.webp)
+
+Mend 2026 AI AppSec 报告：Mend.io 发布《2026 年 AppSec 中 AI 现状报告》，基于 500 名安全从业者调研显示，70% 的组织由 AI 编写或实质性修改了至少 25% 的生产代码。
+
+尽管 84% 的团队代码产量提升，但 77% 发现更多安全问题，50% 的积压量反而增加；仅 12% 的组织由 AppSec 团队负责 AI 安全，治理缺口显著。
+
+📎 [原文链接](https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/)
+
+
+### 21. Perfect 智能媒体融资
+
+Perfect 智能媒体融资：Perfect 公司推出“智能媒体”产品，将推荐算法与生成式视频模型融合，实现实时互动内容生成。
+
+该产品由 Kalshi 创始工程师 Ben Rapport 创立，获 Index Ventures 领投的 7000 万美元种子轮融资。
+
+📎 [原文链接](https://www.404media.co/perfect-intelligent-media/)
+
+
+### 22. Meta 前 iOS 设计师 Alan Dye 转型
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/7d58de53d148.jpg)
+
+Meta 前 iOS 设计师 Alan Dye 转型：前苹果 iOS 首席设计师 Alan Dye 加入 Meta 后，主导构建以 AI Agent 为核心的新交互范式，提出“意图操作系统”概念，旨在取代传统 App 图标界面。
+
+Meta 推出“星群”硬件架构，以云端 Muse 为中枢，涵盖智能眼镜、手表及 299 美元的 Muse Charm 钥匙扣设备，手机退化为复杂信息处理终端。
+
+该设计哲学试图让 AI 主动接管个人上下文与任务调度，引发关于隐私让渡及 Meta 掌控个人数据权力的行业关注。
+
+📎 [原文链接](https://www.ifanr.com/1700177?utm_source=rss&utm_medium=rss&utm_campaign)
+
+
+### 23. 硅光产业格局与国产机会
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/46aacc0ccb9c.jpg)
+
+硅光产业格局与国产机会：2026年被视为硅光产业爆发元年，全球市场规模预计达90亿美元，英特尔、博通、思科分别主导光计算、CPO和相干传输路线。
+
+国内中际旭创、新易盛等下游光模块厂商占据全球前七席，但上游DSP芯片、EML激光器及先进工艺仍由海外巨头主导，存在供应链断供风险。
+
+📎 [原文链接](https://www.tmtpost.com/8236056.html)
+
+
+### 24. 海光C86-4G/H 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/aec73645a6e9.png)
+
+海光C86-4G/H 发布：海光发布C86-4G/H系列CPU，专为智能体沙箱调度场景设计，单节点可支撑上千个沙箱同时在线，并发吞吐达700+Mbps。
+
+该芯片采用Chiplet架构，配备96核心与AVX-512指令集，INT8推理性能较前代提升48.5%，通过硬件级隔离与NUMA调优解决智能体执行的安全与长尾时延问题。
+
+📎 [原文链接](https://zhidx.com/p/618943.html)
+
+
+### 25. Instinct AI 扩展至 Android
+
+Instinct AI 扩展至 Android：AI 智能体 Instinct 宣布从 iOS iMessage 扩展至 Android 平台及独立应用，旨在覆盖更广泛的移动端用户群体。
+
+📎 [原文链接](https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app)
+
+
+### 26. Google工程师因AI安全辞职
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-11/62ebcf9abc4b.webp)
+
+Google工程师因AI安全辞职：Google工程师Jeff Klingner因担忧AI开发速度失控及公司违背不开发自主武器AI的承诺而辞职。
+
+他批评Google将资源过度投入递归自我改进（RSI）竞赛，且内部AI安全社区未能产生实质影响。
+
+📎 [原文链接](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)
+
+
+---
+
+*以上内容由 AI 自动生成并整理，仅供参考。*
+
+---
+
+**声明：** 本早报内容来源于公开渠道，版权归原作者所有。
