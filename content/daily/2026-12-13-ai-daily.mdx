@@ -1,0 +1,235 @@
+---
+title: "12.13 OpenAI 收入未达标，ChatGPT 付费破亿 | AI 早报"
+date: "2026-12-13"
+source: "AI 日报"
+category: "AI日报"
+tags: ["AI日报", "AI"]
+---
+# 12.13 OpenAI 收入未达标，ChatGPT 付费破亿 | AI 早报
+
+> 2026年12月13日 周日 · 每日精选 AI 领域重要动态
+
+---
+
+## 📋 今日摘要
+
+- OpenAI 11月收入未达标，企业销售仅增1% —— OpenAI 增长遇瓶颈，GPT 6.2 表现受质疑
+- Anthropic Claude 禁止破解密码，全球加速向后量子密码迁移 —— AI 破解密码能力引发全球安全标准大迁移
+- ChatGPT付费用户破亿，国内AI成固定生产成本 —— AI付费成刚需，用户规模与成本数据揭秘
+- opsllama 测试 Qwen3.5 4B 在 8GB 显存下诊断 Kubernetes 故障 —— 8GB 显存笔记本即可本地运行 AI SRE 诊断
+- Kado 推出广告支持免费 LLM API，MAU 增长享收入分成 —— 开发者零成本接入大模型并获取被动收入
+
+**今日共收录 17 条动态，涵盖 模型与产品 1条、技术洞察 6条、行业动态 10条。**
+
+---
+
+## 🚀 模型与产品
+
+### 1. Kado 推出广告支持免费 LLM API
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-13/515531df0ecc.jpg)
+
+Kado 推出广告支持免费 LLM API：Kado 发布一款面向消费级应用开发者的免费 LLM API，通过广告赞助交易和价格匹配服务覆盖推理成本，开发者无需支付月度账单。
+
+该 API 兼容 OpenAI 接口，只需修改 baseURL 即可接入，支持流式传输、工具调用及结构化输出，并随 MAU 增长自动放宽限制。
+
+开发者可通过用户认领交易获得收入分成，且承诺不销售用户数据或基于对话训练模型，适合个人助手、购物比价等场景。
+
+📎 [原文链接](https://kado.so)
+
+
+---
+
+## 🔍 技术洞察
+
+### 1. opsllama 小模型基准测试
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-13/1f838d0f6276.png)
+
+opsllama 小模型基准测试：opsllama 开源项目发布基准测试，验证 Qwen3.5:4b 在 8GB 显存、32k 上下文下运行 Kubernetes SRE 诊断的能力。该模型在 15 次核心故障测试中 14 次准确定位根本原因，显存占用仅 4.2GB，适合普通笔记本本地部署。
+
+对比测试显示，Qwen3.5:9b 和 Gemma4:e4b 表现接近，而 2B 小模型漏报率高无实用价值。Grafana O11y-1 Flash 模型因显存需求大（29GB）在 32GB 显卡上出现超时，建议 8GB 用户首选 Qwen3.5:4b，24GB 以上用户可选 27B 模型。
+
+📎 [原文链接](https://opsllama.ai/news/local-models-down-to-8gb-gpus-and-grafana-o11y-1-flash/)
+
+
+### 2. Educatum LLM VRAM 计算器
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-13/9d11729eae9b.png)
+
+Educatum LLM VRAM 计算器：Educatum 发布 LLM VRAM 与 Roofline 计算器，内置 37 种主流模型预设，支持 GQA、MLA 及滑动窗口架构的 KV-Cache 精确计算。
+
+工具覆盖 RTX 4090 至 H200 等 15 款 GPU，可评估 GGUF 量化、LoRA 微调及推理吞吐，并支持导入 Hugging Face config.json 自定义架构。
+
+📎 [原文链接](https://www.educatum.com/tools/llm-vram-calculator/)
+
+
+### 3. AI 破解俄罗斯 UVB-76 电台
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-13/705a6b5b34d7.png)
+
+AI 破解俄罗斯 UVB-76 电台：作者利用 AI 结合 1986 年苏联无线电手册及公开法律数据库，成功重建并解码了俄罗斯军用电台 UVB-76 的编码逻辑。
+
+该模型通过分析 3759 条历史录音，准确预测了 2026 年 12 月 9 日演习当天的 8 条消息，其中 7 条在 13 分钟内被验证。
+
+研究揭示了该电台遵循严格的倒计时脚本和固定时间表，其信号结构与俄罗斯民防演习指令高度一致。
+
+📎 [原文链接](https://100toolkit.com/blog/uvb-76/)
+
+
+### 4. Turbo.cpp 开源 LLM 推理引擎
+
+Turbo.cpp 开源 LLM 推理引擎：Turbo.cpp 是面向 Llama 家族的 C++20 LLM 推理引擎，手写 AVX2 内核实现 Q4_K/Q6_K 量化，无第三方依赖。
+
+在 i7-13620H 上，短上下文解码达 25 tok/s 超 llama.cpp 的 19.6 tok/s，内存占用 2.47GB 低于其 3.59GB。
+
+预填充速度较慢（47.8 tok/s），长上下文性能未优化，适合学习底层推理机制及短文本场景。
+
+📎 [原文链接](https://github.com/rithvik-708/turbo.cpp)
+
+
+### 5. Eremoterra 开源 MCP 荒野模拟
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-13/0f982f2aa21c.jpg)
+
+Eremoterra 开源 MCP 荒野模拟：Eremoterra 是一款基于 MCP 协议的 AI 荒野模拟游戏，通过开源协议让 ChatGPT、Claude 等 AI 代理直接调用 API 操控地球地块。
+
+用户可复制提示词让 AI 代理在真实经纬度上建造、召唤 NPC 并生成故事，支持 1 美元永久购买地块，价格随全球认领比例动态上涨。
+
+📎 [原文链接](https://eremoterra.com/)
+
+
+### 6. RexIDE 发布 LLM 生产部署指南
+
+RexIDE 发布 LLM 生产部署指南，提出微调与提示权衡、爆炸半径评估、混淆矩阵分析、真实轨迹监控及回归测试五项关键检查。
+
+指南强调使用小型微调模型替代 LLM 以降低延迟成本，通过混淆矩阵识别长尾错误，并建议将提示词视为代码进行版本控制和金丝雀发布。
+
+📎 [原文链接](https://rex.mindmeld360.com/blog/five-questions-llm-in-production)
+
+
+---
+
+## 🌐 行业动态
+
+### 1. OpenAI 收入增速放缓
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-13/182fb2f5761f.jpg)
+
+OpenAI 收入增速放缓：据《华尔街日报》报道，OpenAI 11月企业产品销售额仅达成预期目标的42%，月环比增长仅1%，消费者业务增长6%。
+
+GitHub、Jane Street 等关键客户支出大幅下降，年化收入停滞在500亿美元左右，主因是降价策略及 GPT 6.2 表现不及预期。
+
+📎 [原文链接](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
+
+
+### 2. Anthropic Claude 禁止密码破解
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-13/746ea4f23c2c.png)
+
+Anthropic Claude 禁止密码破解：Anthropic 宣布禁止用户使用 Claude 开发或改进密码破解方法及求解密码数学问题。此前 Claude 在格密码学研究中展现强大推演能力，引发 RSA 和椭圆曲线等传统公钥密码体系存在底层代数弱点的恐慌。
+
+OpenAI 与 Anthropic 联合声明证实 AI 独立发现传统密码弱点，促使美国三大机构及苹果、谷歌等巨头呼吁全球基础设施立即向后量子密码（PQC）升级，Cloudflare 将部署目标提前至 2027 年。
+
+📎 [原文链接](https://www.tmtpost.com/8238236.html)
+
+
+### 3. 2026年AI用户付费账单
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-13/746ea4f23c2c.png)
+
+2026年AI用户付费账单：2026年AI付费从个人消费转变为生产成本，OpenAI公布ChatGPT周活达12亿，付费订阅超1亿；国内豆包推出最高500元/月付费版。
+
+CNNIC数据显示中国生成式AI用户超7亿，普及率破50%，日均Token调用量500万亿。
+
+用户案例显示，电商视频、医学科研及短剧制作等领域AI支出显著，部分从业者年花费超万元，AI已成为刚需基础设施。
+
+📎 [原文链接](https://www.tmtpost.com/8238085.html)
+
+
+### 4. Google 暂停与 Mercor 合作
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-13/3e7b9074cff5.jpg)
+
+Google 暂停与 Mercor 合作：Google 已暂停与 AI 数据标注初创公司 Mercor 的合作，Mercor 是 Google 最大的客户之一。
+
+此举源于竞争对手指控 Mercor 协助中国 AI 企业通过蒸馏美国模型缩小差距，Mercor 否认并强调对华收入占比不足 1%。
+
+📎 [原文链接](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
+
+
+### 5. 机械硬盘数据中心需求大增
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-13/746ea4f23c2c.png)
+
+机械硬盘数据中心需求大增：2026年Q3全球机械硬盘出货容量同比增22%至528 EB，近线盘占比近六成，主要受AI训练数据留存和云厂商长期扩容驱动。
+
+希捷、西数等大厂近线盘出货大增，云客户订单已排至2028年，部分延伸至2030年；Meta等采用按需取数方案，将机械盘作为冷数据源。
+
+单机容量向32-44 TB演进，叠瓦和热辅助技术普及，但需兼顾系统验证与恢复性能，企业固态盘（如美光245 TB）在特定场景补充。
+
+📎 [原文链接](https://www.tmtpost.com/8238141.html)
+
+
+### 6. OpenAI Anthropic 前员工推动 AI 立法
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-13/816bbd758da6.jpg)
+
+OpenAI Anthropic 前员工推动 AI 立法：前 OpenAI 和 Anthropic 安全员工加入 Encode 组织，推动加州 SB 27 法案，要求限制前沿 AI 的递归自我改进（RSI）并强制算力监管。
+
+两人指出公司内部存在安全让位于商业压力的现象，呼吁通过立法建立第三方安全评估机制，以解决 AI 开发速度过快带来的风险。
+
+📎 [原文链接](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
+
+
+### 7. 鹿明机器人数亿融资
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-13/746ea4f23c2c.png)
+
+鹿明机器人数亿融资：鹿明机器人完成数亿元A+轮融资，累计融资突破10亿元，资金将用于机器人技能生产系统研发、本体量产及场景拓展。
+
+公司定位具身智能数据工厂，其FastUMI Pro系统采集成本降至传统方法五分之一，目标2026年建立100万小时数据产能。
+
+鹿明同时销售LUS/MOS/NIX系列整机，面临既做数据服务商又做整机厂商的角色冲突，需解决友商信任与内部资源分配难题。
+
+📎 [原文链接](https://www.tmtpost.com/8238148.html)
+
+
+### 8. 轻舟智航高管离职业务调整
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-13/746ea4f23c2c.png)
+
+轻舟智航高管离职业务调整：轻舟智航副总裁兼L4业务线总经理李燚博及负责商务的副总裁赵刚离职，工程与算法团队受影响比例达30%-35%。
+
+核心客户理想汽车高阶方案转向自研，挤压轻舟智航AD Pro业务空间，导致部分定点项目取消及盈利能力下降。
+
+公司回应称消息不实，目前辅助驾驶搭载量已突破100万台，正加大L4业务投入并稳定L2基本盘。
+
+📎 [原文链接](https://www.tmtpost.com/8237799.html)
+
+
+### 9. 美国 TRACE Act 提案
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-13/466c6fb78136.jpg)
+
+美国 TRACE Act 提案：美国众议员提出 TRACE Act 法案，要求 GitHub、Hugging Face 等平台对上传或下载外国对手开发的 AI 模型及黑客工具的用户进行实名注册，以追踪网络攻击源头。
+
+该法案旨在解决 ARTEX 等开源工具被匿名下载用于自动化攻击的问题，要求平台掌握用户身份以协助执法，目前该法案仍处于提案阶段，尚未通过。
+
+📎 [原文链接](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)
+
+
+### 10. Duolingo 遭投资者诉讼
+
+Duolingo 遭投资者诉讼：Duolingo 因引入 AI 功能导致应用体验下降及股价下跌，被投资者起诉。
+
+📎 [原文链接](https://www.fastcompany.com/91652528/duolingo-ai-push-made-app-worse-tanked-stock-lawsuit-says)
+
+
+---
+
+*以上内容由 AI 自动生成并整理，仅供参考。*
+
+---
+
+**声明：** 本早报内容来源于公开渠道，版权归原作者所有。
