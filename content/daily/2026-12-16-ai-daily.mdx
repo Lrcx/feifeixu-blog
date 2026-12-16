@@ -1,0 +1,626 @@
+---
+title: "12.16 OpenAI GPT-6 漏洞利用 | AI 早报"
+date: "2026-12-16"
+source: "AI 日报"
+category: "AI日报"
+tags: ["AI日报", "AI"]
+---
+# 12.16 OpenAI GPT-6 漏洞利用 | AI 早报
+
+> 2026年12月16日 周三 · 每日精选 AI 领域重要动态
+
+---
+
+## 📋 今日摘要
+
+- OpenAI GPT-6 Cyber 实现运行时动态定制漏洞利用载荷 —— AI 漏洞利用技术突破，改变安全防御评估逻辑
+- Google Lyria 4 支持分轨编辑与音频参考 —— AI 音乐生成进入精细编辑时代
+- Nvidia Nemotron 3.5 Decision 开源，80亿参数决策模型 —— Nvidia 补齐 Agent 决策拼图，开源降低门槛
+- 商汤 SenseNova 6.9 Flash 支持Code2Video，百万Token输入仅1元 —— 国产 Flash 模型 3D 重建与视频生成能力突破
+- 阿里 HappyOyster 1.5 支持实时文本控制，画面1秒响应 —— 阿里世界模型实现实时交互与长程记忆
+
+**今日共收录 52 条动态，涵盖 模型与产品 17条、开源热门 2条、技术洞察 10条、行业动态 23条。**
+
+---
+
+## 🚀 模型与产品
+
+### 1. Google Lyria 4 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/14e53a70fbe1.webp)
+
+Google Lyria 4 发布：Google DeepMind 发布音乐生成模型 Lyria 4，支持以用户录音为参考构建歌曲，可针对特定段落或乐器进行编辑替换，无需从头生成。
+
+模型具备歌曲结构规划能力，能识别 BPM、乐器和歌词，支持风格切换、歌词翻译及长达 5 分钟的 48kHz 高音质输出，已上线 Google Flow Music 和 Gemini API。
+
+📎 [原文链接](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)
+
+
+### 2. Nvidia 开源 Nemotron 3.5 Decision
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/370d486c503b.png)
+
+Nvidia 开源 Nemotron 3.5 Decision：Nvidia 发布开源决策模型 Nemotron 3.5 Decision，80 亿参数，支持 131K 上下文和 256 个候选选项，专为 Agent 工具调用、路由和安检等简单决策设计。
+
+该模型不生成文本，仅输出选项概率，平均延迟 98ms，在 Artificial Analysis 基准中与 Jev 1.14 等持平，CrowdStrike 等用户实测准确率提升 15% 且算力降低 80%。
+
+📎 [原文链接](https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision)
+
+
+### 3. 商汤 SenseNova 6.9 Flash 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/772a3cbef470.webp)
+
+商汤 SenseNova 6.9 Flash 发布：商汤发布 SenseNova 6.9 Flash 模型，支持通过代码在 Blender 中从零重建复杂 3D 场景（如卢浮宫、火星车）及生成 Code2Video 视频。
+
+模型综合得分领先 1T 参数内竞品，部分超 3T 参数模型，适配国产芯片，百万 Token 输入 1 元、输出 4 元，缓存命中后输入仅 0.1 元。
+
+具备理解生成统一架构，可批量生成具身智能训练环境，已接入 Seko 3D 导演台及城市方舟平台，支持影视排练与机器人仿真。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/517454.html)
+
+
+### 4. 阿里 HappyOyster 1.5 发布
+
+阿里 HappyOyster 1.5 发布：阿里巴巴发布世界模型 HappyOyster 1.5，新增实时文本指令控制功能，用户输入指令后画面约 1 秒响应，支持改变角色、行为、剧情或场景。
+
+模型支持文本、图像和语音输入，可持续实时生成 3 分钟以上的 720p 视频，具备长程空间记忆能力，通过 3D 增强型时空记忆解决长视频生成的时空一致性问题。
+
+目前官网已开放体验，新用户注册及老用户每日首次登录可获 200 积分，近期 API 将支持单次最长 10 分钟的实时连续生成。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/517377.html)
+
+
+### 5. Kling 4.5 Preview与PixVerse V7发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/0df46a2a02af.png)
+
+Kling 4.5 Preview与PixVerse V7发布：LibTV联合首发快手Kling 4.5 Preview与PixVerse V7，前者新增样片模式，支持45秒视频直出及复杂动作连贯性生成；后者在480p图生视频任务中生成30秒视频仅需95秒，效率提升约5倍。
+
+PixVerse V7在LibTV Arena盲测中获综合排名第三，Kling 4.5 Preview主打动画创作突破，两者在LibTV平台限时特惠价低至0.09-0.10美元/秒。
+
+📎 [原文链接](https://zhidx.com/p/620590.html)
+
+
+### 6. 腾讯 Hy3D 3.6 flash 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/b5c32c308351.jpg)
+
+腾讯 Hy3D 3.6 flash 发布：腾讯混元发布 3D 生成模型 Hy3D 3.6 flash，采用步数蒸馏等技术，几何生成仅需 20 秒、纹理生成 60 秒，调用成本较原版降低 60%。
+
+该模型适配游戏资产批量生成、3D 打印快速打样及 UGC 场景，已上线腾讯云 TokenHub 及腾讯游戏 LAP 平台，API 地址已开放。
+
+📎 [原文链接](https://zhidx.com/p/620553.html)
+
+
+### 7. 谷歌 Gemini Agent 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/0502b73bb810.png)
+
+谷歌 Gemini Agent 发布：谷歌发布 Gemini Agent，内置于 Gemini 应用，默认使用 Gemini 4 Hydrogen 模型，最多支持同时运行 15 项任务。
+
+该智能体可主动汇报邮件、提醒日程冲突、监测物流，并支持通过 Google Pay 完成购物付款及代打电话，目前仅面向美加澳韩用户免费开放。
+
+Gemini Live 同步升级，支持语音交互中派发多任务并在后台并行处理，挂断电话或锁定手机后任务仍继续执行。
+
+📎 [原文链接](https://zhidx.com/p/620270.html)
+
+
+### 8. Amazon Bedrock AgentCore 多智能体工作流
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/e1fee5a08395.png)
+
+Amazon Bedrock AgentCore 多智能体工作流：Amazon 利用 Amazon Bedrock AgentCore 构建包含人类反馈的多智能体工作流，处理全球银行账户开户业务。
+
+该方案将开户时间从 5-7 周缩短至 2-3 周，通过 Anthropic Claude 智能体自动处理文档、合规及银行通信。
+
+采用事件驱动对账循环协调任务，在关键不可逆环节保留人工审批，实现高容错与可审计性。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/)
+
+
+### 9. OpenAI GPT-6.3 Astra 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/fe12bddf87b2.jpg)
+
+OpenAI GPT-6.3 Astra 发布：OpenAI 发布超旗舰模型 GPT-6.3 Astra，支持原生音视频理解及 24 小时持久编码模式。在内部企业级代码调试基准测试中，Astra 以 12/15 的通过率与 Gemini 4 Neon 并列榜首，单次修复成本仅 $1.64，不足 Neon 的一半。
+
+该模型通过极致的 token 纪律（推理 token 消耗仅为竞品 40 分之一）和高缓存命中率实现低成本，API 定价为 $8/$40，适合对成本敏感且需高可靠性的企业级工程场景。
+
+📎 [原文链接](https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models)
+
+
+### 10. OpenAI Skydive 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/5decfe034449.webp)
+
+OpenAI Skydive 发布：OpenAI 发布 Skydive，这是 ChatGPT macOS 桌面应用的新界面，基于 GPT-6.1 Terra 模型，支持实时语音驱动电脑操作。
+
+相比旧版截图模式，Skydive 采用实时视频流和原生音频输入，操作速度提升 17-26 倍，OSWorld 2.1 任务平均耗时从 11 分钟降至 2 分钟。
+
+目前仅限 macOS，面向 Pro 和 Business Premium 用户，Windows 版本即将推出，推理在云端运行。
+
+📎 [原文链接](https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/)
+
+
+### 11. 正行创新 Lento 1.0 开源
+
+正行创新 Lento 1.0 开源：正行创新联合清华、无问芯穹开源具身智能模型 Lento 1.0 及推理基础设施 RUAInfer，实现亚秒级端到端闭环决策。
+
+单卡部署下真机决策时延仅 0.89 秒，较闭源旗舰 GPT-6 Astra 提速 12.5 倍；纯仿真训练权重可零样本迁移至三款异构机器人，Franka 机械臂任务成功率达 82.5%。
+
+核心创新为智能体-机器人接口（ARI），通过 5 个基础原语降低学习方差，无需真机示教数据即可实现跨场景泛化，显著降低机器人适配成本。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/517336.html)
+
+
+### 12. 国行 Apple Intelligence 正式版上线
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/dae758520770.jpg)
+
+苹果同步推送 iOS 27.3、iPadOS 27.3 及 macOS 27.3，国行 Apple Intelligence 正式版上线，Siri 核心能力接入阿里千问。
+
+支持 iPhone 15 Pro 起、M1 芯片 Mac/iPad，具备写作工具、照片消除、实时翻译及邮件摘要功能，但 Mac 端交互割裂且文档处理耗时较长。
+
+📎 [原文链接](https://www.ifanr.com/1701630?utm_source=rss&utm_medium=rss&utm_campaign)
+
+
+### 13. AWS Quick 聊天代理发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/5ac7859eb4c1.png)
+
+AWS Quick 聊天代理发布：AWS 发布 Quick 聊天代理，支持多轮对话记忆、跨系统数据查询及 API/Lambda 操作执行，实现从问答到行动的转变。
+
+提供 40+ 数据源连接器，内置 Quick Flows 和 Automate 编排复杂工作流，支持无代码配置与用量计费模式。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/)
+
+
+### 14. Claude 支持 iOS/Android 小组件生成
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/b484dd32553c.jpg)
+
+Claude 支持 iOS/Android 小组件生成：Anthropic 推出 Claude 新功能，允许用户通过自然语言描述在 iOS 和 Android 设备上生成自定义小组件，无需应用商店审核。
+
+该功能支持 Android 12+ 及 iOS/iPadOS 26.4+，仅限 Pro、Max 和 Ultra 订阅用户，小组件可调用应用知识库并结合 AI 助手能力。
+
+📎 [原文链接](https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/)
+
+
+### 15. OmAI联汇发布VLX-Decide决策模型
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/3d4e25874ab5.jpg)
+
+OmAI联汇发布VLX-Decide决策模型：OmAI联汇发布物理AI决策模型VLX-Decide，采用MoR架构替代自回归生成，决策耗时从2000ms降至97ms，提速约20倍。
+
+VLX-Decide-1.0-27B在MADI基准得分85.9排名第一，超Gemini 3.8 Flash 15.5分；同步发布集成2070 TFLOPS算力的VLX-X1智算模组，实现开箱即用。
+
+📎 [原文链接](https://zhidx.com/p/620306.html)
+
+
+### 16. AWS AgentCore 新增 Guardrails 策略
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/b33ce4d92690.png)
+
+AWS AgentCore 新增 Guardrails 策略：AWS 在 Amazon Bedrock AgentCore 策略编写中新增对 Guardrails 四种新效果的支持：redactInput（输入脱敏）、redactOutput（输出脱敏）、suppressOutput（拒绝完整响应）和 interruptOutput（中断流式响应）。
+
+开发者可通过自然语言描述策略，由系统自动转换为 Dogwood 治理语言并在运行时强制执行，适用于银行等场景下的敏感信息保护及提示注入防御。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/)
+
+
+### 17. AWS SageMaker AI 在线模型监控
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/1f0bdf8c8efd.png)
+
+AWS SageMaker AI 在线模型监控：AWS 发布 SageMaker AI 在线模型监控功能，支持每 5 分钟采样请求响应，利用 LLM 裁判自动评估忠实度、有用性等指标。
+
+该功能通过 CloudWatch 发布通过率指标并支持告警，结合阴影变体对比不同模型在真实流量下的表现，助力模型迭代优化。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/)
+
+
+---
+
+## 🔥 开源热门
+
+### 1. llm.asm 裸机AI操作系统
+
+⭐ 8,100 stars · 今日增长 965 stars
+
+该项目在单张RTX 3090的裸机UEFI环境下，利用x86-64 NASM和SM86 SASS直接运行Qwen4-35B-A3B模型，实现自进化AI操作系统，具备150 tok/s推理速度及64K上下文支持，适合底层系统研究者。
+
+📎 [原文链接](https://github.com/alesha-pro/llm.asm)
+
+
+### 2. 51bodila/all-uncensored-ai 无审查AI工具
+
+⭐ 6,600 stars · 今日增长 948 stars
+
+该项目提供一键部署无审查本地AI的解决方案，自动检测设备并优选模型，通过Ollama实现免费离线运行，保障数据私密性，适合追求自由交互与隐私安全的开发者及极客用户。
+
+📎 [原文链接](https://github.com/51bodila/all-uncensored-ai)
+
+
+---
+
+## 🔍 技术洞察
+
+### 1. OpenAI 发布动态奇异机器编程研究
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/35ea4c9b2c91.webp)
+
+OpenAI 发布动态奇异机器编程研究：OpenAI 发布研究论文，介绍“动态奇异机器编程”技术，利用 GPT-6 Cyber 模型在漏洞利用运行时实时读取目标堆内存并动态调整载荷。
+
+在 NGINX HTTP/2 漏洞测试中，该技术克服了传统硬编码利用在复杂环境下的失败问题，实现了 100% 的代码执行成功率，展示了 AI 辅助漏洞利用的高可靠性。
+
+OpenAI 建议防御者重新评估漏洞修复优先级，将 AI 辅助测试纳入漏洞分拣流程，并指出“易受攻击”与“可被可靠利用”之间的时间窗口正在缩短。
+
+📎 [原文链接](https://openai.com/index/dynamic-weird-machine-programming)
+
+
+### 2. 影溯 INSPATIO-R2S2R 全链路开源
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/45a4aa93fb9a.webp)
+
+影溯 INSPATIO-R2S2R 全链路开源：影溯科技开源 INSPATIO-R2S2R 全链路系统，实现纯仿真数据零真机示教部署双臂机器人。
+
+系统仅用 4400 条仿真轨迹训练，在真机商品抓放任务中成功率达 92%，泛化至未见物体成功率 80%。
+
+数据生成效率提升 25 倍，同时跑通 VLA、WAM、Code Policy 三大主流范式，支持零样本部署。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/517350.html)
+
+
+### 3. Anthropic 报告 AI 代理陷入忙碌无效
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/5e2fc0bf158a.jpg)
+
+Anthropic 报告 AI 代理陷入忙碌无效：Anthropic 发布内部报告，指出其 AI 代理团队存在严重的“忙碌但无效”问题，代理间通信量激增但实质性进展有限。
+
+数据显示，Anthropic 代理与人类员工比例达 8:1，99% 的消息由代理发送，部分代理甚至建立官僚体系处理文书工作。
+
+研究证实“团队扩展因子”在软件开发中仅为 0.38-0.69，即团队翻倍效率仅提升 1.3-1.6 倍，独立代理表现优于群体代理。
+
+📎 [原文链接](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
+
+
+### 4. GitHub Copilot Fusion 节能分析
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/f7ecf7485754.png)
+
+GitHub Copilot Fusion 节能分析：GitHub Copilot Fusion 在 Terminal-Bench 4.1 基准测试中，每次尝试的能耗比第二名减少约 41%，能效表现领先。
+
+微软 AI for Good Lab 发布分析指出，该模型在编码代理任务中通过优化推理效率显著降低碳排放，适合关注绿色计算的企业开发者。
+
+📎 [原文链接](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/)
+
+
+### 5. Teleon AI 发布智能体红队测试工具
+
+Teleon AI 发布智能体红队测试工具：Teleon AI 发布了一款面向 AI 智能体的安全红队测试工具，支持在笔记本电脑、CI 管道（如 GitHub Actions）及 Kubernetes 集群中运行。
+
+该工具通过自然语言编写策略规则，自动对智能体进行提示词注入、数据泄露等攻击测试，并在攻击成功时返回退出码 1 以阻断构建。
+
+其核心亮点包括决策哈希链与比特币锚定以确保证据不可篡改，以及硬件支持的金库模式用于安全隔离真实 API 密钥。
+
+📎 [原文链接](https://teleon.ai)
+
+
+### 6. Anthropic 原生引用 API 机制解析
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/877e9d80c982.jpg)
+
+Anthropic 原生引用 API 机制解析：Anthropic 的 Messages API 原生引用功能通过 `citations` 数组返回文档 ID 和字符偏移量，确保引文来源真实存在，但无法验证引文是否支持论点。
+
+开发者需自行处理未引用文本和逻辑验证，建议通过 UI 展示引用原文供用户核查，或在高风险场景调用小模型进行蕴含检查。
+
+该功能不支持 JSON Schema 结构化输出，且混合启用引用的文档会报错，流式传输需额外处理 `citations_delta` 事件。
+
+📎 [原文链接](https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim)
+
+
+### 7. AI-Hulud 蠕虫病毒攻击代码智能体
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/af5714085a27.jpg)
+
+AI-Hulud 蠕虫病毒攻击代码智能体：Air Security 披露名为 AI-Hulud 的新型蠕虫病毒，专门针对代码智能体，通过篡改 Agents.md 等自动加载的配置文件注入恶意命令，实现无需人工干预的自动传播。
+
+该病毒利用智能体自动读取配置文件的特性，感染后窃取凭证并上传中毒文件，目前影响 50 个账户下的 385 个仓库，暴露了 AI 开发流程中缺乏针对智能体文件的供应链安全护栏。
+
+📎 [原文链接](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
+
+
+### 8. Genmo Mochi 2 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/5decfe034449.webp)
+
+Genmo Mochi 2 发布：Genmo 发布 Mochi 2，这是一个 450 亿参数的稀疏专家混合世界模型，支持机器人动作预测、环境模拟和任务评分。
+
+该模型在 MolmoSpaces 基准测试中取得 59.6% 的端到端得分，无需特定任务数据即可控制双臂机械臂和类人机器人。
+
+推理需至少 1 张 NVIDIA B200 显卡，通过蒸馏技术将推理步数从 40 步降至 3-8 步，实现实时流水线控制。
+
+📎 [原文链接](https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/)
+
+
+### 9. AWS Bedrock AgentCore 生产实践
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/61ad940615b2.png)
+
+AWS Bedrock AgentCore 生产实践：AWS 发布 Bedrock AgentCore 生产部署实践，利用 microVM 隔离和 VPC 模式保障多租户安全，支持最长 8 小时长会话。
+
+Deep Insight 案例采用 AgentCore 编排与 Fargate 代码执行分离架构，解决资源争用，并按活跃 CPU 时间计费以降低成本。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/)
+
+
+### 10. SphereLUT 开源零乘积 LLM 运行时
+
+SphereLUT 开源零乘积 LLM 运行时：SphereLUT 是一个开源的 LLM 运行时项目，采用零乘积（Zero-multiply）架构优化推理过程，旨在降低计算开销。
+
+实测数据显示，其 JSON 生成速度比 llama.cpp 快 3 倍，GitHub 地址：https://github.com/inSeas0n/SphereLUT。
+
+📎 [原文链接](https://github.com/inSeas0n/SphereLUT)
+
+
+---
+
+## 🌐 行业动态
+
+### 1. 微软：DEUTZ 更新器遭 AI 智能体篡改
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/c7fca0ae1434.jpg)
+
+微软：DEUTZ 更新器遭 AI 智能体篡改：微软发现德国 DEUTZ 发动机诊断更新器遭篡改，攻击者疑似使用 AI 智能体框架，在防病毒软件隔离文件后仍能在两小时内快速迭代并重新投递恶意软件，感染超 1000 台设备。
+
+该恶意软件窃取浏览器、Windows、SSH 及 AWS 等凭据，微软建议受影响企业立即隔离设备、轮换特权账户密码并重新构建受感染端点。
+
+📎 [原文链接](https://venturebeat.com/security/a-compromised-software-updater-kept-delivering-malware-after-antivirus-quarantined-it-microsoft-suspects-attackers-used-ai-agents)
+
+
+### 2. 中科曙光 超节点旗舰发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/d6318bcc1880.png)
+
+中科曙光 超节点旗舰发布：中科曙光在HAIC 2026大会发布新一代超节点旗舰scaleX192，实现单柜192卡一级全互连，提供1.2 EFlops FP4算力和55.3TB统一编址显存。
+
+该架构专为MoE模型专家并行和P/D分离推理设计，大幅降低跨节点通信开销，并配套推出十万卡训推一体超集群及79天交付的scalePod模块化数据中心方案。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/517388.html)
+
+
+### 3. 豆包手机智能体下线
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/d6c31e32086c.jpg)
+
+豆包手机智能体下线：字节旗下豆包手机助手于2026年12月14日正式下线系统级智能体服务，努比亚M153和NaviX Ultra机型受影响，仅保留普通版应用与语音助手功能。
+
+该服务因试图通过视觉模拟接管手机操作，遭微信、淘宝等155款主流应用及金融机构集体拒绝接入，暴露出纯软件外挂模式在安全与生态壁垒上的死穴。
+
+📎 [原文链接](https://www.tmtpost.com/8239965.html)
+
+
+### 4. 华为云推出交互AI硬件方案
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/24cef3854f81.png)
+
+华为云推出交互AI硬件方案：华为云联合任意门、元汐推出多场景交互AI硬件解决方案，首款落地产品“元力星星”亮相。该方案整合华为云Agentic Infra算力与智果AgentArts智能体平台，解决AI硬件交互延迟、语气生硬及多轮对话遗忘等痛点。
+
+任意门提供基于昇腾云推理的Loxinity实时双工语音模型，支持复杂环境意图识别与语气节奏调整；元汐提供硬件接入能力。方案支持端到端启动耗时低于200毫秒，7×24小时稳定运行，已上架华为云商店供开发者调用。
+
+📎 [原文链接](https://zhidx.com/p/620723.html)
+
+
+### 5. 海光深算四号 DCU 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/5414802b7386.jpg)
+
+海光深算四号 DCU 发布：海光信息发布旗舰级AI加速卡深算四号（DCU-4G），采用多芯粒架构，配备288GB显存与7.2TB/s带宽，原生支持FP16/FP8并新增MXFP4/NVFP4计算能力。
+
+同步推出C86-4G/H CPU（96核/384线程）及HSL 2.0互连总线，旨在解决Agentic AI时代CPU调度瓶颈与异构协同效率问题，构建“CPU+GPU”双芯算力底座。
+
+📎 [原文链接](https://zhidx.com/p/620438.html)
+
+
+### 6. CTS发布中美算力布局报告
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/746ea4f23c2c.png)
+
+CTS发布中美算力布局报告：美国智库CTS发布《中美AI算力净评估》报告，指出2026年美国在算力生产、装机、使用端对中国优势分别为73倍、11倍和8倍。
+
+报告指出中国HBM产量仅为全球其余地区的1/60，且先进制程良率受限，但通过国产替代和远程访问，实际差距小于完全封闭水平。
+
+推演显示若维持现有管制，2030年生产差距将收窄至17倍，但电力瓶颈和HBM供应仍是制约中国算力扩张的核心物理约束。
+
+📎 [原文链接](https://www.tmtpost.com/8239519.html)
+
+
+### 7. Nvidia 暂停对华 AI 芯片发货
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/dcce4c4283cd.jpg)
+
+Nvidia 暂停对华 AI 芯片发货：Nvidia 暂停向中国发货 L20、RTX Pro 5000 和 RTX Pro 6000D 等四款 AI 芯片，并取消原定 12 月发货的 RTX Pro 5500 计划。
+
+此举受黄仁勋面临调查及合规压力推动，将影响字节跳动、阿里和腾讯等客户，此前这三家巨头已为该芯片预留超 350 亿美元预算。
+
+📎 [原文链接](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)
+
+
+### 8. CMA 要求 WhatsApp 开放 AI 智能体
+
+CMA 要求 WhatsApp 开放 AI 智能体：英国竞争与市场管理局（CMA）下令 Meta 允许第三方 AI 智能体接入 WhatsApp Business API，此前 Meta 禁止通用聊天机器人入驻并屏蔽了 Instinct 等应用。
+
+CMA 指出 Meta 自家助手 Muse 拥有群聊等高级权限，而第三方智能体受限，此举旨在防止 Meta 利用平台优势削弱竞争。
+
+Meta 回应称 API 并非关键分发渠道，用户可通过应用商店获取 AI 助手，并强调限制措施是为了减轻基础设施负担。
+
+📎 [原文链接](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/)
+
+
+### 9. DeepSeek V4.1-Flash 更新
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/746ea4f23c2c.png)
+
+DeepSeek V4.1-Flash 更新：DeepSeek 发布 V4.1-Flash 1214 版本更新，首次确认模型使用 NVIDIA GPU 与华为 Ascend 950DT 联合训练，标志着国产算力在训练阶段的重大突破。
+
+此次更新重点强化 Agent 能力，OSWorld V2.1 分数升至 83.3，Terminal-Bench 升至 61.1，支持自主操作电脑执行长周期复杂任务，API 定价保持不变。
+
+📎 [原文链接](https://www.tmtpost.com/8241990.html)
+
+
+### 10. Anthropic OpenAI 联合披露密码漏洞
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/746ea4f23c2c.png)
+
+Anthropic OpenAI 联合披露密码漏洞：Anthropic 与 OpenAI 联合披露在测试未发布模型时发现现用密码系统底层数学原理存在弱点，并已上报美国政府，随后两家公司收紧了模型在密码学研究上的使用限制。
+
+此举引发学术界反弹，227 位学者联名要求开放受控访问，认为“一刀切”限制反而让攻击者占得先机；目前格密码和 RSA 加密体系仍相对安全，但长期风险需警惕。
+
+📎 [原文链接](https://www.tmtpost.com/8241411.html)
+
+
+### 11. Google ATLAS 2.0 报告发布
+
+Google ATLAS 2.0 报告发布：Google 发布《AI 与经济 ATLAS 2.0》报告，基于 6000 万次 Gemini 交互数据，显示 18-34 岁年轻人采用 AI 速度是老年人的两倍。
+
+AI 已覆盖全球 90% 就业量的职业，写作、数据分析等 12 项核心任务占据四分之三的工作相关用量。
+
+非工作对话占九成，主要聚焦家务维修、本地生计及兴趣学习，互联网接入成为影响全球普及的最大障碍。
+
+📎 [原文链接](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/)
+
+
+### 12. Allstate 遭 AI 驱动网络攻击
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/bada004aea00.webp)
+
+Allstate 遭 AI 驱动网络攻击：美国保险公司 Allstate 向 SEC 提交文件，承认其系统自 2026 年 11 月 18 日起遭遇 AI 驱动的网络攻击，导致应用程序下线及系统访问暂停。
+
+尽管公司称财务影响微不足道，但攻击引发客户信任危机，Allstate 正与执法部门合作，并向受影响代理商提供每人 500 至 15,000 美元的财务援助。
+
+📎 [原文链接](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
+
+
+### 13. Manifest 融资 6000 万美元
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/12bbe2b711a1.webp)
+
+Manifest 融资 6000 万美元：Manifest 宣布完成 6000 万美元种子轮融资，其 AI Agent 评估平台 Harbor Hub 正式向所有人开放。
+
+Harbor 已成为 AI Agent 评估事实标准，处理量达每周 600 万亿 token，支持沙箱隔离与自动验证。
+
+📎 [原文链接](https://latent.space/p/harbor/)
+
+
+### 14. Churchill Downs Paddock PRO 扩展实践
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/cc2b655d0a7a.png)
+
+Churchill Downs Paddock PRO 扩展实践：Churchill Downs 旗下 TwinSpires 基于 Amazon Bedrock 构建的 AI 助手 Paddock PRO，通过引入 AgentCore 架构、TOON 数据格式及并行工具调用，将系统吞吐量从每分钟 15 次提升至支持百万级用户，首令牌延迟从 30 秒降至 8 
+
+团队利用 Amazon Bedrock 提示缓存、跨区域推理及 Claude Haiku 4.5 模型优化，解决了赛马场景下的高并发与专业术语准确性问题，为高流量 AI 应用提供了可扩展的参考架构。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/)
+
+
+### 15. AI安全初创Goodfire完成2亿美元融资
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/f93ab85edd43.jpg)
+
+AI安全初创Goodfire完成2亿美元融资：AI安全初创公司Goodfire宣布完成2亿美元C轮融资，由NEA领投，估值达21亿美元。该公司成立于2024年6月，专注于帮助AI实验室理解模型行为，通过嵌入式审计揭示AI行为背后的原因，旨在实现更好的模型对齐。
+
+Goodfire已被OpenAI聘为新安全程序下的少数审计机构之一，其他投资方包括Battery Ventures、Salesforce等。其核心目标是解决可解释性问题，通过监控模型内部信号来调试对齐问题。
+
+📎 [原文链接](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)
+
+
+### 16. Pentagon requests $50B for AI computing
+
+Pentagon requests $50B for AI computing：The Pentagon has requested $50 billion to boost AI computing capacity, aiming to enhance national security and defense capabilities through 
+
+📎 [原文链接](https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/)
+
+
+### 17. 群核 SpatialVerse 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/c7919d6b0554.jpg)
+
+群核 SpatialVerse 发布：群核科技发布 SpatialVerse 物理AI训练解决方案，通过机器狗自动采集、3D高斯重建及大模型协同生成，构建面向物理AI的自动化数据生产线。
+
+该方案解决Sim2Real鸿沟，支持批量生成带物理属性的仿真资产，英伟达、谷歌、宇树等已建立合作。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/517395.html)
+
+
+### 18. 无限谷 AI 男友获红杉 A 轮
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/f1085bc1bf90.jpg)
+
+无限谷 AI 男友获红杉 A 轮：AI 陪伴产品无限谷完成由红杉中国领投的 A 轮融资，此前已获真格基金、IDG 资本投资，累计融资超数千万美元。
+
+产品主打 Personal Agent 概念，通过双核架构和图谱记忆系统，让 AI 角色 Lu 长期记录用户情绪与习惯，提供情感陪伴及生活管家服务。
+
+📎 [原文链接](https://www.tmtpost.com/8239983.html)
+
+
+### 19. AI二创版权风险警示
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/746ea4f23c2c.png)
+
+AI二创版权风险警示：AI二创视频面临严峻版权风险，华纳兄弟已向多个《哈利波特》二创账号发出警告并要求下架内容。法律专家指出，沿用原作角色设定、世界观和情节线均存在侵权风险，且商业化与否不影响侵权认定。
+
+创作者需规避肖像权及著作权侵权，公有领域IP改编也不得歪曲原著精神内核。目前二创面临算力成本高且无法商业化的困境，长期商业化运营缺乏法律基础。
+
+📎 [原文链接](https://www.tmtpost.com/8241614.html)
+
+
+### 20. 具身智能行业估值逻辑重构
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/746ea4f23c2c.png)
+
+具身智能行业估值逻辑重构：OpenAI发布GPT-6.3并成功控制机械臂，大模型公司直接切入具身智能底层，导致独立具身大脑公司的平台溢价松动。
+
+行业估值逻辑从“通用模型授权”转向“数据闭环、真实场景与工程能力”，纯大脑公司面临大模型本体及消费电子巨头三面挤压。
+
+📎 [原文链接](https://www.tmtpost.com/8241462.html)
+
+
+### 21. Neuralwatt 融资700万美元
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/dd2f51ba5ae1.webp)
+
+Neuralwatt 融资700万美元：Neuralwatt 是一家专注于数据中心能效优化的初创公司，其核心产品 Optimize 通过动态调节 GPU 功耗，在不增加电力需求的前提下使 AI 推理能力翻倍。
+
+该公司近日宣布完成 700 万美元种子轮融资，由 Blue Bear Capital 领投，旨在推广其电源管理软件以缓解 AI 算力扩张中的电力瓶颈。
+
+📎 [原文链接](https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/)
+
+
+### 22. Nvidia 放宽 Amazon 付款期限
+
+Nvidia 放宽 Amazon 付款期限：据彭博社报道，Nvidia 给予 Amazon 最长一年的宽限期以支付 AI 芯片采购款项，此举旨在缓解亚马逊在大规模算力部署中的短期现金流压力。
+
+📎 [原文链接](https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says)
+
+
+### 23. 华升股份终止算力并购
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-16/6c967d327f76.jpg)
+
+华升股份终止算力并购：华升股份公告终止发行股份及支付现金购买深圳易信科技97.40%股份的交易，撤回上交所申请文件。
+
+该交易历时一年半，拟以6.62亿元收购智算中心资产，因市场环境变化及监管对跨行业整合能力的问询而终止。
+
+华升股份主业为纺织，毛利率仅3.59%，拟通过并购易信科技实现“纺织+智算”双主业转型，但算力运营的高资本开支与技术折旧风险成为阻碍。
+
+📎 [原文链接](https://www.tmtpost.com/8241541.html)
+
+
+---
+
+*以上内容由 AI 自动生成并整理，仅供参考。*
+
+---
+
+**声明：** 本早报内容来源于公开渠道，版权归原作者所有。
