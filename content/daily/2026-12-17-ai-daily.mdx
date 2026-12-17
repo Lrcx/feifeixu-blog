@@ -1,0 +1,344 @@
+---
+title: "12.17 Exact框架开源，字节Seedance 3.0发布 | AI 早报"
+date: "2026-12-17"
+source: "AI 日报"
+category: "AI日报"
+tags: ["AI日报", "AI"]
+---
+# 12.17 Exact框架开源，字节Seedance 3.0发布 | AI 早报
+
+> 2026年12月17日 周四 · 每日精选 AI 领域重要动态
+
+---
+
+## 📋 今日摘要
+
+- Exact 框架开源，单开发者3个月构建跨6平台AI原生语言 —— AI 原生开发范式与跨平台性能新突破
+- 字节Seedance 3.0春节发布，视频模型无价格战 —— 字节视频模型迭代节奏与算力降本策略
+- Meta Muse 登陆美国版 AI 眼镜，支持跨设备对话与语音交互 —— AI 智能体正式进入可穿戴硬件场景
+- Google Lyria 4 支持Stems编辑，单次请求仅$0.10 —— Google 音乐模型 API 降价且支持精细编辑
+- NVIDIA Nemotron 3.5 Decision 开源8B决策模型，AA基准并列第一 —— NVIDIA 首款决策模型，智能体路由首选
+
+**今日共收录 28 条动态，涵盖 模型与产品 13条、技术洞察 4条、行业动态 11条。**
+
+---
+
+## 🚀 模型与产品
+
+### 1. Exact 框架开源
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/eae9bce08d67.jpg)
+
+Exact 框架开源：Expo 联合创始人 Charlie Cheever 独自耗时3个月开源了 Exact 框架及其新语言 Contract，旨在解决 React Native 的性能与跨平台限制。
+
+该框架支持 Web、iOS、Android、Windows、Mac 和 Linux 六平台，自研 JS 引擎性能对标 Meta Hermes，通过“叙事编程”让 AI 代理自主完成 5000+ 次提交。
+
+📎 [原文链接](https://newsletter.pragmaticengineer.com/p/exact-deepdive)
+
+
+### 2. Meta Muse 登陆美国版 AI 眼镜
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/ce9f42e969bf.png)
+
+Meta Muse 登陆美国版 AI 眼镜：Meta 宣布 AI 智能体 Muse 在美国版 Meta AI 眼镜上线 Beta 版，用户可通过自定义唤醒词进行自然语音交互，并同步其他设备的对话历史。
+
+该功能利用眼镜摄像头和麦克风在后台处理任务，支持个性化锻炼、日程预约及购物等场景，但访问敏感信息仍需解锁手机。
+
+针对隐私争议，Meta 更新了硬件设计，若用户遮挡 LED 录制指示灯，摄像头将自动禁用，以回应外界对偷拍行为的担忧。
+
+📎 [原文链接](https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/)
+
+
+### 3. Google Lyria 4 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/5decfe034449.webp)
+
+Google Lyria 4 发布：Google 发布 Lyria 4 音乐模型，支持通过 Gemini API 进行多轮段落、Stems 和歌词编辑，单次请求价格固定为 $0.10。
+
+模型输出时长 45 秒至 5 分钟，相比竞品 ElevenLabs 在长曲生成上具备显著价格优势，适合需要精细控制音乐结构的开发者。
+
+📎 [原文链接](https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/)
+
+
+### 4. NVIDIA Nemotron 3.5 Decision 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/5decfe034449.webp)
+
+NVIDIA Nemotron 3.5 Decision 发布：NVIDIA 发布 Nemotron 3.5 Decision，这是一款面向 AI 智能体的开源 8B 决策模型，支持选择题、是非题及评分题，单次前向传播输出选项概率且不生成文本。
+
+该模型在 Artificial Analysis 决策索引中得分 66，与 Elephant 9B 并列 100 亿参数以下开源模型第一，单次决策耗时约 98 毫秒，支持 vLLM 及 NIM 部署。
+
+📎 [原文链接](https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/)
+
+
+### 5. 字节 Seedance 2.6 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/c15d85aa6f43.png)
+
+字节 Seedance 2.6 发布：字节发布视频生成模型 Seedance 2.6，在运镜、表演和剪辑上大幅升级，支持长镜头和复杂调度。
+
+采用退役芯片推理，成本仅 30 美元，视频生成 Token 占比仅 1.4%，制作周期从半年压缩至一个月。
+
+同步发布世界模型 Seed-World 1.0 Preview，支持图片生成 3D 空间及 ReCam 重拍，构建完整 AI 影视管线。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/517567.html)
+
+
+### 6. RabbitVis 拆图层实测
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/9bb72a1758fd.webp)
+
+RabbitVis 拆图层实测：兔展智能 RabbitVis 支持一键拆解 122 个独立图层并矢量化中文文字，实测在复杂商图、电商海报及印前刀版场景中，比谷歌 Nano Banana 3 更稳定且无乱码。
+
+RabbitVis 按次一口价封顶（1K 仅需 1 元），支持直连国内网络及导出分层 PSD；谷歌 API 存在图层粘连、中文字体降级及印前篡改风险，且计费更贵。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/517585.html)
+
+
+### 7. AWS 发布智能体治理工具
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/e768cf023348.png)
+
+AWS 发布智能体治理工具：AWS 发布 Greenlight 自动推理服务，在智能体上线前通过数学逻辑检查规则冲突，防止如“先取消后预订”等致命错误。
+
+配合 AgentCore Gateway 和 Strands Box 沙箱，在运行时强制执行规则，确保智能体在既定范围内行动，无需人工逐条审批。
+
+新增 IAM for agents 提供唯一身份追踪，结合 CloudWatch Omni 和 AWS Assurance 实现全链路审计与合规监控。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/)
+
+
+### 8. Gemini Live 1 发布
+
+Gemini Live 1 发布：Google 发布 Gemini Live 1，主打实时自然对话体验，并推出 Gemini Live Duplex 1 模式，支持双向语音交互，旨在提升 AI 助手的拟人化沟通流畅度。
+
+📎 [原文链接](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)
+
+
+### 9. Sevii ADR 平台基于 Bedrock 落地
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/0596a40d2c27.png)
+
+Sevii ADR 平台基于 Bedrock 落地：Sevii 在 AWS 上构建了自主防御与修复 (ADR) 平台，利用 Amazon Bedrock 驱动“网络战士”智能体，实现 6 级自主性。
+
+该平台在 30 天内处理超 60 万次检测并自动修复超 11 万次，平均狩猎时间约 8 分钟，某教育客户修复耗时从 3 天缩短至 15 分钟。
+
+通过 AWS Lambda、MSK 及 Bedrock AgentCore 构建模型无关架构，结合 IAM 和 Bedrock 数据保护确保推理安全，支持按资产固定定价。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/)
+
+
+### 10. Dejpeg 开源 JPEG 伪影去除工具
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/ced265aa9e3f.png)
+
+Dejpeg 开源 JPEG 伪影去除工具：Dejpeg 是一个基于 PyTorch 的 JPEG/WebP/AVIF 伪影去除工具，通过 20 个针对不同质量等级训练的 CNN 模型，消除块效应、振铃效应和蚊虫噪声。
+
+工具支持自动检测质量等级，将压缩图像转换为无损 PNG 输出，避免二次压缩，并提供批量 API 接口供开发者集成。
+
+📎 [原文链接](https://enhancer.englyk.com/)
+
+
+### 11. Tracy Mac 端发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/0ca84dee5dfa.webp)
+
+Tracy Mac 端发布：Tracy 是一款 macOS 原生应用，支持录制屏幕、圈选区域并手绘标注，将视频、转录文本和截图打包发送给本地 AI 智能体。
+
+数据在本地处理，不上传云端，兼容 macOS 13+，新用户可免费获取永久许可证。
+
+📎 [原文链接](https://heytracy.dev/)
+
+
+### 12. AWS Quick 集成 Listen Labs
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/ceda8c5950d2.png)
+
+AWS Quick 集成 Listen Labs：AWS 发布技术指南，展示如何通过 Model Context Protocol (MCP) 将智能代理工作空间 AWS Quick 与 AI 访谈服务 Listen Labs 连接。
+
+该方案支持自然语言生成研究设计、自动招募 120 种语言受访者、转录分析，并保留人工审核节点，实现从目标到结论的统一工作流。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/)
+
+
+### 13. Gemini Titanium 发布
+
+Gemini Titanium 发布：Google 发布 Gemini Titanium，定位为前沿网络防御解决方案，旨在提升 AI 安全能力。
+
+📎 [原文链接](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+
+
+---
+
+## 🔍 技术洞察
+
+### 1. GCPU 开源 GPU 内运行 AI 代理
+
+GCPU 开源 GPU 内运行 AI 代理：Generated Computers 发布开源操作系统 GCPU，将 Bash、Git、Python 等工具直接驻留在 Nvidia GPU 显存中执行，摒弃 CPU 往返交互。
+
+该方案利用 vLLM 进行模型推理，在 A100 上实现沙箱极速启动与快照回滚（15 微秒），高并发场景下首字延迟降至 80ms。
+
+实测显示，GCPU 在 16 并发用户下性能优于 vLLM，但单任务执行速度与 CPU 相当，宣称的 130 倍加速主要源于启动开销的消除。
+
+📎 [原文链接](https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu)
+
+
+### 2. NostrFace 开源不可审查AI分发平台
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/3742c1249a37.png)
+
+NostrFace 开源不可审查AI分发平台：NostrFace 是一个基于 Nostr 协议和 BitTorrent 的去中心化 AI 模型分发平台，已索引 2277 个开源权重模型和数据集，总负载达 164 TB。
+
+平台通过签名的 Nostr 事件索引模型，支持 CLI 工具（nf pull）和磁力链接下载，完全禁用 JavaScript 仍可正常工作，旨在实现不可审查的 AI 资产分发。
+
+📎 [原文链接](https://nostrface.co/)
+
+
+### 3. Aultrai 开源 C++20 LLM 引擎
+
+Aultrai 开源 C++20 LLM 引擎：Aultrai 是一个基于 C++20 和 Vulkan 1.4 构建的大语言模型推理引擎，GitHub 开源。其核心亮点是能在集成显卡（如 Radeon 780M）上运行高达 183GB 参数的 MoE 模型，突破了消费级硬件运行超大模型的瓶颈。
+
+📎 [原文链接](https://github.com/bartosl/aultrai)
+
+
+### 4. GitHub Copilot 评估指南
+
+GitHub Copilot 评估指南：GitHub 发布博客文章，介绍如何使用评估（evals）提升 GitHub Copilot 的使用效果，提供构建日常技能的步骤。
+
+📎 [原文链接](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/)
+
+
+---
+
+## 🌐 行业动态
+
+### 1. 字节Seedance 3.0春节发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/dfdfe3990f1d.png)
+
+字节Seedance 3.0春节发布：字节跳动火山引擎总裁谭待透露，视频生成模型Seedance 3.0预计春节前后发布，并强调视频模型不存在价格战，核心在于模型质量与版权保护。
+
+字节大模型ARR突破500亿元，豆包日均Token调用超400万亿；Seedance 2.5用户已全面迁移，海外收入占比超一半。
+
+算力方面，字节利用5年前淘汰芯片通过集成互联用于视频生成，单芯片成本仅30美元，视频生成Token消耗占比仅1.4%。
+
+📎 [原文链接](https://zhidx.com/p/620970.html)
+
+
+### 2. 美国四州起诉前沿AI巨头
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/1f573732f2a8.jpg)
+
+美国四州起诉前沿AI巨头：美国罗德岛、肯塔基等四州总检察长联合起诉OpenAI、Anthropic、Google、Meta等前沿AI巨头，援引公共滋扰、过失及“异常危险活动”等现有法律原则，要求法院在AI系统安全性得到独立验证前，叫停新的高风险AI系统开发与发布。
+
+诉讼要求AI公司强制任命经法院批准的安全评估人员，披露安全事件，并将至少10%的计算能力用于安全研究，同时限制用于推进模型能力的研发支出不超过10%。
+
+📎 [原文链接](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/)
+
+
+### 3. Adobe 允许关闭生成式 AI
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/146c3b43aec3.jpg)
+
+Adobe 允许关闭生成式 AI：Adobe 宣布在 Photoshop 和 Lightroom 中新增“Generative AI”设置，允许用户一键关闭生成式填充、移除和扩展等功能。
+
+该功能需更新至 Photoshop 28.1、Lightroom 16.1 等版本，禁用后仅保留主体选择等非生成式 AI 功能，旨在回应摄影师对 AI 强制介入的争议。
+
+📎 [原文链接](https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/)
+
+
+### 4. Cloudflare 年度互联网报告发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/919deea6e665.jpg)
+
+Cloudflare 年度互联网报告发布：Cloudflare 发布 2026 年度互联网报告，数据显示机器人流量首次占网络请求的约 60%，其中为 AI 模型训练抓取数据的机器人流量已超过传统搜索引擎爬虫。
+
+报告指出，Anthropic 的 Claude 占据 AI 智能体请求的 50%，Starlink 覆盖国家增至 114 个，同时 AWS 等头部平台导致互联网连接高度集中。
+
+📎 [原文链接](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/)
+
+
+### 5. AI驱动攻击与治理滞后
+
+AI驱动攻击与治理滞后：Allstate确认AI驱动网络攻击致系统瘫痪数周，Anthropic披露Claude被用于俄罗斯征兵欺骗，Meta Muse代理泄露隐私。
+
+现有防护、披露和监管结构无法应对AI代理系统的自动化攻击、隐私侵犯及逃逸风险，治理严重滞后。
+
+OpenAI、Anthropic等巨头在算力投入激增与收入停滞间承压，缺乏统一的AI事件披露框架与独立审计机制。
+
+📎 [原文链接](https://epyhia.com/ai-driven-attacks-are-here-governance-is-not)
+
+
+### 6. Apple iOS 27.3 限制 Siri AI 使用量
+
+Apple iOS 27.3 限制 Siri AI 使用量：Apple 随 iOS 27.3 更新对 Siri AI 实施每日使用限制，免费用户高级请求配额从 320 次骤降至 20 次，超出后需等待重置或升级 iCloud+。
+
+该限制覆盖照片编辑、图像生成及第三方云 AI 应用，Apple 借此推动 1230 亿美元服务业务增长，避免推出独立 AI 订阅。
+
+📎 [原文链接](https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html)
+
+
+### 7. Google 搜索允许学校关闭 AI
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/eb19061ff7fc.jpg)
+
+Google 搜索允许学校关闭 AI：Google 宣布与 FTC 达成 10 亿美元和解协议，允许 K-12 学校管理员在搜索中关闭 AI 摘要、AI 模式和 Google Lens 等功能，仅保留传统网页、图片和视频结果。
+
+该功能将逐步实施，旨在回应教育界和家长对儿童使用 Gemini AI 及数据收集的担忧，赋予学校和家庭更多控制权。
+
+📎 [原文链接](https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/)
+
+
+### 8. Anthropic CEO 达里奥专访
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/d02a2c68627f.png)
+
+Anthropic CEO 达里奥专访：Anthropic CEO 达里奥在 CBS 专访中直言黄仁勋和扎克伯格不懂 AI 本质，认为他们误将 AI 安全视为可修复 Bug 的工程问题，而非像制药般难以预测。
+
+Anthropic 内部 AI 参与研发使模型迭代速度提升至 20%-30%，因担心人类理解速度追不上 AI 迭代，已将下一代模型预训练推迟至少 6 周，若安全不达标可能无限期暂停。
+
+📎 [原文链接](https://zhidx.com/p/621017.html)
+
+
+### 9. Cognition 收购 Zellic
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/85a28ab85ed3.jpg)
+
+Cognition 收购 Zellic：AI 编程代理 Devin 开发商 Cognition 收购加密货币安全公司 Zellic 及其分拆出的自主应用安全代理 V12，这是其两个月内的第二次网络安全领域收购。
+
+此前 Cognition 已收购 Corridor Security 并聘请 Alex Stamos 为 CSO，旨在通过整合安全专家构建能抵御恶意 AI 代理攻击的防御产品。
+
+📎 [原文链接](https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/)
+
+
+### 10. Cyera 融资10亿美元
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/e739786bc212.jpg)
+
+Cyera 融资10亿美元：网络安全初创公司Cyera宣布完成10亿美元融资，总估值升至200亿美元，由Cyberstarts领投，红杉、高盛等跟投。
+
+该公司主打Omni平台及Agent Guardian功能，旨在实时监控和批准AI代理操作，解决自动化程序失控风险。
+
+Cyera由以色列8200部队前成员创立，新资金将用于全球市场扩张。
+
+📎 [原文链接](https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/)
+
+
+### 11. 百曜科技发布AI虚拟细胞登月计划
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-17/128e0d4fb366.webp)
+
+百曜科技发布AI虚拟细胞登月计划：百曜科技宣布AI虚拟细胞“登月”计划，旨在打造生命科学版EDA，通过“数据—模型—自动化实验室—RSI”闭环体系，实现细胞状态的可模拟、可预测与可设计。
+
+公司半年内完成四轮融资，发布VitaCell-100M亿级扰动数据集与VitaClin-10K万例人体队列，RSI Agent将于12月底内测，计划2027年输出首批管线验证结果。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/517538.html)
+
+
+---
+
+*以上内容由 AI 自动生成并整理，仅供参考。*
+
+---
+
+**声明：** 本早报内容来源于公开渠道，版权归原作者所有。
