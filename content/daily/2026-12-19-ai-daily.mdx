@@ -1,0 +1,413 @@
+---
+title: "12.19 Inkling 首音破纪录，Seedance 2.6 上线 | AI 早报"
+date: "2026-12-19"
+source: "AI 日报"
+category: "AI日报"
+tags: ["AI日报", "AI"]
+---
+# 12.19 Inkling 首音破纪录，Seedance 2.6 上线 | AI 早报
+
+> 2026年12月19日 周六 · 每日精选 AI 领域重要动态
+
+---
+
+## 📋 今日摘要
+
+- Inkling Interaction 首音0.55秒，评测超OpenAI谷歌 —— 实时交互模型性能超越OpenAI谷歌
+- Seedance 2.6 上线 LibTV，情绪演技强，价格低至 0.05 元/秒 —— 字节最新视频模型上线，价格极低且情绪表现突破
+- 地平线征程 7P 发布，视觉 Transformer 性能提升 5 倍 —— 国产智驾芯片算力与架构重大突破
+- ChatGPT 上线实时视频聊天，支持环境理解与屏幕共享 —— ChatGPT 具备实时视觉交互能力
+- Gemini Helium 速度达251t/s，定价$1.50/$7.50，支持5级思维 —— Google 中端模型性能与成本大幅优化
+
+**今日共收录 33 条动态，涵盖 模型与产品 12条、技术洞察 5条、行业动态 16条。**
+
+---
+
+## 🚀 模型与产品
+
+### 1. Inkling Interaction 公开预览
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/235d5627d5cc.png)
+
+Inkling Interaction 公开预览：Thinking Machines Lab发布实时交互模型Inkling Interaction公开预览版，采用410B参数MoE架构，支持全双工语音、视觉理解及后台Agent并行调度。
+
+模型首音响应仅0.55秒，实时同传延迟不到3秒，在语音综合指数、工具调用及推理等8项基准评测中超越OpenAI、谷歌和xAI同类模型。
+
+目前已面向美国用户免费开放网页端试用，并向首批设计合作伙伴开放Interaction API内测，适用于教育辅导、医疗记录及内容构建场景。
+
+📎 [原文链接](https://zhidx.com/p/621714.html)
+
+
+### 2. Seedance 2.6 上线 LibTV
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/c123b202d1ef.png)
+
+Seedance 2.6 上线 LibTV：字节跳动视频模型 Seedance 2.6 正式登陆 LibTV 平台，主打复杂情绪演绎与导演思维，实测在克制表情和微表情处理上显著优于前代及竞品。
+
+LibTV 提供极具竞争力的定价，Seedance 2.6 标准版低至 0.16 元/秒，Flash 极速版低至 0.05 元/秒，支持一键对比 Seedance 2.5、HappyWan 等模型。
+
+📎 [原文链接](https://www.ifanr.com/1702652?utm_source=rss&utm_medium=rss&utm_campaign)
+
+
+### 3. OpenAI ChatGPT 支持实时视频聊天
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/d85a37af10e7.webp)
+
+OpenAI ChatGPT 支持实时视频聊天：OpenAI 推出全双工模型 GPT-Live-1.2，赋予 ChatGPT 实时视频理解能力，用户可通过手机摄像头展示周围环境或共享屏幕获取即时解答。
+
+该模型已作为 Plus、Pro 等付费用户的默认语音模型，并新增 15 种英语口音及多语种支持，API 已对开发者开放，直接对标 Google Gemini Live。
+
+📎 [原文链接](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
+
+
+### 4. Google 发布 Gemini Helium 模型
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/1d3ce7c9b01c.png)
+
+Google 发布 Gemini Helium 模型：Google DeepMind 发布闭源多模态模型 Gemini Helium，取代 Hydrogen 成为主力执行层，API 定价维持 $1.50/$7.50，推理速度达 251 tokens/秒。
+
+模型支持 1M 共享上下文窗口，新增 5 级思维层级（默认 high），相比 Hydrogen 输出 Token 减少 40% 以上，长上下文检索准确率从 58.5% 提升至 86.8%。
+
+专为并行子代理、代码编辑及高吞吐企业工作流设计，在自动化基准测试中大幅领先竞品，但终端编码能力略逊于 Claude Sonnet 5.5。
+
+📎 [原文链接](https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second)
+
+
+### 5. Google EmbeddingGemma 生物医学版发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/5decfe034449.webp)
+
+Google EmbeddingGemma 生物医学版发布：Google DeepMind 发布开源多模态嵌入模型 EmbeddingGemma for Biomedicine，将医学图像、临床文本和单细胞基因表达映射到统一向量空间，总参数 7.4 亿，支持 8,192 token 上下文。
+
+该模型在 33 项生物医学基准测试中赢得 32 项，FHIR 纵向病历检索 Recall@5 达 98.49，显著优于 8 亿参数的 MedSigLIP，且端侧构建版本低于 200 MB，支持离线部署。
+
+📎 [原文链接](https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/)
+
+
+### 6. Kilo Code v7 崩溃，开发者转向 Cline 等
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/5decfe034449.webp)
+
+Kilo Code v7 崩溃，开发者转向 Cline 等：Kilo Code v7 因严重漏洞、高内存占用及强制使用付费 Gateway 导致用户大规模回滚至 v5 或迁移。
+
+开发者主要转向 Cline（原上游项目，VS Code 稳定版）、OpenCode（v7 底层引擎，23 万 Star）及 Aider（Git 原生终端工具）。
+
+Cline 个人免费，Zoo Code 延续 Roo 模式，Claude Code 需订阅 Pro 及以上版本，各工具在模型支持和工作流上各有侧重。
+
+📎 [原文链接](https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/)
+
+
+### 7. Mistral 5 Flash/Nano 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/5decfe034449.webp)
+
+Mistral 5 Flash/Nano 发布：Mistral AI 发布 Mistral 5 Flash 和 Nano 开源权重 MoE 模型，均支持 1M 上下文。Flash 总参 4221 亿/活跃 241 亿，Nano 总参 952 亿/活跃 67 亿，后者可在单张 H100/H200 运行。
+
+Flash 在 AA 网络安全指数得分 65 居开源首位，但编码能力落后 DeepSeek V4.1。API 价格 Flash 输入 $0.21/M，Nano 减半至 $0.105/M，权重采用修改版 MIT 许可证。
+
+📎 [原文链接](https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/)
+
+
+### 8. Databricks 开源 Unity Ontology
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/12bbe2b711a1.webp)
+
+Databricks 开源 Unity Ontology：Databricks 开源其企业智能体语境层 Unity Ontology，作为 Unity Catalog 的分支发布，支持 RDF、OWL 等格式，旨在解决企业 AI 数据治理与智能体推理的瓶颈。
+
+该架构包含 Ontology Manager 控制平面及 MCP 接口，允许任何智能体接入，并通过 OntoRank 算法自动学习组织知识并基于职位权重进行权威性排名。
+
+📎 [原文链接](https://latent.space/p/databricks-unity-ontology/)
+
+
+### 9. Z.ai GLM 5.4 登陆 Amazon Bedrock
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/c38fc961cba1.png)
+
+Z.ai GLM 5.4 登陆 Amazon Bedrock：Z.ai 发布旗舰模型 GLM 5.4，现已在 Amazon Bedrock 上线，支持按 Token 计费及 OpenAI 兼容 API。
+
+该模型采用循环转换器架构，新增图像和视频输入能力，并针对代码生成及多步骤推理任务进行了深度优化。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/)
+
+
+### 10. AWS Bedrock AgentCore 发布成本监控
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/f363f45a5332.png)
+
+AWS Bedrock AgentCore 发布成本监控：AWS 在 re:Invent 2026 推出 Amazon Bedrock AgentCore 预览版，提供智能体集群及单智能体的成本归因与监控功能。
+
+支持按会话、追踪和执行步骤细分成本，覆盖模型推理、网关、内存、代码解释器等组件，并集成 CloudWatch 告警。
+
+基于公开定价估算，帮助开发者识别低效调用，解决多智能体部署中成本不可控的痛点。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/)
+
+
+### 11. Niblings 开源 29 美元 AI 硬件
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/5c34aa44fb55.jpg)
+
+Niblings 开源 29 美元 AI 硬件：Niblings 开源了一款基于 Waveshare ESP32-S3 的 29 美元圆形 AI 硬件，运行本地语音智能体，支持实时双向通话、本地代码生成应用及数据隐私保护，无摄像头且无需订阅。
+
+该设备通过 Wi-Fi 连接，用户可自定义人格与模型，所有学习数据仅保存在本地，相比 Meta Muse Charm（299 美元）具备极高的性价比和隐私优势。
+
+📎 [原文链接](https://bloodynora.ai/)
+
+
+### 12. Amazon SageMaker AI 新增数值目标推荐
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/ae0845224edd.png)
+
+Amazon SageMaker AI 新增数值目标推荐：Amazon SageMaker AI 推理推荐功能新增数值性能目标，支持指定 p90 延迟、吞吐量或成本上限等具体指标。
+
+系统自动基准测试候选配置，按成本排序满足目标的方案，解决以往仅能优化单一方向（最低成本/延迟）的痛点。
+
+通过 Boto3 接口调用，自动处理端点创建、负载测试及定价计算，帮助开发者快速找到满足 SLO 的最优部署方案。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/)
+
+
+---
+
+## 🔍 技术洞察
+
+### 1. Atlassian 发布 Teamwork Graph 等 AI 工具
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/12bbe2b711a1.webp)
+
+Atlassian 发布 Teamwork Graph 等 AI 工具：Atlassian 发布 Teamwork Graph 和 Story Factory 等 AI 工具，将 Jira 与 Claude Code、Cursor 等编程智能体连接，实现上下文自动检索。
+
+数据显示 10 月份 AI 合并代码占比达 70%，CEO 强调需解决 AI 代码留存与质量审查问题，推动开发者从提示词向软件工厂转型。
+
+📎 [原文链接](https://latent.space/p/atlassian/)
+
+
+### 2. GCPU 开源 GPU 内操作系统
+
+GCPU 开源 GPU 内操作系统：Generated Computers 发布开源操作系统 GCPU，将 Bash、Git、Python 等工具直接运行于 Nvidia GPU 显存中，彻底摒弃 CPU 往返交互。
+
+该方案通过 GPU 侧常驻程序处理智能体指令，利用快照技术实现 15 微秒级环境切换，宣称在 A100 上沙箱启动速度比 CPU 快 130 倍。
+
+📎 [原文链接](https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu)
+
+
+### 3. LLM Inspector 开源
+
+LLM Inspector 开源：LLM Inspector 是一个开源工具，旨在为 LLM 推理过程提供类似 htop 的实时监控能力，帮助开发者直观查看模型运行状态。
+
+📎 [原文链接](https://github.com/helasaoudi/llm-inspector)
+
+
+### 4. Mini-infer 开源
+
+Mini-infer 开源：Mini-infer 是一个从零开始构建大语言模型推理引擎的开源项目，旨在帮助开发者深入理解推理底层原理。
+
+📎 [原文链接](https://github.com/shenli/mini-infer)
+
+
+### 5. Memnos v0.2.11 零 LLM 调用基准突破
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/8f82091e5549.png)
+
+Memnos v0.2.11 零 LLM 调用基准突破：Memnos v0.2.11 在 LoCoMo 基准测试中实现零查询时 LLM 调用，使用 gpt-4.1 评估准确率达 92.2%，本地查找延迟仅 164 毫秒。
+
+该版本通过混合向量与弹性词法搜索、实体图谱溯源及双向时效更替等架构，在保持零额外 Token 成本的同时，Hit@Context 达 95%。
+
+支持 Opt-in 深度模式提升多跳推理准确率，提供 GitHub 完整基准数据及一键安装脚本，适合对延迟和成本敏感的 AI 应用。
+
+📎 [原文链接](https://memnos.net/blog-v0211-benchmarks.html)
+
+
+---
+
+## 🌐 行业动态
+
+### 1. 地平线征程 7P 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/6e9eddec0d2d.jpg)
+
+地平线征程 7P 发布：地平线发布面向 L4 级自动驾驶的旗舰芯片征程 7P，首发第四代 BPU 黎曼架构，计划 2027 年推向市场。
+
+该芯片视觉 Transformer 性能提升 5 倍，BPU 内存带宽提升 4 倍，支持原生大模型，并搭载自研 CV ISP 将视觉链路延迟缩短至 0.4 毫秒。
+
+地平线同步公布下一代 HSD 系统目标实现千公里一次关键接管，并宣布已获 L4 级自动驾驶真实道路测试资格。
+
+📎 [原文链接](https://www.ifanr.com/1702630?utm_source=rss&utm_medium=rss&utm_campaign)
+
+
+### 2. Anthropic 启动投行覆盖
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/d5b3079fe4d8.webp)
+
+Anthropic 启动投行覆盖：摩根大通和富国银行发布研报覆盖 Anthropic，给予“增持”评级，目标价分别为 175 美元和 150 美元，预测其 2031 年年收入超 1 万亿美元。
+
+投行看好其通过“研究飞轮”加速模型迭代并维持前沿领先地位，但公司 CEO 阿莫迪主张放缓开发节奏并推迟下一代模型前训练，与华尔街押注加速的逻辑存在冲突。
+
+📎 [原文链接](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
+
+
+### 3. Perplexity Guardian 1 Decider 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/e49118661c23.jpg)
+
+Perplexity Guardian 1 Decider 发布：Perplexity 发布 Guardian 1 Decider 决策模型，专为 AI 智能体会话和日志设计，用于检测提示注入、数据外泄和可疑行为，以每百万输入令牌 2 美分的价格通过自助服务 API 提供。
+
+该模型在 5,463 个案例的基准测试中，以 5% 假阳性率检出 75.1% 的违规行为，精度-召回曲线下面积（AUPRC）达 0.8136，与 Claude Haiku 5.5 持平，但测试数据集 SecDetect 尚未公开。
+
+VentureBeat 审查了包括 Google Gemini Titanium、Anthropic Mythos 5.2 在内的六家厂商安全模型，指出各厂商测试记录存在局限，如 Anthropic 红队测试的是通用配置而非安全防护更严的 Mythos 版本。
+
+📎 [原文链接](https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate)
+
+
+### 4. MiniMax 发布金融AI考卷FLE
+
+MiniMax 发布金融AI考卷FLE：MiniMax 联合 40 位金融专家发布金融 AI 评测基准 FLE v1.0，引入 MD 一票否决机制，GPT、Claude 等 8 款前沿模型均不及格。
+
+评测显示模型在专业判断和动态调整上表现极差，引入专家经验指令后平均分可从 27.6 分提升至 45.7 分。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/517972.html)
+
+
+### 5. Persim Labs 发布仿真RSI技术
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/cec426ab4960.webp)
+
+Persim Labs 发布仿真RSI技术：Meta前员工创办的Persim Labs发布递归仿真到现实（RSI）技术，机器人仅通过观看人类视频即可在仿真环境中训练，无需遥操作或动捕设备。
+
+该技术通过Human2Sim流程将视频转为三维训练环境，结合强化学习与真机校准，实现了零错音弹奏《致爱丽丝》及高难度灵巧操作。
+
+团队完成1200万美元种子轮融资，估值过亿美元，其技术有望颠覆具身智能数据采集范式，减少对人工示范数据的依赖。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/517873.html)
+
+
+### 6. 谷歌Jeff Dean离职内幕
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/b52c53bca110.png)
+
+谷歌Jeff Dean离职内幕：谷歌首席科学家Jeff Dean因算力分配权被联合创始人谢尔盖·布林收回而离职，其负责的项目算力被强制调拨给Gemini大模型。
+
+布林通过B类超级投票权建立平行权力中心，直接干预AI资源分配，导致Gemini技术铁三角瓦解，但推动谷歌云营收大涨84%。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/517864.html)
+
+
+### 7. TCL 星智大模型4.0 研发提效
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/49a5581cd5e5.png)
+
+TCL 星智大模型4.0 研发提效：TCL 星智大模型 4.0 基于通义千问 27B 微调，在显示垂域评测超越 GPT 与 Gemini 旗舰，FAST 仿真提效 70%，热学仿真从 20 天缩至 6 天。
+
+TCL 推出显示研发“硅基员工”，6 名工程师配 AI 对阵 30 名人类工程师，在真实面板产品设计中打成平手，材料研发筛选仅需 5-6 小时。
+
+格创东智发布新版“章鱼智脑”，光伏产线 1 人操控 384 台单晶炉，面板异常处理从 4 小时缩至 5 分钟，全集团 AI 创收约 25 亿元。
+
+📎 [原文链接](https://zhidx.com/p/621562.html)
+
+
+### 8. 国内存算一体芯片融资118亿
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/f7d5425e0588.jpg)
+
+国内存算一体芯片融资118亿：截至2026年12月8日，国内存算一体芯片赛道共发生30起融资，披露金额达118亿元，小米、美团、滴滴等产业资本密集入局。
+
+该赛道聚焦解决AI推理中的“存储墙”瓶颈，后摩智能、知存科技等企业的芯片已进入量产或规模化出货阶段，旨在降低算力成本。
+
+📎 [原文链接](https://www.tmtpost.com/8245327.html)
+
+
+### 9. AI视频模型竞争格局分析
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/746ea4f23c2c.png)
+
+AI视频模型竞争格局分析：2026年底阿里HappyWan、OpenAI GPT-6.3、字节Seedance 2.6等多款视频模型密集发布，行业进入“决赛圈”。
+
+字节凭借“即梦+剪映+抖音”闭环及版权体系占据69%份额，单纯降价无法撼动其切换成本优势。
+
+视频模型正从独立产品变为被Agent调用的环节，世界模型（如Seed-World）将率先抢占预演和空镜场景。
+
+📎 [原文链接](https://www.tmtpost.com/8245860.html)
+
+
+### 10. Apple 限制高级 Siri 功能
+
+Apple 限制高级 Siri 功能：Apple 根据设备型号限制高级 Siri AI 功能的可用性，并引导用户订阅更昂贵的 iCloud+ 计划以解锁完整功能。
+
+📎 [原文链接](https://www.briefs.co/news/apple-caps-advanced-siri-ai-by-device-nudges-users-toward-pr/)
+
+
+### 11. EFF 推出 Just the Links 扩展
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/dc50b7a0d117.webp)
+
+EFF 推出 Just the Links 扩展：EFF 推出名为 Just the Links 的浏览器扩展，支持 Chrome、Safari、Firefox 等主流浏览器，可一键屏蔽 Google 和 Bing 搜索中的 AI 概览（AI Overviews），且不收集用户数据。
+
+该扩展旨在解决 Google 垄断地位下用户无法自主关闭 AI 功能的问题，EFF 呼吁 Google 像对待学校用户一样，为所有用户提供无需登录的细粒度 AI 关闭选项。
+
+📎 [原文链接](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
+
+
+### 12. 快看 Livo 仿生 Agent 二测
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/3c820307d55f.webp)
+
+快看 Livo 仿生 Agent 二测：快看漫画推出 AI 原生产品 Livo 进入二测，定位为互动叙事仿生 Agent，旨在通过模拟人类心智机制让虚拟角色真正“活起来”。
+
+快看发布首篇 AI 论文 MindMem，提出自下而上的人格、主动意图、预测决策与自进化四大机制，并推出评测基准 MemReal-Bench。
+
+产品采用伞状叙事结构，主线随用户互动动态演变，拒绝预置 Live2D 资产，等待多模态模型成熟以支撑实时个性化画面生成。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/517876.html)
+
+
+### 13. 智驾收费模式争议
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/e872a84ab00a.jpg)
+
+智驾收费模式争议：智驾订阅制引发争议，核心在于消费者认为已为激光雷达、高算力芯片等硬件买单，却需为软件续费。车企因生产线配置标准化及持续模型训练成本，倾向于将智驾作为SaaS服务收费，而非一次性买断。
+
+对比手机软件，汽车硬件不可更换且生产灵活性低，导致“按需付费”难以实现。低频用户倾向短期订阅，高频用户倾向买断，车企需在硬件标配与软件持续服务成本间寻找平衡。
+
+📎 [原文链接](https://www.ifanr.com/1702556?utm_source=rss&utm_medium=rss&utm_campaign)
+
+
+### 14. 上海机器人纳入以旧换新补贴
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/746ea4f23c2c.png)
+
+上海机器人纳入以旧换新补贴：上海市八部门发布《加快上海市“人工智能+消费”发展行动方案（2026—2028年）》，将外骨骼机器人等智能康复辅具纳入以旧换新补贴范围。
+
+自今年5月起实施，购买扫地机器人最高补贴1500元，购买外骨骼助行机器人最高补贴2000元，旨在降低机器人进入大众消费市场的门槛。
+
+📎 [原文链接](https://www.tmtpost.com/8245518.html)
+
+
+### 15. 字节阿里腾讯组织架构调整
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/746ea4f23c2c.png)
+
+字节阿里腾讯组织架构调整：字节、阿里、腾讯近期密集调整组织架构，核心逻辑是应对AI竞争将资源与权力向上集中。字节将算法研发收归集团，CEO梁汝波兼任大模型负责人；阿里成立企业AI事业部，CEO吴泳铭直管ATH事业群；腾讯将模型、算力、数据管理权集中至首席AI科学家姚顺雨。
+
+此举旨在解决AI训练巨额资本开支下的重复建设问题，通过集权确保长期投入与最终结果负责，同时保留业务端赛马机制以维持创新活力。
+
+📎 [原文链接](https://www.tmtpost.com/8245726.html)
+
+
+### 16. 利通电子董事长辞任
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-19/746ea4f23c2c.png)
+
+利通电子董事长辞任：利通电子董事长邵树伟及副总裁史旭平辞任，此前公司曾澄清邵树伟涉美司法起诉传闻，称高管正常履职。
+
+利通电子2023年跨界AI算力，前三季度营收32.28亿元，净利9.71亿元，算力业务占比超六成，资产负债率67.21%。
+
+📎 [原文链接](https://www.tmtpost.com/8244990.html)
+
+
+---
+
+*以上内容由 AI 自动生成并整理，仅供参考。*
+
+---
+
+**声明：** 本早报内容来源于公开渠道，版权归原作者所有。
