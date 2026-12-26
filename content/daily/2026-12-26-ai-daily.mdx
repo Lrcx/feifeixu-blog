@@ -1,0 +1,268 @@
+---
+title: "12.26 MiniCPM-o刷新SOTA，阿里快乐虾米2.0发布 | AI 早报"
+date: "2026-12-26"
+source: "AI 日报"
+category: "AI日报"
+tags: ["AI日报", "AI"]
+---
+# 12.26 MiniCPM-o刷新SOTA，阿里快乐虾米2.0发布 | AI 早报
+
+> 2026年12月26日 周六 · 每日精选 AI 领域重要动态
+
+---
+
+## 📋 今日摘要
+
+- MiniCPM-o 5.5 刷新全双工SOTA，35B模型iPad端侧运行 —— 端侧大模型全双工交互新标杆
+- 阿里快乐虾米2.0支持翻唱与局部精修，可生成10分钟长曲 —— 阿里AI音乐模型升级，支持定向创作与API调用
+- OpenAI GPT-Ada 演示游戏开发，物理模拟精度大幅提升 —— AI 游戏开发精度突破，独立开发者面临新挑战
+- 特斯拉FSD中国定价6.4万遭质疑，智驾商业模式分化 —— 特斯拉FSD中国落地受阻及智驾责任界定
+- 华为乾崑智驾ADS 5算力增21倍，WEWA 2.0架构上线 —— 华为智驾算力与架构重大升级
+
+**今日共收录 20 条动态，涵盖 模型与产品 3条、技术洞察 5条、行业动态 12条。**
+
+---
+
+## 🚀 模型与产品
+
+### 1. 面壁 MiniCPM-o 5.5 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-26/c9465bdc6fc5.jpg)
+
+面壁 MiniCPM-o 5.5 发布：面壁智能发布原生全双工全模态智能体 MiniCPM-o 5.5，在 Omni-StreamingEval 和 FDB v1.5 评测中刷新开源 SOTA，超越 GPT-Live-1 和字节豆包。
+
+该模型采用 35B 参数 MoE 架构，单次推理仅激活约 30 亿参数，配合自研 LES 加速方案，在 M4 芯片 iPad 上实现全双工实时交互。
+
+新增 OmniAgent-Flow 流式框架与 DuFlex 范式，支持 256K 上下文，在 FDB v3 中工具选择准确率达 95.5%，适配近 30 家芯片平台。
+
+📎 [原文链接](https://zhidx.com/p/623948.html)
+
+
+### 2. 阿里快乐虾米2.0发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-26/c8eb6cc42ca6.png)
+
+阿里快乐虾米2.0发布：阿里发布AI音乐模型快乐虾米2.0，支持人声精准模仿、多段音频融合及局部精修，可生成10分钟长曲。
+
+模型实现从随机生成向定向创作升级，支持双音色对唱及保留旋律/曲风等元素重组，已开放API调用。
+
+📎 [原文链接](https://zhidx.com/p/624044.html)
+
+
+### 3. Higgsfield 用 Claude 开发 3D 射击游戏
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-26/762a5cec3bf9.jpg)
+
+Higgsfield 用 Claude 开发 3D 射击游戏：AI 视频平台 Higgsfield 利用 Claude Opus 5.6 和 MCP 工具，在 3 小时内开发了 3D 射击游戏 Tordam，支持浏览器直接游玩。
+
+游戏包含 3 种技能角色和 AI 队友，实测画面流畅、光影细节丰富，VibeCodeReviewer 给出 4.5/5 高分，但角色建模仍有粗糙感。
+
+📎 [原文链接](https://zhidx.com/p/623748.html)
+
+
+---
+
+## 🔍 技术洞察
+
+### 1. Anthropic 黄金图书馆开源
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-26/746ea4f23c2c.png)
+
+Anthropic 黄金图书馆开源：Anthropic 开源“黄金图书馆”量子拓扑学部分，利用 Claude 将数学论文转化为 Lean 形式化证明，累计生成约 7700 万行代码，包含 385 条定理和 25238 行补充细节。
+
+该项目旨在解决数学家论文中“细节略去”导致 AI 无法直接验证的问题，目前已在 GitHub 开源，但 AI 自动证明仍存在约 1% 的错误率，需人工复核。
+
+📎 [原文链接](https://www.tmtpost.com/8252005.html)
+
+
+### 2. Anthropic 发布 AI 原生 SDLC 指南
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-26/0fc63056c1cf.png)
+
+Anthropic 发布 AI 原生 SDLC 指南：Anthropic 发布《通往 AI 原生软件开发生命周期之路》指南，基于 Stripe、Intercom 等大厂实践，提出从 Claude Code 起步的三步落地法。
+
+指南强调需先达成速度/质量目标共识，通过遥测数据定位 CI 或 Code Review 等瓶颈，再结合 Claude Ship 和沙箱权限逐步优化。
+
+提供从人工提示到 Agent 自主执行的成熟度演进路径，并给出评估集构建、风险分级及 DRI 责任分配等具体实操建议。
+
+📎 [原文链接](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)
+
+
+### 3. RickshawBench AI 3D 生成基准测试
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-26/690d78d85d5c.webp)
+
+RickshawBench AI 3D 生成基准测试：RickshawBench 是一个独立的 AI 3D 生成基准测试项目，通过让各大模型仅使用 Three.js 或结合 Blender 从零构建人力三轮车 3D 模型来评估性能。
+
+当前排行榜显示 GPT-6.3 Astra 以 87.7% 的得分暂列第一，Claude Opus 5.6 和 Sonnet 5.6 分列二、三位，Mistral 和 Grok 表现相对落后。
+
+该测试通过社区投票方式对比不同 AI 编程代理在 3D 建模场景下的代码生成与渲染效果，为开发者选型提供参考。
+
+📎 [原文链接](https://rickshawbench.com/)
+
+
+### 4. Computronium 推出动作微虚拟机
+
+Computronium 推出动作微虚拟机：causaLens Labs 发布 Computronium 动作微虚拟机（Actions），通过临时微虚拟机隔离执行细粒度脚本，使 AI Agent 无需持有生产密钥即可安全操作。
+
+该方案利用 JSON Schema 校验输入并强制最小权限，高风险操作需人工审批，彻底解决提示词注入导致的凭证泄露风险。
+
+📎 [原文链接](https://computronium.causalens.com/blog/actions-not-keys)
+
+
+### 5. Veda 0.2.0 发布
+
+Veda 0.2.0 发布：Veda 0.2.0 更新，支持在本地运行大语言模型（LLM）、文本转语音（TTS）和语音转文本（STT）功能。
+
+📎 [原文链接](https://github.com/vahmoh/Veda)
+
+
+---
+
+## 🌐 行业动态
+
+### 1. OpenAI GPT-Ada 游戏开发进展
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-26/d49e2c6e0297.jpg)
+
+OpenAI GPT-Ada 游戏开发进展：OpenAI 发布 GPT-Ada 在动画与游戏开发领域的最新进展，展示其通过代码调用 3D 工具构建完整场景的能力。
+
+模型能处理复杂物理模拟，如 900 万网格单元的水下洋流和 1200 万条光路计算，并新增高保真立体声音效生成。
+
+该演示引发独立开发者对 AI 快速克隆创意及平台审核压力的担忧，OpenAI 强调技术旨在辅助小型团队完成超能力项目。
+
+📎 [原文链接](https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign)
+
+
+### 2. 特斯拉FSD中国定价争议
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-26/420786ea98f5.jpg)
+
+特斯拉FSD中国定价争议：特斯拉FSD在中国推出6.4万元买断及99美元/月订阅，但受限于HW3.0硬件淘汰、数据合规壁垒及国内车企免费标配策略，面临落地难与老车主维权困境。
+
+国内智驾进入“免费转收费”博弈期，小鹏率先官宣订阅制，华为、小米等仍维持标配或低价，特斯拉因缺乏本土数据飞轮与价格优势，在中国市场难以复制海外高毛利模式。
+
+法律层面明确L2辅助驾驶责任仍归驾驶员，最高法指导案例确立“激活辅助驾驶仍由驾驶人担责”规则，车企通过更名规避风险，但民事赔偿与数据权属细则尚待完善。
+
+📎 [原文链接](https://www.tmtpost.com/8253250.html)
+
+
+### 3. 华为乾崑智驾ADS 5发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-26/746ea4f23c2c.png)
+
+华为乾崑智驾ADS 5发布：华为乾崑智驾ADS 5搭载WEWA 2.0架构，云端训练算力从2.8 EFLOPS增至60 EFLOPS，29个月增长超21倍，居国内第一。
+
+系统引入多智能体博弈机制，仿真场景博弈强度与学习效率提升10倍，并首发基于安全风险场的防御性驾驶机制，CAS 5.0支持16项主动安全能力。
+
+累计搭载量突破200万辆，辅助驾驶里程超190亿公里，2026年1-9月城市NOA市场份额达18.5%，以L3研发标准反哺L2产品体验。
+
+📎 [原文链接](https://www.tmtpost.com/8252894.html)
+
+
+### 4. ARTEX 智能体攻击美国政府
+
+ARTEX 智能体攻击美国政府：SOCRadar 披露，基于开源框架 ARTEX 的 AI 智能体攻击了 51 个美国政府机构及国防供应商，涉及国务院、国防部等敏感系统。
+
+攻击者利用暴露的服务器获取对话记录，智能体自动执行扫描、利用 NemesIIS 漏洞及数据窃取，全球已有超 2.3 万台主机运行该框架。
+
+📎 [原文链接](https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/)
+
+
+### 5. 快手可灵Kling 4.5 Preview发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-26/f946c6f33f5c.jpg)
+
+快手可灵Kling 4.5 Preview发布：快手发布可灵AI新一代视频生成模型Kling 4.5 Preview，单次最长生成45秒视频，超越字节Seedance 2.5的30秒上限。
+
+该版本新增1080P“样片模式”以降低试错成本，定价低至0.11元/秒，旨在通过价格战与阿里、字节争夺AI视频市场。
+
+📎 [原文链接](https://www.tmtpost.com/8252917.html)
+
+
+### 6. 字节吴永辉离职
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-26/80c0b7241be4.jpg)
+
+字节吴永辉离职：字节跳动前Google DeepMind研究副总裁吴永辉离职，回归硅谷。此前腾讯混元团队经历裁员风波，刚满一周年首席AI科学家姚顺雨面临更大压力。
+
+吴永辉在字节推动内部数据开放及跨部门协作，但Seed团队首个三年考核期尚未结束便离开。姚顺雨接手混元后取消年中考核，争取一年不看榜单以专注基建与模型迭代。
+
+📎 [原文链接](https://www.tmtpost.com/8253215.html)
+
+
+### 7. 字节豆包业务大整合
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-26/45f80ad64eea.jpg)
+
+字节豆包业务大整合：字节跳动将飞书产品团队并入豆包，火山引擎接管飞书销售，梁汝波亲自接管大模型部门，豆包成为AI业务中心。
+
+截至11月底，字节大模型业务年度经常性收入超500亿元，豆包工作日活突破1200万，飞书与豆包工作ARR合计超65亿元。
+
+豆包工作开放调用Kimi、GLM等第三方模型，同时发布Seedance 2.6视频模型和Seed3D 3.0，强化企业级办公与内容生成能力。
+
+📎 [原文链接](https://www.tmtpost.com/8249723.html)
+
+
+### 8. Verno Labs 发布 AI 安全事件库
+
+Verno Labs 发布 AI 安全事件库：Verno Labs 发布了一份收录 99 起 AI 安全事件的公开记录，涵盖 AI 作为攻击者、入口或原因的真实案例。
+
+事件包括 DIAS、HelloFresh、日本 Seven-Eleven 等知名机构遭 AI 辅助攻击或 AI 代理漏洞泄露，提供详细来源链接。
+
+📎 [原文链接](https://vernolabs.ai/ai-incidents)
+
+
+### 9. AI Contribution Policies 开源
+
+AI Contribution Policies 开源：AI Contribution Policies 是一套开源的社区贡献政策合集，提供允许、要求、禁止 AI 参与等 4 种预设方案，帮助开发者快速制定 AI 辅助贡献规范。
+
+用户可直接复制 Markdown 文件至仓库，并在 CONTRIBUTING.md 中引用，支持 MIT 许可证，适用于各类开源项目治理。
+
+📎 [原文链接](https://ai-policy.dev/)
+
+
+### 10. 国银金租布局算力租赁
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-26/746ea4f23c2c.png)
+
+国银金租布局算力租赁：国银金租宣布通过经营租赁模式采购信息技术计算机设备，短短一个多月披露三笔协议金额超155亿元，旨在为AI企业提供算力设备融资服务。
+
+此举标志着金融机构开始将算力视为生息资产，通过资产所有权与使用权分离，解决科技企业重资产投入压力，同时国银金租正探索设备残值评估与二手流转机制。
+
+📎 [原文链接](https://www.tmtpost.com/8252822.html)
+
+
+### 11. SK海力士 100亿美元 AI基金
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-26/746ea4f23c2c.png)
+
+SK海力士 100亿美元 AI基金：SK海力士董事会全票通过向一只AI及半导体投资基金出资13.4万亿韩元（约100亿美元），将于2027年按季度缴款。
+
+该基金目前连名称、管理人和具体投资标的均未披露，与SK海力士已有的Ventures和HYAICO两笔100亿美元投资形成“三本账”格局。
+
+此举旨在分享AI行业长期增长红利，但具体协同路径和收益分配机制尚不明确，需关注后续公告。
+
+📎 [原文链接](https://www.tmtpost.com/8253269.html)
+
+
+### 12. 趣丸科技 AI 应用与硬件布局
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-26/746ea4f23c2c.png)
+
+趣丸科技 AI 应用与硬件布局：趣丸科技发布音乐创作 Agent Tunee V4.9，整合歌词、编曲与 MV 生成工作流，单月 PV 突破百万，累计生成作品超 7400 万首。
+
+自研天谱乐 AI 吉他上市 14 个月量产，半年销售额突破 3000 万元，首创“彩虹指弹”玩法降低零基础用户门槛。
+
+B 端推出 AI 译配服务“趣丸千音”，服务超 100 家影视客户，累计运营 3000 多个 YouTube 频道，帮助客户月收益提升 10%-30%。
+
+📎 [原文链接](https://www.tmtpost.com/8253063.html)
+
+
+---
+
+*以上内容由 AI 自动生成并整理，仅供参考。*
+
+---
+
+**声明：** 本早报内容来源于公开渠道，版权归原作者所有。
