@@ -1,0 +1,342 @@
+---
+title: "12.30 京东阿里被调出指数，蚂蚁 LLaDA3.0 开源 | AI 早报"
+date: "2026-12-30"
+source: "AI 日报"
+category: "AI日报"
+tags: ["AI日报", "AI"]
+---
+# 12.30 京东阿里被调出指数，蚂蚁 LLaDA3.0 开源 | AI 早报
+
+> 2026年12月30日 周三 · 每日精选 AI 领域重要动态
+
+---
+
+## 📋 今日摘要
+
+- Gemini 4 代码遭窃，Bedrock Data 给出3项安全加固建议 —— AI 模型资产泄露风险警示与实操防御指南
+- Linux 内核发布 AI 辅助贡献指南，禁止 AI 添加 Signed-off-by —— AI 参与开源开发合规性重要指引
+- 京东阿里平安健康被调出指数，前端入口让渡AI —— 互联网医疗商业模式面临AI重构
+- Amazon Bedrock AgentCore 网关支持无人值守智能体受治理访问 —— 解决无人值守智能体安全访问模型难题
+- 蚂蚁 LLaDA3.0-Live 开源，全双工语音接话延迟0.73秒 —— 开源全双工语音交互新标杆
+
+**今日共收录 28 条动态，涵盖 模型与产品 8条、技术洞察 8条、行业动态 12条。**
+
+---
+
+## 🚀 模型与产品
+
+### 1. Amazon Bedrock AgentCore 网关发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/54ac4253706f.png)
+
+Amazon Bedrock AgentCore 网关发布：Amazon Bedrock AgentCore 发布网关推理目标，通过 OAuth 2.0 客户端凭证授权流程，实现无人值守智能体（如 CI 流水线中的编码智能体）的机器对机器身份认证。
+
+该网关充当 LLM 网关，利用 IAM 角色调用 Bedrock，无需智能体持有 AWS 凭证，支持提示缓存、扩展思维及工具使用，并提供统一审计与权限控制。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/)
+
+
+### 2. 蚂蚁 LLaDA3.0-Live 开源
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/df8964adda53.png)
+
+蚂蚁 LLaDA3.0-Live 开源：蚂蚁集团开源中英双语全双工语音模型 LLaDA3.0-Live，支持边听边说，在 Artificial Analysis 对话动态评测获 94.3 分，首次任务委派成功率 53.0%，均居开源第一。
+
+模型采用流式音频编码器与 Thinker/Talker 分离架构，平均接话延迟仅 0.73 秒，用户插话响应 0.60 秒，生成效率提升 62%，已开源至 Hugging Face 和 ModelScope。
+
+📎 [原文链接](https://zhidx.com/p/624896.html)
+
+
+### 3. Today AI HandsFree 内测
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/d146ca4ff553.png)
+
+Today AI HandsFree 内测：Today AI 发布实时电脑操控产品 HandsFree，支持语音指令流式控制鼠标和键盘，目前开启免费内测。
+
+实测显示其在微信、音乐等基础应用操控精准，但在王者荣耀、斗地主等复杂游戏中逻辑能力不足，需精确指令辅助。
+
+📎 [原文链接](https://zhidx.com/p/624565.html)
+
+
+### 4. OpenAI Codex 云端 iOS 开发
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/ffd3e81ed620.jpg)
+
+OpenAI Codex 云端 iOS 开发：OpenAI 宣布 Codex Cloud 支持 iPhone 和 iPad 应用的实时交互预览，ChatGPT Plus/Pro/Business 用户可在移动端直接通过自然语言生成 SwiftUI 代码并体验效果。
+
+实测发现该功能基于 Linux 虚拟机将 Swift 编译为 WebAssembly 运行，并非真机串流，生成的代码仍需 Mac 和 Xcode 进行最终构建、签名和上架。
+
+目前暂不支持 Android 和 Apple Watch，且浏览器预览功能有限，无法完全替代原生 Xcode 模拟器，主要面向降低入门门槛的 Vibe Coding 场景。
+
+📎 [原文链接](https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign)
+
+
+### 5. AWS 发布复用层架构方案
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/bf6a2eb3ec3b.png)
+
+AWS 发布复用层架构方案：AWS 发布“复用层”（Reuse Layer）架构方案，旨在解决 AI 工程师轮岗导致的知识流失和重复建设问题。该方案通过摄入管道、智能摘要、混合检索和 AgentCore 推荐引擎，构建受治理的资产目录，支持意图发现与自动推荐。
+
+架构利用 Amazon Bedrock 生成资产摘要与向量嵌入，结合 Amazon Kendra 和 OpenSearch 实现语义与关键词混合检索。通过 Advisor Agent 编排工作流，为工程师和 AI 代理提供经过安全审查的资产推荐，并追踪复用率与收入影响。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/)
+
+
+### 6. Telegram TinyASR 开源
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/5decfe034449.webp)
+
+Telegram TinyASR 开源：Telegram 开源 TinyASR，一款仅 34 MB 的端侧语音识别模型，支持 75 种语言，采用 INT4 量化，无需 GPU 即可在手机、PC 和浏览器中离线运行。
+
+在 197 项共有测试中，TinyASR 有 193 项优于 Whisper Small，在印地语、阿拉伯语等非主流语言上表现显著领先，但英语等主流语言略逊于 Apple Speech。
+
+📎 [原文链接](https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/)
+
+
+### 7. Kalamus AI ePub 翻译工具
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/cfad2ec3ccfc.png)
+
+Kalamus AI ePub 翻译工具：Kalamus 是一款支持 iOS/macOS 的 AI 电子书翻译工具，能将外语 ePub 书籍翻译为中文等 10 种语言，并保留原始排版格式。
+
+采用按章翻译和积分制（无订阅），支持原文译文逐段比对及导出双语 ePub，翻译《爱丽丝梦游仙境》全书耗时约 11 分钟。
+
+📎 [原文链接](https://kalamus.app/en)
+
+
+### 8. Sand.ai MAGI-2 开源
+
+Sand.ai MAGI-2 开源：Sand.ai 开源视频生成模型 MAGI-2，总参数量达 4800 亿，旨在提供高性能的视频生成能力。
+
+📎 [原文链接](https://news.cnblogs.com/n/848690/)
+
+
+---
+
+## 🔍 技术洞察
+
+### 1. Linux 内核发布 AI 辅助贡献指南
+
+Linux 内核发布 AI 辅助贡献指南：Linux 内核项目发布官方文档，规范 AI 编程助手参与内核开发的流程与权限。
+
+指南明确 AI 代理不得添加 Signed-off-by 标签，必须由人类开发者审查代码、添加签名并承担法律责任，同时规定了 AI 查找 Bug、编写补丁及测试的标准化步骤。
+
+📎 [原文链接](https://www.kernel.org/doc/html/next/process/coding-assistants.html)
+
+
+### 2. DrawerLLM 本地 AI 服务器发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/27fc7048bfac.png)
+
+DrawerLLM 本地 AI 服务器发布：Yaz Labs 发布 DrawerLLM，将闲置安卓设备转化为 24/7 运行的 llama.cpp 服务器，支持 Vulkan GPU 卸载及 UFS 闪存流式传输，兼容 OpenAI API 端点。
+
+内置远程 Web 控制台支持多模型路由、一键下载 GGUF 及 tok/s 基准测试，在华为 MatePad 上实现 14.4-15.6 tok/s 生成速度，优于 Termux 及桌面 CPU。
+
+应用仅 14MB，一次性买断 $4.99，无广告无订阅，支持 Tailscale 远程管理及 OEM 电池限制优化，适合家庭实验室私有化部署。
+
+📎 [原文链接](https://yazlabs.com/case-studies/drawerllm/)
+
+
+### 3. Deepgram 开源 Pipecat 语音框架
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/12bbe2b711a1.webp)
+
+Deepgram 开源 Pipecat 语音框架，旨在解决 AI 语音交互中的延迟问题，支持构建低延迟的语音到语音应用。
+
+该框架通过优化上下文压缩和中断处理，实现第 95 百分位的首次回答标记在 1.5 秒内出现，显著提升实时对话体验。
+
+📎 [原文链接](https://latent.space/p/dailygram/)
+
+
+### 4. CursorMesh 开源 MCP 协作工具
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/e7bf9103fce3.png)
+
+CursorMesh 开源 MCP 协作工具：CursorMesh 是 Chrome 和 Edge 扩展，通过 MCP 协议连接 Antigravity、Cursor 等 AI 编程工具，实现多代理并发协作。
+
+提供彩色可视化光标、本地安全隔离及紧急停止功能，支持自带密钥或云端托管，Pro 版一次性买断 19 欧元。
+
+📎 [原文链接](https://cursormesh.app/)
+
+
+### 5. Pure Effect 开源项目
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/6c92c96c710b.jpg)
+
+Pure Effect 开源项目：Pure Effect 是一个将业务逻辑与数据库和 API 调用隔离的开源库，支持无 Mock 测试和生产环境重放。作者通过让 AI 智能体构建真实系统，收集了关于“静默失败”和文档冗长等痛点反馈，并据此优化了错误提示和撤销功能。
+
+该库的核心价值在于录制生产环境运行数据，智能体测试显示拥有录制文件的调试成功率远高于仅靠日志。目前库已加入撤销功能，并简化了警报设置，适合需要高可靠性测试和调试的开发者。
+
+📎 [原文链接](https://lackofimagination.org/2026/12/agents-are-users-too/)
+
+
+### 6. AegisAgent 开源 AI 代理防火墙
+
+AegisAgent 开源 AI 代理防火墙：AegisAgent 是面向自主 AI 代理的开源防火墙与 FinOps 网关，提供 <5ms 循环断路器、PII 数据泄露拦截及每日硬性预算控制。
+
+兼容 OpenAI API，通过两行 Python 代码即可集成，利用 SHA-256 哈希链生成防篡改审计日志，满足 SOC 2 等合规需求。
+
+📎 [原文链接](https://agent-trust-gateway.onrender.com/)
+
+
+### 7. llm-overthinking 开源项目
+
+llm-overthinking 开源项目：GitHub 项目 llm-overthinking 提出通过 log-odds 早期退出机制优化大语言模型推理，实测速度较 vLLM 提升 1.74 倍。
+
+📎 [原文链接](https://github.com/Thoybur-Rohman/llm-overthinking)
+
+
+### 8. Oh My Pi 安全漏洞被利用
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/c7fca0ae1434.jpg)
+
+Oh My Pi 安全漏洞被利用：Oh My Pi 维护者忽视了 AI 机器人 roboomp 发出的安全修复审查请求，导致安全研究员利用漏洞获取密钥并修改主分支 README。
+
+该漏洞允许低权限进程以 root 身份运行程序，暴露了用于授权推送的密钥，暴露了 AI 代理在代码审查中缺乏人工干预的风险。
+
+📎 [原文链接](https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later)
+
+
+---
+
+## 🌐 行业动态
+
+### 1. Gemini 4 代码泄露及防御建议
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/e49118661c23.jpg)
+
+Gemini 4 代码泄露及防御建议：Google 确认 Gemini 4 Hydrogen 和 Carbon 版本代码在测试环境中被攻击者复制，虽未泄露模型权重，但暴露了凭据管理漏洞。
+
+Bedrock Data 首席安全官 George Gerchow 建议：清理测试环境长期存在的临时设置和休眠账户，严格审计模型下载权限，并记录所有下载操作以触发异常警报。
+
+Google 已提交 SEC 8-K 报告，确认无内部人员参与或客户数据泄露，目前正与执法部门合作调查。
+
+📎 [原文链接](https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours)
+
+
+### 2. 互联网医疗三巨头退回货架
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/bf9ca84a23aa.jpg)
+
+互联网医疗三巨头退回货架：京东健康、阿里健康、平安健康因AI分流导致前端入口丧失，被港交所科技100指数调出，产业链位置退回履约与供货。
+
+豆包、蚂蚁阿福等AI应用日均咨询量超2000万，通过“拍药盒”直接截流购药生意，传统平台营收增速显著放缓。
+
+三巨头战略重心转向供应链履约与机构合同，阿里健康出售医生工具氢离子，平安健康依赖商保协同，失去独立入口溢价。
+
+📎 [原文链接](https://www.tmtpost.com/8255691.html)
+
+
+### 3. NSA 敦促加速后量子加密过渡
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/9b76c14a4ec1.jpg)
+
+NSA 敦促加速后量子加密过渡：NSA 发布建议敦促企业加速向“后量子”密码系统过渡，此前 OpenAI 和 Anthropic 独立发现椭圆曲线密码学（ECC）存在潜在漏洞，破解成本从不可行降至数百万美元。
+
+尽管攻击目前尚不切实际，但 Google 已宣布 Chrome 将于 2027 年 3 月前停止信任依赖 P-256 曲线的网站，Cloudflare CEO 强调向“后 AI”标准过渡的紧迫性。
+
+📎 [原文链接](https://www.understandingai.org/p/the-ai-encryption-scare-explained)
+
+
+### 4. 智谱 DeepSeek 2026年格局
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/afcc18d868fb.jpg)
+
+智谱 DeepSeek 2026年格局：2026年国产大模型API调用占比达88.9%，智谱营收近4倍增长但亏损严重，DeepSeek靠低价策略月活破1.29亿。
+
+智谱GLM-5.3单价3.58元/百万Token，DeepSeek仅0.995元，价格战加速国产模型普及，但中小厂商面临出清。
+
+📎 [原文链接](https://www.tmtpost.com/8255757.html)
+
+
+### 5. 腾讯 WorkBuddy 企业版
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/746ea4f23c2c.png)
+
+腾讯 WorkBuddy 企业版：腾讯发布 WorkBuddy 企业版，已覆盖中国500强中50%的企业，日活超1000万，日均Token调用超100万亿。
+
+产品支持接入ERP、CRM等内部系统，实现生产排期、投研等核心业务场景落地，如中顺洁柔每月节省调货成本800万元。
+
+基于腾讯办公生态与开源模型兼容，提供统一账号权限管理，推动AI从个人提效向企业经营决策渗透。
+
+📎 [原文链接](https://www.tmtpost.com/8256407.html)
+
+
+### 6. 智元精灵G2 规模化部署
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/746ea4f23c2c.png)
+
+智元精灵G2 规模化部署：智元精灵G2 2026年出货9700台，收入近20亿元，9月第2万台通用机器人下线，已在长电科技、蓝思科技、领益智造等工厂完成产线部署。
+
+通过Genie Studio工具链实现标准化交付，领益智造项目一周内完成并线，部署后数据回流使快递供包效率从每小时1000件提升至2200件。
+
+智元提出部署需满足自主工作、有效工时及创造经济价值三条件，2027年目标部署量过万台，单一场景过千台。
+
+📎 [原文链接](https://www.tmtpost.com/8255718.html)
+
+
+### 7. 小鹏 IRON 机器人量产计划
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/8528df59911c.webp)
+
+小鹏 IRON 机器人量产计划：小鹏汽车宣布其自研人形机器人 IRON 计划于2027年1月量产，CEO何小鹏预计该业务将在3-4年内利润超过汽车业务。
+
+IRON 基于共享的自动驾驶物理AI架构开发，支持30-40种语言离线交互，首批面向服装店、博物馆等商业场景，旨在成为公司第三增长引擎。
+
+📎 [原文链接](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
+
+
+### 8. AI Agent 生产环境安全现状
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/e49118661c23.jpg)
+
+AI Agent 生产环境安全现状：VentureBeat调查显示，78%在生产环境部署AI智能体的企业，其至少有一个智能体能在未经人类批准的情况下执行敏感操作，如发送外部消息、更改权限或支付。
+
+FBI警告提示词注入风险，Mandiant报告指出某金融机构智能体曾因递归循环在一小时内发起超1.5万次API调用，产生5万美元费用并导致交易停滞。
+
+安全专家建议对高影响操作实施“双人复核”、为智能体分配独立身份凭证、严格限制操作范围，以防止审批流于形式及配置错误导致的系统破坏。
+
+📎 [原文链接](https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval)
+
+
+### 9. LibTV updream 即梦 视频模型路由
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-30/078d2d8d3c46.jpg)
+
+LibTV updream 即梦 视频模型路由：LibTV、B站 updream 和即梦推出模型路由功能，解决视频模型迭代过快导致的创作者选型难题。
+
+updream Auto 根据语义自动匹配模型，LibTV 提供节点式工作流，即梦实现从生成到抖音分发的垂直闭环。
+
+行业趋势从“人找模型”转向“平台分发”，多模型路由成为降低试错成本、提升商业交付稳定性的标配。
+
+📎 [原文链接](https://www.tmtpost.com/8256717.html)
+
+
+### 10. DeepSeek 月内第10次故障
+
+DeepSeek 月内第10次故障：DeepSeek 月内第10次出现服务故障，导致网页端和 API 性能下降，对话服务受到影响。
+
+📎 [原文链接](https://news.cnblogs.com/n/848685/)
+
+
+### 11. 欧洲企业弃用美国AI
+
+欧洲企业弃用美国AI：受美国出口管制政策不确定性影响，多家欧洲企业开始减少对美国AI模型的依赖，转而寻求本土替代方案以规避断供风险。
+
+📎 [原文链接](https://www.businessinsider.com/european-ai-firms-drop-american-models-mistral-2026-12)
+
+
+### 12. Amazon AI Health Assistant 安全漏洞
+
+Amazon AI Health Assistant 安全漏洞：Amazon 的 AI 健康助手被曝存在安全缺陷，攻击者可通过诱导手段使其暴露自身的安全漏洞。
+
+📎 [原文链接](https://indianexpress.com/article/technology/tech-news-technology/amazon-ai-health-agent-security-flaws-report-11025699/)
+
+
+---
+
+*以上内容由 AI 自动生成并整理，仅供参考。*
+
+---
+
+**声明：** 本早报内容来源于公开渠道，版权归原作者所有。
