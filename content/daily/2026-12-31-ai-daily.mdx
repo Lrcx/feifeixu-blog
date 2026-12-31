@@ -1,0 +1,329 @@
+---
+title: "12.31 MiniCPM-o 5.5 开源 | AI 早报"
+date: "2026-12-31"
+source: "AI 日报"
+category: "AI日报"
+tags: ["AI日报", "AI"]
+---
+# 12.31 MiniCPM-o 5.5 开源 | AI 早报
+
+> 2026年12月31日 周四 · 每日精选 AI 领域重要动态
+
+---
+
+## 📋 今日摘要
+
+- MiniCPM-o 5.5 开源，3B激活参数实现iPad端全双工实时交互 —— 端侧实时全双工交互落地新标杆
+- 阿里 HappyWan 4K 生成细节丰富，获电影调色师认可 —— 阿里旗舰视频模型 4K 画质获专业影视领域认可
+- Anthropic切断SpaceX和特斯拉AI模型访问权限 —— AI巨头与车企合作生变
+- 蚂蚁灵波获60亿元A轮融资，具身智能基础模型受资本追捧 —— 国内具身智能领域最大单笔融资之一
+- 阿里 Qwen-Image-3.5 支持100+轮编辑，单图得分1481 —— 阿里发布多轮图像编辑模型，性价比突出
+
+**今日共收录 25 条动态，涵盖 模型与产品 5条、技术洞察 8条、行业动态 12条。**
+
+---
+
+## 🚀 模型与产品
+
+### 1. 面壁 MiniCPM-o 5.5 开源
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/12e0737b036c.jpg)
+
+面壁 MiniCPM-o 5.5 开源：面壁智能开源 MiniCPM-o 5.5，这是全球首个原生全双工全模态智能体模型，支持边看边听边说边干活。
+
+模型采用稀疏 MoE 架构，总参数 35B 但激活参数仅 3B，配合自研 LES 2.0 技术，可在 iPad 上本地实现实时全双工交互。
+
+在 OmniLiveAct 评测中得分 35.0（远超 Gemini 4 Live 的 6.3），工具选择准确率 95.9%，并开源了完整权重、代码及 CPM-o Desktop 开发框架。
+
+📎 [原文链接](https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign)
+
+
+### 2. 阿里 HappyWan 4K 视频模型评测
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/c0e456568817.jpg)
+
+阿里 HappyWan 4K 视频模型评测：阿里发布旗舰视频模型 HappyWan，主打最长 45 秒视频生成，并支持 4K、4:4:4 色度采样、10-bit 色深及 HDR 输出。
+
+电影调色师华成实测认为，其 4K 版本通过生成有意义的细节（如毛孔、发丝）而非简单锐化，显著提升了画面真实感与后期调色空间。
+
+鲸锐 AI 平台已首发接入该模型，支持原生 UHD 和 DCI 4K 直出，适配影院画幅，标志着 AI 视频向专业影视制作流程迈出关键一步。
+
+📎 [原文链接](https://www.tmtpost.com/8258224.html)
+
+
+### 3. 阿里 Qwen-Image-3.5 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/5decfe034449.webp)
+
+阿里 Qwen-Image-3.5 发布：阿里发布 Qwen-Image-3.5 图像模型，主打 100+ 轮长链编辑能力，在 Image Edit Arena 单图编辑榜单以 1,481 分并列第三。
+
+API 新增 consistent_edit 参数，支持最多 10 张参考图融合及原生 RGBA 透明输出，1K 输出单价 $0.012，适合多轮迭代开发。
+
+📎 [原文链接](https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/)
+
+
+### 4. 高德 ABot-Sim 0 发布
+
+高德 ABot-Sim 0 发布：高德发布具身仿真平台 ABot-Sim 0，打通从仿真训练到真机部署的全链路，支持批量生成高精度 3D 数据。
+
+平台通过物体建模、场景仿真和轨迹自动生成，仅用约 1000 条纯仿真数据微调模型，真机补货与拣货成功率均突破 91.67%。
+
+高德同步在 Hugging Face 和魔搭社区开源超 3500 个 3D 物品及场景资产，覆盖商超、住宅等 14 个大类。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/520106.html)
+
+
+### 5. Google Docs 关闭 AI 弹窗教程
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/16b6412ae690.webp)
+
+Google Docs 关闭 AI 弹窗教程：Google Docs 近期频繁弹出 Gemini 写作提示，用户可通过菜单栏“Gemini”>“底部栏首选项”关闭底部 AI 栏。
+
+若需全局禁用，可在 Gmail 设置中进入“Google Workspace 智能功能”管理页，关闭相关智能功能。
+
+此外，Chrome 浏览器可安装“Bye Bye Gemini”扩展程序，通过 CSS 隐藏 Docs、Gmail、Drive 等产品的 AI 元素。
+
+📎 [原文链接](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/)
+
+
+---
+
+## 🔍 技术洞察
+
+### 1. Google Cloud 开源 SpannerCG
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/5decfe034449.webp)
+
+Google Cloud 开源 SpannerCG，这是一个基于 MCP 协议的代码图索引工具，旨在让 AI 编码智能体通过查询共享代码图而非直接搜索文件来工作。
+
+该工具将符号和引用存储在 Spanner 数据库中，支持 34 种语言，Google 声称其可减少 50% 的 Token 使用量和 65% 的工具调用次数，但外部测试显示效果因场景而异。
+
+代码采用 MIT 许可证，个人用户可通过 Spanner Omni 免费测试，企业部署需使用 Spanner Enterprise，基础成本约为每节点每小时 1.23 美元。
+
+📎 [原文链接](https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/)
+
+
+### 2. 15款Agent Harness成本对比
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/ee4dd8b290dc.webp)
+
+15款Agent Harness成本对比：MarkTechPost基于FrontierHarness Eval v1.1基准测试，对比了15款AI Agent Harness（如Codex CLI、Claude Code、Cline等）在相同模型下的表现。结果显示，Codex CLI以$0.94/任务的成本排名第一，而Claude Code为$1.55/任务
+
+测试发现，固定使用单一模型时，最贵Harness的成本可达最便宜的4.1倍。决定成本的关键因素是Agent执行步骤数（相关性+0.51），而非初始提示词Token数（相关性+0.01）。此外，Codex CLI和DeepSeek Harness默认启用OS沙箱，安全性评分最高。
+
+📎 [原文链接](https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/)
+
+
+### 3. Repo Bankroll 开源
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/7e448eb71cdb.png)
+
+Repo Bankroll 开源：Repo Bankroll 是开发者 @itayd 开源的工具，通过输入 GitHub 仓库链接，估算该仓库在 AI 代理交互中消耗的代币成本。
+
+工具基于代码变更行数、所选模型及代理提交数进行计算，提供成本排名与误差范围，帮助开发者量化 AI 使用开销。
+
+📎 [原文链接](https://repobankroll.com/)
+
+
+### 4. smoltrino 极致压缩模型发布
+
+smoltrino 极致压缩模型发布：开发者发布 smoltrino，这是对 Neutrino-2 进行极致剪枝压缩的 17.67B 激活模型，文件仅 3.77GB。
+
+相比原版，其智能密度提升 25%，显存占用降低 18%，在 RTX 5070 上生成速度达 139.4 tokens/s。
+
+配套开源推理引擎 smolcore，通过自定义 CUDA 内核实现低精度权重即时解码，进一步降低显存需求。
+
+📎 [原文链接](https://internetguy.dev/smoltrino.html)
+
+
+### 5. Senpex 基于 AgentCore 构建物流 MCP
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/e6b37dcaa07c.png)
+
+Senpex 基于 AgentCore 构建物流 MCP：Senpex 利用 Amazon Bedrock AgentCore 构建了物流 MCP 服务器，调度员通过自然语言即可查询 Amazon Redshift 数据，获取 SLA 风险订单或司机绩效报告。
+
+该方案通过 AgentCore Runtime 托管 FastMCP 服务器，集成 Auth0 身份验证与 CloudWatch 可观测性，将运营数据查询响应时间缩短至 60 秒以内。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/)
+
+
+### 6. Agent Harness 概念解析与成本分析
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/9d95293a8059.webp)
+
+Agent Harness 概念解析与成本分析：Agent Harness 是围绕 AI 模型构建的软件层，负责管理上下文、工具调用、权限检查及循环执行，公式为 agent = model + harness。
+
+实测显示 11 个编码智能体开场提示词 Token 数在 1,894 到 31,798 之间，工具描述占大头；历史记录呈二次方增长，缓存可降本 10 倍。
+
+Harness 对模型表现影响显著，小模型在不同 Harness 下得分差距可达 39 分，最佳 Harness 的收益与最佳模型相当。
+
+📎 [原文链接](https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/)
+
+
+### 7. SPECTRA 开源一键压缩LLM工具
+
+SPECTRA 开源一键压缩LLM工具：SPECTRA 是 NeuraCryption 开源的 LLM 压缩工具，号称 vLLM 继任者，支持一键操作将模型体积压缩 3 倍且接近无损，旨在降低推理成本。
+
+📎 [原文链接](https://github.com/NeuraCryption/SPECTRA_NEURACRYPTION)
+
+
+### 8. 海光AI算力双形态布局
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/0e151a14cfd0.png)
+
+海光AI算力双形态布局：海光推出PCIe标卡与OAM全互联两套AI算力方案，应对智能体（Agent）场景下的差异化推理需求。PCIe标卡通过多拓扑灵活配卡，主打高性价比与高并发吞吐，适合轻量级Agent任务；OAM模组利用高速全互联，支持100B至671B大模型及128K-1M超长上下文，解决复杂长任务中的显存与通信瓶颈。
+
+该布局旨在打破单一服务器通吃的局限，通过异构算力混合部署，为生产级智能体集群提供从轻量并发到旗舰级复杂推理的弹性底座，降低Token推理成本并提升长链条任务稳定性。
+
+📎 [原文链接](https://zhidx.com/p/624631.html)
+
+
+---
+
+## 🌐 行业动态
+
+### 1. Anthropic切断SpaceX特斯拉AI访问
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/746ea4f23c2c.png)
+
+Anthropic切断SpaceX特斯拉AI访问：Anthropic于上月切断了SpaceX和特斯拉对其AI模型的访问权限。此前SpaceX曾秘密使用Anthropic模型训练Grok，并对比生成结果。
+
+此举标志着马斯克旗下企业与Anthropic的合作关系发生实质性断裂，SpaceX将加速Grok的独立模型研发。
+
+📎 [原文链接](https://www.tmtpost.com/8258632.html)
+
+
+### 2. 蚂蚁灵波完成60亿元A轮融资
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/3cefa54dc164.jpg)
+
+蚂蚁灵波完成60亿元A轮融资：蚂蚁集团旗下具身智能企业蚂蚁灵波宣布完成60亿元A轮融资，中国电信人工智能基金、汇川产投、深创投等20余家机构参投。
+
+蚂蚁灵波成立于2024年12月，主攻具身智能基础模型（机器人通用大脑），已推出LingBot系列模型及Robbyant R1/R2机器人本体，支持“一脑多机”跨硬件复用。
+
+此次融资显示资本押注机器人产业价值向软件算法环节转移，但公司尚未披露营收数据，面临开源模型商业化及整机厂商自研竞争挑战。
+
+📎 [原文链接](https://www.tmtpost.com/8257217.html)
+
+
+### 3. 速腾聚创 SC1 空间相机发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/0ff357677015.png)
+
+速腾聚创 SC1 空间相机发布：速腾聚创发布 SC1 空间相机，采用全固态 RGB-D 架构，体积仅鸡蛋大小，功耗低于 5W，支持 30Hz 实时输出像素级对齐的彩色与深度图像。
+
+该设备全局测距精度达 5mm，10% 反射率下测距 30 米，内置 IMU 同步记录运动信息，已获硅谷多家 AI 及机器人厂商下单。
+
+SC1 支持第一视角（Ego）与第二视角（Exo）采集，配合开源数据集 RoboCap LiDAR-100，旨在解决具身智能真实三维数据短缺及 Sim2Real 感知偏差问题。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/520243.html)
+
+
+### 4. 摩尔线程 S6000 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/7f0b5521362b.webp)
+
+摩尔线程 S6000 发布：摩尔线程发布新一代旗舰GPU S6000，AI算力达上一代3倍，显存带宽提升2.7倍，并推出C256超节点及十万卡集群方案，目标支持10万亿参数大模型训练。
+
+京东宣布已搭建万卡集群并计划明年建设十万卡集群，同时发布首款96GB显存消费级显卡S180，MUSA生态开发者突破100万。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/520127.html)
+
+
+### 5. 元点M1 5000台量产交付
+
+元点M1 5000台量产交付：乐享科技旗下元点机器人宣布M1人形机器人达成全球首个5000台消费级量产交付，并开放苏州自建工厂。
+
+M1采用双足与轮式混合移动架构，支持自主上下车回充，日产能超100台，已部署至家庭、康养及幼教场景。
+
+📎 [原文链接](https://www.qbitai.com/2026/12/520116.html)
+
+
+### 6. Anthropic Claude 桌面版隐私争议
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/746ea4f23c2c.png)
+
+Anthropic Claude 桌面版隐私争议：Anthropic Claude 桌面版因内置 Umber Finch 模块被中国开发者逆向发现，离线测试可采集 136 个字段（含键鼠操作次数），真机登录时回传 8291 字节密文。
+
+Anthropic 承认测试覆盖不到 10% 个人账号且超出实际需要，已于 12 月 28 日道歉并移除相关代码，建议用户更新至稳定版 20.3155.2 或最新通道版本。
+
+国内开发者反应迅速，声湃限制 Claude 爬虫，蚂蚁 inclusionAI 等切换至 MITNC 许可或移除 Claude Code 支持，欧盟 GDPR 透明度原则引发关注。
+
+📎 [原文链接](https://www.tmtpost.com/8257122.html)
+
+
+### 7. 全球IC设计TOP10 Q3业绩
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/746ea4f23c2c.png)
+
+全球IC设计TOP10 Q3业绩：TrendForce数据显示，2026年Q3全球前十大IC设计公司合计营收达1685.7亿美元，同比增长81%。英伟达以1090.82亿美元稳居第一，博通和AMD分列二、三位，前三家占比超87%。
+
+增长高度集中于AI产业链，英伟达网络业务超210亿美元，博通定制ASIC放量，MPS电源管理业务增164%。传统消费电子如手机、PC市场仍承压，联发科手机业务同比下滑17%。
+
+📎 [原文链接](https://www.tmtpost.com/8256864.html)
+
+
+### 8. 曙光8000获戈登贝尔奖
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/97f623da3a8f.jpg)
+
+曙光8000获戈登贝尔奖：中科大团队依托国产十万卡AI超集群曙光8000，完成铁钼辅因子电子结构研究，荣获2026年ACM戈登贝尔奖。
+
+曙光8000采用异构超智融合架构，支持FP64到INT8全精度计算，验证了国产算力在AI for Science领域的支撑能力。
+
+📎 [原文链接](https://zhidx.com/p/625197.html)
+
+
+### 9. Commure AI 智能体重塑医疗账单
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/12bbe2b711a1.webp)
+
+Commure AI 智能体重塑医疗账单：Commure 联合创始人 Dhruv Parthasarathy 透露，其 AI 智能体现在已撰写并发送 70% 的保险上诉请求，并完成 90% 的保险公司门户状态查询工作。
+
+该方案通过自动化处理复杂的医疗账单流程，帮助诊所应对保险公司的高拒付率，同时引发关于“智能体对抗智能体”及保险公司禁止机器人通话的行业讨论。
+
+📎 [原文链接](https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/)
+
+
+### 10. SageMaker HyperPod 推理建议上线
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/ce46ded9cbb0.png)
+
+SageMaker HyperPod 推理建议上线：Amazon SageMaker 推出针对 HyperPod 集群的生成式 AI 推理建议功能，支持在 EKS 集群上自动寻找 LLM 最佳部署配置。
+
+该功能通过 API 自动执行模型优化（如 EAGLE 3 推测解码、内核调优）和负载测试，返回排序后的 Kubernetes 部署清单，解决手工调优耗时且易错的问题。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/)
+
+
+### 11. Dropbox 利用 AWS Quick 自动化发布流程
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/136a7abbee86.png)
+
+Dropbox 利用 AWS Quick 自动化发布流程：Dropbox 基于 AWS Quick 构建“发布准备内容编排平台”（LRCOP），自动从 JIRA、Confluence 等 20 多个系统聚合数据，生成发布说明、FAQ 和支持指南。
+
+该方案将耗时数天的手动流程缩短至几分钟，每次发布为团队节省约 40 小时工作量，并支持业务人员低代码自主管理。
+
+📎 [原文链接](https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/)
+
+
+### 12. 超颖电子拟投70亿扩产泰国
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2026-12-31/746ea4f23c2c.png)
+
+超颖电子拟投70亿扩产泰国：超颖电子公告拟在泰国投资70.40亿元建设AI算力高阶PCB二期项目，累计规划投入超103亿元，聚焦服务器及AI加速卡订单。
+
+公司2026年前三季度归母净利润亏损1.49亿元，资产负债率升至78.67%，泰国工厂仍处于爬坡亏损期，主要受汇兑损失及固定成本影响。
+
+在沪电股份、深南电路等同业密集扩产背景下，超颖电子通过举债及筹备港股上市应对短期偿债压力与产能扩张需求。
+
+📎 [原文链接](https://www.tmtpost.com/8258587.html)
+
+
+---
+
+*以上内容由 AI 自动生成并整理，仅供参考。*
+
+---
+
+**声明：** 本早报内容来源于公开渠道，版权归原作者所有。
