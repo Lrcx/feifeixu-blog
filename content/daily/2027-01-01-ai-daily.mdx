@@ -1,0 +1,229 @@
+---
+title: "01.01 05.22 Grok 5 开源，AI 破解黎曼猜想 | AI 早报"
+date: "2027-01-01"
+source: "AI 日报"
+category: "AI日报"
+tags: ["AI日报", "AI"]
+---
+# 01.01 05.22 Grok 5 开源，AI 破解黎曼猜想 | AI 早报
+
+> 2027年01月01日 周五 · 每日精选 AI 领域重要动态
+
+---
+
+## 📋 今日摘要
+
+- Grok 5 1.8万亿参数，River-1-Base 2.66万亿参数开源 —— 两大前沿模型发布，算力与参数规模再创新高
+- AI 智能体破解黎曼猜想，数学家称理论陌生 —— AI 开始独立提出人类难以理解的数学理论
+- OpenAI Codex 支持云端生成可交互 iOS 应用预览 —— 无需 Mac 即可云端开发 iOS 应用原型
+- 荷兰法院禁售 Meta 智能眼镜，违规日罚10万欧元 —— AI 硬件出海面临最严厉司法干预
+- Figure AI 400台机器人洗碗，5分钟完成模型迭代 —— 具身智能从 Demo 走向规模化落地的关键路径
+
+**今日共收录 17 条动态，涵盖 模型与产品 3条、技术洞察 2条、行业动态 12条。**
+
+---
+
+## 🚀 模型与产品
+
+### 1. Grok 5 与 River-1-Base 发布
+
+Grok 5 与 River-1-Base 发布：SpaceX 发布 Grok 5，采用 1.8 万亿参数循环 Transformer 架构，在 10 万亿 token 上训练，性能对标 Gemini 4 Neon 且超越 Grok 4.7。
+
+前 xAI 联合创始人创办的 River 发布 River-1-Base，为 2.66 万亿参数（528B 活跃）开源模型，支持 100 万上下文，训练成本约 750 万美元。
+
+Grok 5 目前处于封闭测试阶段，River-1-Base 以开放权重许可证发布，要求下游模型名称包含“River”。
+
+📎 [原文链接](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)
+
+
+### 2. OpenAI Codex 云端预览上线
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2027-01-01/63eb5628800e.jpg)
+
+OpenAI Codex 云端预览上线：OpenAI 于 12 月 28 日为 Codex Cloud 上线新功能，用户可直接用自然语言描述需求，在云端对话中生成可交互的 iPhone/iPad 应用原型，无需本地配置 Xcode 或 Mac 环境。
+
+该功能整合了代码生成与在线预览，支持设备形态切换与折叠屏模拟，通过 ChatGPT Plus/Pro/Business 订阅即可使用，极大降低了 iOS 应用原型的验证门槛。
+
+📎 [原文链接](https://www.ifanr.com/1705974?utm_source=rss&utm_medium=rss&utm_campaign)
+
+
+### 3. Qwen-Audio-4 发布
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2027-01-01/5decfe034449.webp)
+
+Qwen-Audio-4 发布：阿里 Qwen 团队发布 Qwen-Audio-4 系列语音模型，包含实时对话 Live、语音识别 ASR 和语音合成 TTS 三款 API 模型，仅支持云端托管。
+
+TTS 在 Artificial Analysis 榜单中 Provider Voice 得分 1,370 领先，Live 活跃费率 $0.039/分钟低于 GPT-Live 的 $0.05，ASR 支持 153 种语言。
+
+📎 [原文链接](https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/)
+
+
+---
+
+## 🔍 技术洞察
+
+### 1. oMLX + Splash 引擎实测提速3倍
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2027-01-01/a421be1822d5.png)
+
+oMLX + Splash 引擎实测提速3倍：博主在 M4 Pro 上实测 Muse Glimmer 1.5 模型，oMLX 调用 Splash 引擎配合 DFlash2 投机解码，解码速度达 33-43 tok/s，比 Ollama 快 3 倍。
+
+Splash 引擎凭借专用 Metal 内核和投机解码技术，在预填充和生成阶段均大幅领先 llama.cpp 和原生 MLX，适合追求极致本地推理速度的开发者。
+
+📎 [原文链接](https://eitherway.io/posts/llm-engine-comparison/)
+
+
+### 2. Repello AI 发布危险提示词指南
+
+Repello AI 发布危险提示词指南：Repello AI 发布《危险提示词：破坏 AI 的输入要素实地指南》，指出 2026 年推理模型自动化越狱成功率高达 97.14%，且 Azure Prompt Shield 等主流护栏检测率为 0%。
+
+文章详细拆解了通用对抗性后缀、多-shot 越狱、渐进式越狱、角色扮演及幽默攻击五大类别，并强调 RAG 投毒仅需 5 个文档即可 90% 操纵输出。
+
+针对供应链攻击和工具描述注入，指南建议采用上下文窗口分类和语义分析替代传统模式匹配，并推荐通过自动化红队测试持续发现漏洞。
+
+📎 [原文链接](https://repello.ai/blog/dangerous-prompt)
+
+
+---
+
+## 🌐 行业动态
+
+### 1. AI 破解黎曼猜想引发争议
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2027-01-01/83d5346244b3.webp)
+
+AI 破解黎曼猜想引发争议：OpenAI 利用 AI 智能体结合“张量几何”方法破解黎曼猜想，该方法源于芯片逻辑电路研究，连牛津大学数学家 James Maynard 也称其构建的理论完全陌生。
+
+Anthropic 研究人员同期宣布利用 Claude 以不同路径完成证明，双方就功劳归属产生争议；斯坦福大学学者 Masullo 亦发布未使用 AI 的证明，凸显该领域进展迅速且存在多重突破。
+
+📎 [原文链接](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
+
+
+### 2. 荷兰禁售 Meta 智能眼镜
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2027-01-01/cca3c661f1c0.jpg)
+
+荷兰禁售 Meta 智能眼镜：荷兰阿姆斯特丹地方法院裁定 Meta 立即停止在荷兰销售 Ray-Ban Meta 智能眼镜，禁止在缺乏合法依据下处理采集的音视频数据用于 AI 训练，违规者面临每日 10 万欧元罚款。
+
+法院认为 Meta 眼镜外观隐蔽且提示灯效果有限，降低了偷拍门槛，且云端处理未获路人同意，违反欧盟 GDPR。Meta 已声明将提起上诉。
+
+📎 [原文链接](https://www.ifanr.com/1706014?utm_source=rss&utm_medium=rss&utm_campaign)
+
+
+### 3. Figure AI 发布 The Loop 项目
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2027-01-01/3c416be6eb61.jpg)
+
+Figure AI 发布 The Loop 项目，利用 400 台 Figure 03 人形机器人在真实厨房环境中执行洗碗任务，每 5 分钟将成功与失败经验上传并微调 Helix 模型，实现机群级强化学习闭环。
+
+该项目旨在验证具身智能从单机演示向规模化部署转型的核心逻辑：通过大规模真实部署获取失败样本，利用 OTA 远程升级策略，解决仿真与遥操无法覆盖的复杂物理交互难题。
+
+📎 [原文链接](https://www.tmtpost.com/8258722.html)
+
+
+### 4. 中国拟立AI法，大厂迎来新考验
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2027-01-01/a52434acac67.jpg)
+
+中国拟立AI法，大厂迎来新考验：《中华人民共和国人工智能法（草案）》12月28日提请全国人大常委会初次审议，拟建立分级分类治理机制并明确安全责任。
+
+草案针对虚假信息、数据泄露及智能体误操作等风险设定法律责任，要求企业建立权限管理与审计机制。
+
+合规能力正成为AI企业竞争新壁垒，预计将提高进入金融、制造等高安全要求行业的门槛。
+
+📎 [原文链接](https://www.tmtpost.com/8259269.html)
+
+
+### 5. 互联网巨头AI与即时零售战略
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2027-01-01/746ea4f23c2c.png)
+
+互联网巨头AI与即时零售战略：2026年互联网巨头竞争逻辑从流量转向效率，阿里千问与淘宝互通实现AI全链路购物，抖音豆包上线“买前问豆包”导流货架电商，美团闪购与淘宝闪购订单量稳定在4:5，即时零售双11销售额达891亿元。
+
+各平台全面转向盈利考核，美团核心本地商业三季度盈利57亿元，阿里即时零售大幅减亏带动电商EBITA增长243%，京东外卖亏损收窄超50%。
+
+行业补贴从粗放投放转向精准补贴，重点投入高单价品类与履约壁垒，拼多多的Temu因欧盟关税政策面临挑战，整体行业进入以ROI为核心的存量博弈阶段。
+
+📎 [原文链接](https://www.tmtpost.com/8255337.html)
+
+
+### 6. OpenAI 2027年1月停用模型普查
+
+OpenAI 2027年1月停用模型普查：OpenAI 将于 2027 年 1 月 14 日停用 gpt-4o、gpt-4-turbo、tts-1、dall-e-3 等 6 个模型。独立研究扫描 193 个高星 GitHub 仓库，发现 93 个（48.2%）仍硬编码这些模型名称，共 5,434 次命中。
+
+gpt-4o 命中最多（4,665 次），Python 仓库受影响最大（40.9%）。研究指出硬编码常出现在文档或测试中，但开发者需警惕构建失败风险。
+
+📎 [原文链接](https://liebreichsoftware.com/studien/openai-jan-2027-deprecation-census/)
+
+
+### 7. AI数据中心余热回收案例汇总
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2027-01-01/bf7c345dbcd3.jpg)
+
+AI数据中心余热回收案例汇总：全球AI数据中心加速利用GPU废热，阿里张北数据中心余热为蔬菜大棚供暖，年产蔬菜约12吨；Equinix为巴黎奥运会水上中心供热。
+
+挪威Green Mountain与养殖场合作，最高1.75MW热回收功率维持水温；日本NTT启动余热养虾验证，英国Heata将服务器紧贴家用热水箱。
+
+随着AI算力爆发，数据中心热量日益集中，废热回收正从实验走向规模化商业应用，显著降低传统供暖燃料消耗。
+
+📎 [原文链接](https://zhidx.com/p/625357.html)
+
+
+### 8. 纬钛机器人视触觉传感器量产
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2027-01-01/5708f625af3f.jpg)
+
+纬钛机器人视触觉传感器量产：纬钛机器人创始人李瑞宣布，其研发的指尖大小视触觉传感器实现批量量产，解决了小型化、百万次级耐久性及曲面光路设计难题。
+
+该传感器分辨率达微米级，可感知摩擦力、滑移及三维形变，弥补纯视觉机器人在精细操作（如插拔USB、拧瓶盖）中的成功率短板。
+
+📎 [原文链接](https://www.tmtpost.com/8259191.html)
+
+
+### 9. 具身智能商业化落地白皮书 2026
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2027-01-01/746ea4f23c2c.png)
+
+钛媒体与智源研究院发布《具身智能商业化落地白皮书 2026》，指出产业进入商业验证阶段，仓储物流与工业制造商业价值最高，医疗康养因审批与支付限制落地较慢。
+
+报告通过三张图评估行业，揭示供需分歧：61.1%场景方求降本，仅30.6%技术方认为能解决，REAL 物理 AI 奥赛将于 2027 年 1 月开放报名。
+
+📎 [原文链接](https://www.tmtpost.com/8259185.html)
+
+
+### 10. AI算力网络成瓶颈
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2027-01-01/746ea4f23c2c.png)
+
+AI算力网络成瓶颈：AI集群通信瓶颈显现，1.6T以太网交换机单季出货突破100万个，800G端口占比升至47%。
+
+网络从“管道”变为“发动机”，自适应路由、CPO光引擎及软件运维能力成为万卡集群关键。
+
+工信部支持超万卡集群建设，400G/800G/1.6T多速率长期共存，新厂商借生态适配切入市场。
+
+📎 [原文链接](https://www.tmtpost.com/8259245.html)
+
+
+### 11. Xcel Energy 80亿美元AI电力协议
+
+Xcel Energy 80亿美元AI电力协议：美国能源公司 Xcel Energy 与一家超大规模云服务商签署电力协议，计划投资 80 亿美元建设基础设施，以满足 AI 数据中心激增的电力需求。
+
+📎 [原文链接](https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/)
+
+
+### 12. Google AI 数据合规争议
+
+Google AI 数据合规争议：The Guardian 报道 Google 在 AI 竞赛中将用户同意视为“减速带”，引发关于数据合规的争议。
+
+该报道指出 Google 在采集学校数据时存在合规风险，涉及 10 亿美元潜在损失。
+
+📎 [原文链接](https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent)
+
+
+---
+
+*以上内容由 AI 自动生成并整理，仅供参考。*
+
+---
+
+**声明：** 本早报内容来源于公开渠道，版权归原作者所有。
