@@ -1,0 +1,143 @@
+---
+title: "01.02 05.22 Cogore 开源，Sabi 脑电采集，蒸馏攻击 | AI 早报"
+date: "2027-01-02"
+source: "AI 日报"
+category: "AI日报"
+tags: ["AI日报", "AI"]
+---
+# 01.02 05.22 Cogore 开源，Sabi 脑电采集，蒸馏攻击 | AI 早报
+
+> 2027年01月02日 周六 · 每日精选 AI 领域重要动态
+
+---
+
+## 📋 今日摘要
+
+- Cogore 开源免费 LLM 预训练学习平台，含 345 课程 —— 免费开源的 LLM 底层训练实操教程
+- Sabi Nimbus-1 输入电容 0.5 pF，实现非接触脑电采集 —— 非接触式脑机接口硬件新突破
+- 蒸馏攻击通过API批量提问复制模型，推理数据成核心目标 —— AI 安全核心风险与防御实战解析
+- Telegram TinyASR 34MB模型性能实测 —— 极小体积语音模型性能实测
+- Rig 是 Rust 编写的 AI Agent 开发库 —— Rust 开发者构建 AI 智能体的新选择
+
+**今日共收录 11 条动态，涵盖 模型与产品 1条、技术洞察 9条、行业动态 1条。**
+
+---
+
+## 🚀 模型与产品
+
+### 1. AIDrive 开源本地工作区
+
+AIDrive 开源本地工作区：AIDrive 是一个面向开发者的开源本地工作区项目，旨在解决在多 AI 编程助手间频繁切换时的上下文管理痛点。
+
+📎 [原文链接](https://github.com/icedracon/AIDrive)
+
+
+---
+
+## 🔍 技术洞察
+
+### 1. Cogore 开源 LLM 预训练学习平台
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2027-01-02/6df09e27a77e.png)
+
+Cogore 开源 LLM 预训练学习平台：Cogore 是一个免费开源的 LLM 预训练学习平台，提供 345 个课程、63 个交互式实验室和 306 个系统设计游戏，覆盖数据、训练、评估、微调及服务全流程。
+
+平台基于浏览器运行，无需账户即可使用，支持离线模式，采用 MIT 许可证开源，适合希望深入理解大模型底层原理的 AI 工程师。
+
+📎 [原文链接](https://cogore.com/)
+
+
+### 2. Sabi 发布 Nimbus-1 非接触 EEG 芯片
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2027-01-02/5decfe034449.png)
+
+Sabi 发布 Nimbus-1 非接触 EEG 芯片：Sabi 发布 Nimbus-1 传感器 ASIC，输入电容仅 0.5 pF，比 TI ADS1299 低 40 倍，无需凝胶即可通过头发采集脑电信号。
+
+芯片支持 256 个节点菊花链，建模显示 1 mm 间隙下信号保留率 93%，功耗较竞品降低 10 倍以上，目前处于 CES 原型演示阶段。
+
+📎 [原文链接](https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/)
+
+
+### 3. 蒸馏攻击原理与防御详解
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2027-01-02/060ba8e1f569.webp)
+
+蒸馏攻击原理与防御详解：蒸馏攻击指攻击者通过API向大模型发送海量提示词，利用回答及推理过程训练低成本学生模型，Anthropic 报告称 2026 年 9 月此类交互量近 2 亿次。
+
+攻击者重点窃取推理步骤（Reasoning Trace），因完整推理数据可使学生在编程测试中得分提升 8.6%；防御方通过隐藏推理、速率限制及提取分类器应对，但独立研究显示强化学习可部分抵消防御效果。
+
+该行为主要违反服务条款，美国 2026 年底通过法案将其定义为“模型提取攻击”，但需满足“绕过访问控制”等严格条件，目前尚无法院判决。
+
+📎 [原文链接](https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/)
+
+
+### 4. Telegram TinyASR 模型评测
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2027-01-02/a7d22cfc7868.jpg)
+
+Telegram TinyASR 模型评测：Telegram 开源了仅 34 MB 的 TinyASR 语音识别模型，此次评测将其与 Moonshine、Whisper base 和 Parakeet v3 进行对比，重点测试了速度、内存占用、准确性及印地语支持能力。
+
+📎 [原文链接](https://www.theunwindai.com/p/telegram-tinyasr-vs-small-speech-models)
+
+
+### 5. Rig Rust AI Agent 库
+
+Rig Rust AI Agent 库：Rig 是一个基于 Rust 语言编写的 AI Agent 开发库，旨在简化智能体应用的构建流程，并内置了一个编码智能体示例。
+
+📎 [原文链接](https://github.com/0xPlaygrounds/rig)
+
+
+### 6. Pivot Bench 开源基准测试
+
+Pivot Bench 开源基准测试：Pivot Bench 是一个面向 AI Agent 的基准测试平台，通过提供已知最优解的空间谜题（Classic/Mosaic），量化评估代理的求解能力与步数效率。
+
+开发者可直接提交 Agent 至 https://pivotthegame.com/bench/agents/ 进行测试，无需注册，平台提供精确求解器、贪婪策略及随机移动者作为参考基准。
+
+📎 [原文链接](https://pivotthegame.com/bench/)
+
+
+### 7. LLM-cache-audit 开源
+
+LLM-cache-audit 开源：LLM-cache-audit 是开源的 CLI 工具，用于快速测试 API 代理是否剥离了提示缓存（Prompt Caching）。
+
+通过 60 秒内的自动化测试，帮助开发者验证代理配置对缓存命中率的影响，避免不必要的 API 费用增加。
+
+📎 [原文链接](https://github.com/getapi-pro/llm-cache-audit)
+
+
+### 8. OrcaReplay 开源
+
+OrcaReplay 开源：OrcaReplay 是 Continuum AI Corp 开源的 AI 智能体调试工具，支持记录、回放、分叉和调试任何智能体。
+
+📎 [原文链接](https://github.com/Continuum-AI-Corp/OrcaReplay)
+
+
+### 9. Simple OKR 发布 MCP Server
+
+![](https://cdn.jsdelivr.net/gh/Lrcx/image-repo@master/ai-daily-report/2027-01-02/bafb7436a666.png)
+
+Simple OKR 发布 MCP Server：Simple OKR 发布内置 MCP 服务器，支持 Claude、ChatGPT 等 AI 智能体通过 OAuth 2.1 连接，实现自然语言查询进度、自动更新关键结果及起草报告。
+
+该功能包含在每月 49.99 美元统一计划中，提供只读、读写和管理员三级权限控制，无需额外 API 费用或企业版升级。
+
+📎 [原文链接](https://simpleokr.com/mcp)
+
+
+---
+
+## 🌐 行业动态
+
+### 1. 纽约 AI 安全法生效
+
+纽约 AI 安全法生效：纽约州 AI 安全法于 2027 年 1 月 1 日正式生效，强制要求 AI 开发者在发现关键事故后 72 小时内向监管机构报告。该法规旨在加强 AI 系统的安全监管与透明度，对在该地区运营或部署 AI 产品的企业构成直接合规约束。
+
+📎 [原文链接](https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/)
+
+
+---
+
+*以上内容由 AI 自动生成并整理，仅供参考。*
+
+---
+
+**声明：** 本早报内容来源于公开渠道，版权归原作者所有。
